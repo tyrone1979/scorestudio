@@ -1,0 +1,39 @@
+{
+  "command": "/tempo 72 /compose-grammar 四重奏 downbeat seed=composer-llm-v8 composer=on",
+  "wav": "runs/composer_llm_v8/llm_composer.wav",
+  "tempo": 72,
+  "bars": 8,
+  "seconds": 27.67,
+  "ok": false,
+  "stopped": "第一句没有胜过参照，只留下这八小节。甲的旋律有起伏和呼吸感，乙在高音区反复戳同音、绕着一个音打转，听几句就不想继续了。",
+  "rounds": [
+    {
+      "round": 1,
+      "sketch_bars": 32,
+      "pass": false,
+      "prefer": "reference",
+      "comment": "甲的旋律线条更连贯，起伏有致，而乙有较多重复音型且结尾略显生硬。"
+    },
+    {
+      "round": 2,
+      "sketch_bars": 32,
+      "pass": false,
+      "prefer": "reference",
+      "comment": "甲的旋律有起伏和落点，乙在第2、4小节反复戳同音、绕着一个音打转，听着想停。"
+    },
+    {
+      "round": 3,
+      "sketch_bars": 32,
+      "pass": false,
+      "prefer": "reference",
+      "comment": "甲的旋律线有起伏和落点，乙反复戳同一个音、绕着一个音打转，听完不想继续。"
+    },
+    {
+      "round": 4,
+      "sketch_bars": 32,
+      "pass": false,
+      "prefer": "reference",
+      "comment": "甲的旋律有起伏和呼吸感，乙在高音区反复戳同音、绕着一个音打转，听几句就不想继续了。"
+    }
+  ]
+}

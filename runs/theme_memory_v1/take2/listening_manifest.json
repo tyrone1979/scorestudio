@@ -1,0 +1,163 @@
+{
+  "command": "/tempo 72 /compose-grammar G 16 downbeat seed=theme-v1-demo-2 memory=on",
+  "different_from_take1": true,
+  "score_spec_issues": [],
+  "theme_memory": {
+    "version": 1,
+    "enabled": true,
+    "relations": [
+      {
+        "phrase": 1,
+        "source_phrase": null,
+        "source_offset": null,
+        "length": 0,
+        "transpose": null,
+        "similarity": null,
+        "status": "new",
+        "reason": null
+      },
+      {
+        "phrase": 2,
+        "source_phrase": 1,
+        "source_offset": 0,
+        "length": 4,
+        "transpose": 0,
+        "similarity": 1.0,
+        "status": "realized",
+        "reason": null
+      },
+      {
+        "phrase": 3,
+        "source_phrase": 1,
+        "source_offset": 0,
+        "length": 4,
+        "transpose": 0,
+        "similarity": 1.0,
+        "status": "realized",
+        "reason": null
+      },
+      {
+        "phrase": 4,
+        "source_phrase": 1,
+        "source_offset": 0,
+        "length": 4,
+        "transpose": 0,
+        "similarity": 1.0,
+        "status": "realized",
+        "reason": null
+      },
+      {
+        "phrase": 5,
+        "source_phrase": 4,
+        "source_offset": 0,
+        "length": 4,
+        "transpose": 0,
+        "similarity": 1.0,
+        "status": "realized",
+        "reason": null
+      },
+      {
+        "phrase": 6,
+        "source_phrase": 4,
+        "source_offset": 0,
+        "length": 6,
+        "transpose": 0,
+        "similarity": 1.0,
+        "status": "realized",
+        "reason": null
+      }
+    ],
+    "evaluation": {
+      "motif_length": 4,
+      "threshold": 0.82,
+      "relations": [
+        {
+          "phrase": 2,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 3,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 4,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 5,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 6,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        }
+      ],
+      "recall_rate": 1.0,
+      "exact_opening_recall_rate": 1.0,
+      "whole_phrase_duplicate_rate": 0.0
+    }
+  },
+  "rendering": {
+    "midi": "/Users/leizhao/Documents/prj/composerchat/runs/theme_memory_v1/take2/generated_theme_memory_piano.mid",
+    "wav": "/Users/leizhao/Documents/prj/composerchat/runs/theme_memory_v1/take2/generated_theme_memory_piano.wav",
+    "backend": "python",
+    "soundfont": "/Users/leizhao/Documents/prj/composerchat/soundfonts/GeneralUser-GS.sf2",
+    "preset": {
+      "soundfont": "generaluser",
+      "piano": true,
+      "sample_rate": 44100,
+      "reverb_on": true,
+      "reverb_wet": 0.12,
+      "reverb_tail": 1.6,
+      "reverb_seed": 42,
+      "velocity_scale": 1.0,
+      "velocity_curve": 1.0,
+      "velocity_accent": 0.0,
+      "velocity_preset": "natural"
+    },
+    "ok": true,
+    "samples": 2396100,
+    "duration": 54.333,
+    "error": null,
+    "sample_rate": 44100
+  },
+  "audio_qa": {
+    "sample_rate": 44100,
+    "channels": 1,
+    "duration_seconds": 54.333333333333336,
+    "peak": 0.85552978515625,
+    "rms": 0.15545222447739485,
+    "near_full_scale_samples": 0
+  },
+  "files_sha256": {
+    "generated_theme_memory_piano.musicxml": "a6646c4c25fcf44d553877189f0660231657385e633fc1152bf02541a1c2d4ff",
+    "generated_theme_memory_piano.mid": "1068188cfeb43446607d4d41c929cab88121eb31f47aa55097c9174c2fa62e92",
+    "generated_theme_memory_piano.wav": "6a0fc27be0abdfa031e20e5aafb5f01e3d3c6cce25302df9f15f225c0db27988",
+    "generated_spec.json": "2bb739dc98774f5017d1be2ccf7e7ae7df83c373ea7508e920f5eab101766ab2"
+  }
+}

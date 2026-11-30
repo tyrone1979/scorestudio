@@ -4,33 +4,35 @@
    "R01": {
     "n_drafts": 20,
     "n_placed": 20,
-    "n_detected": 19,
-    "recall": 0.95,
+    "n_confirmed": 20,
+    "n_detected": 20,
+    "reported_at_site": 20,
+    "target_report_rate": 1.0,
+    "sensitivity": 1.0,
+    "recall": 1.0,
     "isolated": 5,
     "base_clean": 20,
     "false_positive_on_clean": 0,
     "extra_rules": {
-     "R09": 11,
-     "R03/R04": 5,
-     "R08": 1,
+     "R09": 12,
+     "R08": 2,
+     "R03/R04": 4,
      "R05": 2,
      "R03": 3
     },
-    "misses": [
-     {
-      "rule": "R01",
-      "index": 1,
-      "t": 1.0,
-      "msg": "注入：S/T 在连续两拍构成纯五度 (71/64 → 71/64)"
-     }
-    ]
+    "misses": [],
+    "unconfirmed": []
    },
    "R02": {
     "n_drafts": 20,
     "n_placed": 20,
-    "n_detected": 19,
-    "recall": 0.95,
-    "isolated": 4,
+    "n_confirmed": 20,
+    "n_detected": 20,
+    "reported_at_site": 20,
+    "target_report_rate": 1.0,
+    "sensitivity": 1.0,
+    "recall": 1.0,
+    "isolated": 5,
     "base_clean": 20,
     "false_positive_on_clean": 0,
     "extra_rules": {
@@ -40,35 +42,38 @@
      "R06": 4,
      "R09": 9
     },
-    "misses": [
-     {
-      "rule": "R02",
-      "index": 2,
-      "t": 2.0,
-      "msg": "注入：外声部同向进入纯八度，女高音跳 -7"
-     }
-    ]
+    "misses": [],
+    "unconfirmed": []
    },
    "R03": {
     "n_drafts": 20,
     "n_placed": 20,
+    "n_confirmed": 20,
     "n_detected": 20,
+    "reported_at_site": 20,
+    "target_report_rate": 1.0,
+    "sensitivity": 1.0,
     "recall": 1.0,
-    "isolated": 6,
+    "isolated": 2,
     "base_clean": 20,
     "false_positive_on_clean": 0,
     "extra_rules": {
-     "R05": 7,
-     "R08": 11,
-     "R09": 10,
-     "R01": 1
+     "R08": 13,
+     "R09": 11,
+     "R01": 1,
+     "R05": 4
     },
-    "misses": []
+    "misses": [],
+    "unconfirmed": []
    },
    "R04": {
     "n_drafts": 20,
     "n_placed": 19,
+    "n_confirmed": 19,
     "n_detected": 19,
+    "reported_at_site": 19,
+    "target_report_rate": 1.0,
+    "sensitivity": 1.0,
     "recall": 1.0,
     "isolated": 17,
     "base_clean": 19,
@@ -77,28 +82,38 @@
      "R05": 2,
      "R07": 1
     },
-    "misses": []
+    "misses": [],
+    "unconfirmed": []
    },
    "R05": {
     "n_drafts": 20,
     "n_placed": 20,
+    "n_confirmed": 20,
     "n_detected": 20,
+    "reported_at_site": 20,
+    "target_report_rate": 1.0,
+    "sensitivity": 1.0,
     "recall": 1.0,
     "isolated": 0,
     "base_clean": 20,
     "false_positive_on_clean": 0,
     "extra_rules": {
-     "R02": 4,
+     "R02": 6,
      "R03/R04": 20,
      "R08": 19,
      "R06": 2
     },
-    "misses": []
+    "misses": [],
+    "unconfirmed": []
    },
    "R06": {
     "n_drafts": 20,
     "n_placed": 20,
+    "n_confirmed": 20,
     "n_detected": 20,
+    "reported_at_site": 20,
+    "target_report_rate": 1.0,
+    "sensitivity": 1.0,
     "recall": 1.0,
     "isolated": 17,
     "base_clean": 20,
@@ -108,12 +123,17 @@
      "R01": 2,
      "R02": 2
     },
-    "misses": []
+    "misses": [],
+    "unconfirmed": []
    },
    "R07": {
     "n_drafts": 20,
     "n_placed": 20,
+    "n_confirmed": 20,
     "n_detected": 20,
+    "reported_at_site": 20,
+    "target_report_rate": 1.0,
+    "sensitivity": 1.0,
     "recall": 1.0,
     "isolated": 6,
     "base_clean": 20,
@@ -122,12 +142,17 @@
      "R09": 12,
      "R01": 5
     },
-    "misses": []
+    "misses": [],
+    "unconfirmed": []
    },
    "R08": {
     "n_drafts": 20,
     "n_placed": 20,
+    "n_confirmed": 20,
     "n_detected": 20,
+    "reported_at_site": 20,
+    "target_report_rate": 1.0,
+    "sensitivity": 1.0,
     "recall": 1.0,
     "isolated": 2,
     "base_clean": 20,
@@ -140,12 +165,17 @@
      "R03": 5,
      "R02": 1
     },
-    "misses": []
+    "misses": [],
+    "unconfirmed": []
    },
    "R09": {
     "n_drafts": 20,
     "n_placed": 20,
+    "n_confirmed": 20,
     "n_detected": 20,
+    "reported_at_site": 20,
+    "target_report_rate": 1.0,
+    "sensitivity": 1.0,
     "recall": 1.0,
     "isolated": 7,
     "base_clean": 20,
@@ -155,7 +185,8 @@
      "R01": 9,
      "R07": 1
     },
-    "misses": []
+    "misses": [],
+    "unconfirmed": []
    }
   },
   "baseline_clean_rate": 1.0,
@@ -163,28 +194,38 @@
   "n_drafts": 20,
   "overall": {
    "placed": 179,
-   "detected": 177,
-   "recall": 0.9888
+   "detected": 179,
+   "confirmed": 179,
+   "target_report_rate": 1.0,
+   "sensitivity": 1.0,
+   "recall": 1.0
+  },
+  "crossing": {
+   "n_attempted": 20,
+   "n_placed": 20,
+   "n_confirmed": 20,
+   "reported_R03_R04_at_site": 20,
+   "also_R03_at_site": 11
   },
   "attribution": {
-   "n": 177,
+   "n": 179,
    "per_rule": {
     "R01": {
-     "emission": 19,
-     "ranked": 11,
-     "ranked_top2": 17,
-     "n": 19
+     "emission": 20,
+     "ranked": 12,
+     "ranked_top2": 18,
+     "n": 20
     },
     "R02": {
-     "emission": 17,
-     "ranked": 8,
-     "ranked_top2": 15,
-     "n": 19
+     "emission": 18,
+     "ranked": 9,
+     "ranked_top2": 16,
+     "n": 20
     },
     "R03": {
-     "emission": 19,
-     "ranked": 8,
-     "ranked_top2": 14,
+     "emission": 15,
+     "ranked": 6,
+     "ranked_top2": 17,
      "n": 20
     },
     "R04": {
@@ -224,22 +265,23 @@
      "n": 20
     }
    },
-   "emission": 118,
+   "emission": 116,
    "ranked": 128,
-   "ranked_top2": 160,
-   "learned_loo": 119,
-   "chance": 109.7,
-   "mean_distinct_labels": 2.2
+   "ranked_top2": 165,
+   "learned_loo": 124,
+   "chance": 107.4,
+   "mean_distinct_labels": 2.13
   },
   "confusion": {
-   "true_positive": 177,
-   "false_negative": 2,
+   "true_positive": 179,
+   "false_negative": 0,
    "unplaceable": 1
   }
  },
  "rows": [
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R01",
    "site": {
     "rule": "R01",
@@ -247,9 +289,11 @@
     "t": 1.0,
     "msg": "注入：S/T 在连续两拍构成纯五度 (67/60 → 69/62)"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R01",
    "all_rules": [
     "R01",
@@ -264,23 +308,24 @@
     {
      "rule": "R01",
      "t": 1.0,
-     "msg": "女高音与次中音连续纯五度"
+     "msg": "Soprano and Tenor move in parallel perfect fifths"
     },
     {
      "rule": "R01",
      "t": 2.0,
-     "msg": "中音与次中音连续纯八度"
+     "msg": "Alto and Tenor move in parallel perfect octaves"
     },
     {
      "rule": "R09",
      "t": 0.0,
-     "msg": "和弦不完整（缺 ['3']）"
+     "msg": "chord incomplete (missing 3)"
     }
    ],
    "draft": 0
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R01",
    "site": {
     "rule": "R01",
@@ -288,9 +333,11 @@
     "t": 1.0,
     "msg": "注入：S/T 在连续两拍构成纯五度 (67/60 → 69/62)"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R01",
    "all_rules": [
     "R01",
@@ -305,23 +352,24 @@
     {
      "rule": "R01",
      "t": 1.0,
-     "msg": "女高音与次中音连续纯五度"
+     "msg": "Soprano and Tenor move in parallel perfect fifths"
     },
     {
      "rule": "R09",
      "t": 0.0,
-     "msg": "和弦不完整（缺 ['3']）"
+     "msg": "chord incomplete (missing 3)"
     },
     {
      "rule": "R09",
      "t": 1.0,
-     "msg": "和弦不完整（缺 ['3']）"
+     "msg": "chord incomplete (missing 3)"
     }
    ],
    "draft": 1
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R01",
    "site": {
     "rule": "R01",
@@ -329,9 +377,11 @@
     "t": 1.0,
     "msg": "注入：S/T 在连续两拍构成纯五度 (71/64 → 74/67)"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R01",
    "all_rules": [
     "R01"
@@ -343,49 +393,58 @@
     {
      "rule": "R01",
      "t": 1.0,
-     "msg": "女高音与次中音连续纯五度"
+     "msg": "Soprano and Tenor move in parallel perfect fifths"
     }
    ],
    "draft": 2
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R01",
    "site": {
     "rule": "R01",
-    "index": 1,
-    "t": 1.0,
-    "msg": "注入：S/T 在连续两拍构成纯五度 (71/64 → 71/64)"
+    "index": 4,
+    "t": 4.0,
+    "msg": "注入：S/T 在连续两拍构成纯五度 (71/64 → 72/65)"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R01",
    "all_rules": [
     "R01",
-    "R03/R04"
+    "R08"
    ],
    "extra_rules": [
-    "R03/R04"
+    "R08"
    ],
    "n_viol_before": 0,
-   "n_viol_after": 2,
+   "n_viol_after": 3,
    "violations": [
     {
      "rule": "R01",
-     "t": 2.0,
-     "msg": "女高音与次中音连续纯五度"
+     "t": 3.0,
+     "msg": "Soprano and Tenor move in parallel perfect fifths"
     },
     {
-     "rule": "R03/R04",
-     "t": 0.0,
-     "msg": "交叉或间距过大 [71, 67, 64, 43]"
+     "rule": "R01",
+     "t": 4.0,
+     "msg": "Soprano and Tenor move in parallel perfect fifths"
+    },
+    {
+     "rule": "R08",
+     "t": 5.0,
+     "msg": "Tenor forbidden melodic interval -6"
     }
    ],
    "draft": 3
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R01",
    "site": {
     "rule": "R01",
@@ -393,9 +452,11 @@
     "t": 4.0,
     "msg": "注入：S/T 在连续两拍构成纯五度 (72/65 → 74/67)"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R01",
    "all_rules": [
     "R01",
@@ -412,28 +473,29 @@
     {
      "rule": "R01",
      "t": 4.0,
-     "msg": "女高音与次中音连续纯五度"
+     "msg": "Soprano and Tenor move in parallel perfect fifths"
     },
     {
      "rule": "R08",
      "t": 3.0,
-     "msg": "次中音不良旋律音程 +6"
+     "msg": "Tenor forbidden melodic interval +6"
     },
     {
      "rule": "R09",
      "t": 3.0,
-     "msg": "和弦不完整（缺 ['7']）"
+     "msg": "chord incomplete (missing 7)"
     },
     {
      "rule": "R09",
      "t": 4.0,
-     "msg": "和弦不完整（缺 ['3']）"
+     "msg": "chord incomplete (missing 3)"
     }
    ],
    "draft": 4
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R01",
    "site": {
     "rule": "R01",
@@ -441,9 +503,11 @@
     "t": 1.0,
     "msg": "注入：S/T 在连续两拍构成纯五度 (71/64 → 73/66)"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R01",
    "all_rules": [
     "R01"
@@ -455,13 +519,14 @@
     {
      "rule": "R01",
      "t": 1.0,
-     "msg": "女高音与次中音连续纯五度"
+     "msg": "Soprano and Tenor move in parallel perfect fifths"
     }
    ],
    "draft": 5
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R01",
    "site": {
     "rule": "R01",
@@ -469,9 +534,11 @@
     "t": 1.0,
     "msg": "注入：S/T 在连续两拍构成纯五度 (67/60 → 69/62)"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R01",
    "all_rules": [
     "R01",
@@ -486,23 +553,24 @@
     {
      "rule": "R01",
      "t": 1.0,
-     "msg": "女高音与次中音连续纯五度"
+     "msg": "Soprano and Tenor move in parallel perfect fifths"
     },
     {
      "rule": "R09",
      "t": 0.0,
-     "msg": "和弦不完整（缺 ['3']）"
+     "msg": "chord incomplete (missing 3)"
     },
     {
      "rule": "R09",
      "t": 1.0,
-     "msg": "和弦不完整（缺 ['3']）"
+     "msg": "chord incomplete (missing 3)"
     }
    ],
    "draft": 6
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R01",
    "site": {
     "rule": "R01",
@@ -510,9 +578,11 @@
     "t": 10.0,
     "msg": "注入：S/T 在连续两拍构成纯五度 (74/67 → 76/69)"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R01",
    "all_rules": [
     "R01",
@@ -531,33 +601,34 @@
     {
      "rule": "R01",
      "t": 10.0,
-     "msg": "女高音与次中音连续纯五度"
+     "msg": "Soprano and Tenor move in parallel perfect fifths"
     },
     {
      "rule": "R03/R04",
      "t": 9.0,
-     "msg": "交叉或间距过大 [74, 69, 67, 42]"
+     "msg": "voices cross or stand too far apart [74, 69, 67, 42]"
     },
     {
      "rule": "R03/R04",
      "t": 10.0,
-     "msg": "交叉或间距过大 [76, 71, 69, 43]"
+     "msg": "voices cross or stand too far apart [76, 71, 69, 43]"
     },
     {
      "rule": "R05",
      "t": 10.0,
-     "msg": "次中音出音域 69"
+     "msg": "Tenor is outside its range (69)"
     },
     {
      "rule": "R09",
      "t": 10.0,
-     "msg": "和弦不完整（缺 ['7']）"
+     "msg": "chord incomplete (missing 7)"
     }
    ],
    "draft": 7
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R01",
    "site": {
     "rule": "R01",
@@ -565,9 +636,11 @@
     "t": 7.0,
     "msg": "注入：S/T 在连续两拍构成纯五度 (78/71 → 76/69)"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R01",
    "all_rules": [
     "R01",
@@ -588,43 +661,44 @@
     {
      "rule": "R01",
      "t": 7.0,
-     "msg": "女高音与次中音连续纯五度"
+     "msg": "Soprano and Tenor move in parallel perfect fifths"
     },
     {
      "rule": "R03/R04",
      "t": 6.0,
-     "msg": "交叉或间距过大 [78, 71, 71, 47]"
+     "msg": "voices cross or stand too far apart [78, 71, 71, 47]"
     },
     {
      "rule": "R05",
      "t": 6.0,
-     "msg": "次中音出音域 71"
+     "msg": "Tenor is outside its range (71)"
     },
     {
      "rule": "R03",
      "t": 6.0,
-     "msg": "声部超越"
+     "msg": "voice overlap"
     },
     {
      "rule": "R09",
      "t": 6.0,
-     "msg": "和弦不完整（缺 ['3']）"
+     "msg": "chord incomplete (missing 3)"
     },
     {
      "rule": "R05",
      "t": 7.0,
-     "msg": "次中音出音域 69"
+     "msg": "Tenor is outside its range (69)"
     },
     {
      "rule": "R09",
      "t": 7.0,
-     "msg": "和弦不完整（缺 ['3']）"
+     "msg": "chord incomplete (missing 3)"
     }
    ],
    "draft": 8
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R01",
    "site": {
     "rule": "R01",
@@ -632,9 +706,11 @@
     "t": 3.0,
     "msg": "注入：S/T 在连续两拍构成纯五度 (74/67 → 72/65)"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R01",
    "all_rules": [
     "R01",
@@ -651,23 +727,24 @@
     {
      "rule": "R01",
      "t": 3.0,
-     "msg": "女高音与次中音连续纯五度"
+     "msg": "Soprano and Tenor move in parallel perfect fifths"
     },
     {
      "rule": "R03/R04",
      "t": 2.0,
-     "msg": "交叉或间距过大 [74, 67, 67, 47]"
+     "msg": "voices cross or stand too far apart [74, 67, 67, 47]"
     },
     {
      "rule": "R09",
      "t": 3.0,
-     "msg": "和弦不完整（缺 ['3']）"
+     "msg": "chord incomplete (missing 3)"
     }
    ],
    "draft": 9
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R01",
    "site": {
     "rule": "R01",
@@ -675,9 +752,11 @@
     "t": 5.0,
     "msg": "注入：S/T 在连续两拍构成纯五度 (69/62 → 67/60)"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R01",
    "all_rules": [
     "R01",
@@ -694,28 +773,29 @@
     {
      "rule": "R01",
      "t": 5.0,
-     "msg": "女高音与次中音连续纯五度"
+     "msg": "Soprano and Tenor move in parallel perfect fifths"
     },
     {
      "rule": "R01",
      "t": 6.0,
-     "msg": "女高音与次中音连续纯五度"
+     "msg": "Soprano and Tenor move in parallel perfect fifths"
     },
     {
      "rule": "R03/R04",
      "t": 4.0,
-     "msg": "交叉或间距过大 [69, 62, 62, 42]"
+     "msg": "voices cross or stand too far apart [69, 62, 62, 42]"
     },
     {
      "rule": "R09",
      "t": 5.0,
-     "msg": "和弦不完整（缺 ['R']）"
+     "msg": "chord incomplete (missing R)"
     }
    ],
    "draft": 10
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R01",
    "site": {
     "rule": "R01",
@@ -723,9 +803,11 @@
     "t": 1.0,
     "msg": "注入：S/T 在连续两拍构成纯五度 (67/60 → 69/62)"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R01",
    "all_rules": [
     "R01",
@@ -740,23 +822,24 @@
     {
      "rule": "R01",
      "t": 1.0,
-     "msg": "女高音与次中音连续纯五度"
+     "msg": "Soprano and Tenor move in parallel perfect fifths"
     },
     {
      "rule": "R09",
      "t": 0.0,
-     "msg": "和弦不完整（缺 ['3']）"
+     "msg": "chord incomplete (missing 3)"
     },
     {
      "rule": "R09",
      "t": 1.0,
-     "msg": "和弦不完整（缺 ['3']）"
+     "msg": "chord incomplete (missing 3)"
     }
    ],
    "draft": 11
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R01",
    "site": {
     "rule": "R01",
@@ -764,9 +847,11 @@
     "t": 10.0,
     "msg": "注入：S/T 在连续两拍构成纯五度 (71/64 → 69/62)"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R01",
    "all_rules": [
     "R01",
@@ -781,23 +866,24 @@
     {
      "rule": "R01",
      "t": 9.0,
-     "msg": "女高音与次中音连续纯五度"
+     "msg": "Soprano and Tenor move in parallel perfect fifths"
     },
     {
      "rule": "R01",
      "t": 10.0,
-     "msg": "女高音与次中音连续纯五度"
+     "msg": "Soprano and Tenor move in parallel perfect fifths"
     },
     {
      "rule": "R03",
      "t": 10.0,
-     "msg": "声部超越"
+     "msg": "voice overlap"
     }
    ],
    "draft": 12
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R01",
    "site": {
     "rule": "R01",
@@ -805,9 +891,11 @@
     "t": 1.0,
     "msg": "注入：S/T 在连续两拍构成纯五度 (71/64 → 74/67)"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R01",
    "all_rules": [
     "R01"
@@ -819,13 +907,14 @@
     {
      "rule": "R01",
      "t": 1.0,
-     "msg": "女高音与次中音连续纯五度"
+     "msg": "Soprano and Tenor move in parallel perfect fifths"
     }
    ],
    "draft": 13
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R01",
    "site": {
     "rule": "R01",
@@ -833,9 +922,11 @@
     "t": 1.0,
     "msg": "注入：S/T 在连续两拍构成纯五度 (71/64 → 73/66)"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R01",
    "all_rules": [
     "R01"
@@ -847,13 +938,14 @@
     {
      "rule": "R01",
      "t": 1.0,
-     "msg": "女高音与次中音连续纯五度"
+     "msg": "Soprano and Tenor move in parallel perfect fifths"
     }
    ],
    "draft": 14
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R01",
    "site": {
     "rule": "R01",
@@ -861,9 +953,11 @@
     "t": 1.0,
     "msg": "注入：S/T 在连续两拍构成纯五度 (67/60 → 69/62)"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R01",
    "all_rules": [
     "R01",
@@ -878,18 +972,19 @@
     {
      "rule": "R01",
      "t": 1.0,
-     "msg": "女高音与次中音连续纯五度"
+     "msg": "Soprano and Tenor move in parallel perfect fifths"
     },
     {
      "rule": "R09",
      "t": 0.0,
-     "msg": "和弦不完整（缺 ['3']）"
+     "msg": "chord incomplete (missing 3)"
     }
    ],
    "draft": 15
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R01",
    "site": {
     "rule": "R01",
@@ -897,9 +992,11 @@
     "t": 1.0,
     "msg": "注入：S/T 在连续两拍构成纯五度 (67/60 → 69/62)"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R01",
    "all_rules": [
     "R01",
@@ -914,18 +1011,19 @@
     {
      "rule": "R01",
      "t": 1.0,
-     "msg": "女高音与次中音连续纯五度"
+     "msg": "Soprano and Tenor move in parallel perfect fifths"
     },
     {
      "rule": "R09",
      "t": 0.0,
-     "msg": "和弦不完整（缺 ['3']）"
+     "msg": "chord incomplete (missing 3)"
     }
    ],
    "draft": 16
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R01",
    "site": {
     "rule": "R01",
@@ -933,9 +1031,11 @@
     "t": 1.0,
     "msg": "注入：S/T 在连续两拍构成纯五度 (71/64 → 69/62)"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R01",
    "all_rules": [
     "R01",
@@ -950,38 +1050,63 @@
     {
      "rule": "R01",
      "t": 1.0,
-     "msg": "女高音与次中音连续纯五度"
+     "msg": "Soprano and Tenor move in parallel perfect fifths"
     },
     {
      "rule": "R03",
      "t": 1.0,
-     "msg": "声部超越"
+     "msg": "voice overlap"
     }
    ],
    "draft": 17
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R01",
    "site": {
     "rule": "R01",
-    "index": 1,
-    "t": 1.0,
-    "msg": "注入：S/T 在连续两拍构成纯五度 (71/64 → 71/64)"
+    "index": 4,
+    "t": 4.0,
+    "msg": "注入：S/T 在连续两拍构成纯五度 (73/66 → 71/64)"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
-   "detected": false,
-   "hit_rule": null,
-   "all_rules": [],
-   "extra_rules": [],
+   "detected": true,
+   "reported_at_site": true,
+   "hit_rule": "R01",
+   "all_rules": [
+    "R01",
+    "R09"
+   ],
+   "extra_rules": [
+    "R09"
+   ],
    "n_viol_before": 0,
-   "n_viol_after": 0,
-   "violations": [],
+   "n_viol_after": 3,
+   "violations": [
+    {
+     "rule": "R01",
+     "t": 3.0,
+     "msg": "Soprano and Tenor move in parallel perfect fifths"
+    },
+    {
+     "rule": "R01",
+     "t": 4.0,
+     "msg": "Soprano and Tenor move in parallel perfect fifths"
+    },
+    {
+     "rule": "R09",
+     "t": 3.0,
+     "msg": "chord incomplete (missing R)"
+    }
+   ],
    "draft": 18
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R01",
    "site": {
     "rule": "R01",
@@ -989,9 +1114,11 @@
     "t": 1.0,
     "msg": "注入：S/T 在连续两拍构成纯五度 (71/64 → 72/65)"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R01",
    "all_rules": [
     "R01"
@@ -1003,13 +1130,14 @@
     {
      "rule": "R01",
      "t": 1.0,
-     "msg": "女高音与次中音连续纯五度"
+     "msg": "Soprano and Tenor move in parallel perfect fifths"
     }
    ],
    "draft": 19
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R02",
    "site": {
     "rule": "R02",
@@ -1017,9 +1145,24 @@
     "t": 5.0,
     "msg": "注入：外声部同向进入纯八度，女高音跳 +7"
    },
+   "outer": {
+    "before": [
+     74,
+     54
+    ],
+    "after": [
+     81,
+     57
+    ],
+    "chords": [
+     "7:M:1",
+     "2:M:0"
+    ]
+   },
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R02",
    "all_rules": [
     "R01",
@@ -1036,28 +1179,29 @@
     {
      "rule": "R02",
      "t": 5.0,
-     "msg": "外声部隐伏五/八度"
+     "msg": "hidden fifth or octave between the outer voices"
     },
     {
      "rule": "R01",
      "t": 6.0,
-     "msg": "女高音与低音连续纯八度"
+     "msg": "Soprano and Bass move in parallel perfect octaves"
     },
     {
      "rule": "R02",
      "t": 6.0,
-     "msg": "外声部隐伏五/八度"
+     "msg": "hidden fifth or octave between the outer voices"
     },
     {
      "rule": "R05",
      "t": 5.0,
-     "msg": "女高音出音域 81"
+     "msg": "Soprano is outside its range (81)"
     }
    ],
    "draft": 0
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R02",
    "site": {
     "rule": "R02",
@@ -1065,9 +1209,24 @@
     "t": 2.0,
     "msg": "注入：外声部同向进入纯八度，女高音跳 -3"
    },
+   "outer": {
+    "before": [
+     69,
+     55
+    ],
+    "after": [
+     66,
+     54
+    ],
+    "chords": [
+     "2:7:3",
+     "7:M:1"
+    ]
+   },
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R02",
    "all_rules": [
     "R02",
@@ -1086,28 +1245,29 @@
     {
      "rule": "R02",
      "t": 2.0,
-     "msg": "外声部隐伏五/八度"
+     "msg": "hidden fifth or octave between the outer voices"
     },
     {
      "rule": "R09",
      "t": 2.0,
-     "msg": "导音重复"
+     "msg": "leading tone doubled"
     },
     {
      "rule": "R03",
      "t": 3.0,
-     "msg": "声部超越"
+     "msg": "voice overlap"
     },
     {
      "rule": "R06",
      "t": 3.0,
-     "msg": "女高音导音未上行解决"
+     "msg": "Soprano leading tone does not rise"
     }
    ],
    "draft": 1
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R02",
    "site": {
     "rule": "R02",
@@ -1115,9 +1275,24 @@
     "t": 2.0,
     "msg": "注入：外声部同向进入纯八度，女高音跳 +5"
    },
+   "outer": {
+    "before": [
+     74,
+     54
+    ],
+    "after": [
+     79,
+     55
+    ],
+    "chords": [
+     "7:M:1",
+     "0:M:0"
+    ]
+   },
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R02",
    "all_rules": [
     "R02",
@@ -1134,23 +1309,24 @@
     {
      "rule": "R02",
      "t": 2.0,
-     "msg": "外声部隐伏五/八度"
+     "msg": "hidden fifth or octave between the outer voices"
     },
     {
      "rule": "R05",
      "t": 2.0,
-     "msg": "女高音出音域 79"
+     "msg": "Soprano is outside its range (79)"
     },
     {
      "rule": "R09",
      "t": 2.0,
-     "msg": "和弦不完整（缺 ['3']）"
+     "msg": "chord incomplete (missing 3)"
     }
    ],
    "draft": 2
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R02",
    "site": {
     "rule": "R02",
@@ -1158,9 +1334,24 @@
     "t": 5.0,
     "msg": "注入：外声部同向进入纯八度，女高音跳 +7"
    },
+   "outer": {
+    "before": [
+     72,
+     52
+    ],
+    "after": [
+     79,
+     55
+    ],
+    "chords": [
+     "5:M:1",
+     "0:M:0"
+    ]
+   },
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R02",
    "all_rules": [
     "R02",
@@ -1175,18 +1366,19 @@
     {
      "rule": "R02",
      "t": 5.0,
-     "msg": "外声部隐伏五/八度"
+     "msg": "hidden fifth or octave between the outer voices"
     },
     {
      "rule": "R05",
      "t": 5.0,
-     "msg": "女高音出音域 79"
+     "msg": "Soprano is outside its range (79)"
     }
    ],
    "draft": 3
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R02",
    "site": {
     "rule": "R02",
@@ -1194,9 +1386,24 @@
     "t": 1.0,
     "msg": "注入：外声部同向进入纯五度，女高音跳 -4"
    },
+   "outer": {
+    "before": [
+     71,
+     55
+    ],
+    "after": [
+     67,
+     48
+    ],
+    "chords": [
+     "0:M:0",
+     "5:M:0"
+    ]
+   },
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R02",
    "all_rules": [
     "R02"
@@ -1208,18 +1415,19 @@
     {
      "rule": "R02",
      "t": 1.0,
-     "msg": "外声部隐伏五/八度"
+     "msg": "hidden fifth or octave between the outer voices"
     },
     {
      "rule": "R02",
      "t": 2.0,
-     "msg": "外声部隐伏五/八度"
+     "msg": "hidden fifth or octave between the outer voices"
     }
    ],
    "draft": 4
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R02",
    "site": {
     "rule": "R02",
@@ -1227,9 +1435,24 @@
     "t": 4.0,
     "msg": "注入：外声部同向进入纯八度，女高音跳 -5"
    },
+   "outer": {
+    "before": [
+     71,
+     55
+    ],
+    "after": [
+     66,
+     54
+    ],
+    "chords": [
+     "0:M:0",
+     "7:M:1"
+    ]
+   },
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R02",
    "all_rules": [
     "R02",
@@ -1248,33 +1471,34 @@
     {
      "rule": "R02",
      "t": 4.0,
-     "msg": "外声部隐伏五/八度"
+     "msg": "hidden fifth or octave between the outer voices"
     },
     {
      "rule": "R03",
      "t": 4.0,
-     "msg": "声部超越"
+     "msg": "voice overlap"
     },
     {
      "rule": "R09",
      "t": 4.0,
-     "msg": "导音重复"
+     "msg": "leading tone doubled"
     },
     {
      "rule": "R03",
      "t": 5.0,
-     "msg": "声部超越"
+     "msg": "voice overlap"
     },
     {
      "rule": "R06",
      "t": 5.0,
-     "msg": "女高音导音未上行解决"
+     "msg": "Soprano leading tone does not rise"
     }
    ],
    "draft": 5
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R02",
    "site": {
     "rule": "R02",
@@ -1282,9 +1506,24 @@
     "t": 2.0,
     "msg": "注入：外声部同向进入纯八度，女高音跳 -3"
    },
+   "outer": {
+    "before": [
+     69,
+     55
+    ],
+    "after": [
+     66,
+     54
+    ],
+    "chords": [
+     "2:7:3",
+     "7:M:1"
+    ]
+   },
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R02",
    "all_rules": [
     "R02",
@@ -1303,28 +1542,29 @@
     {
      "rule": "R02",
      "t": 2.0,
-     "msg": "外声部隐伏五/八度"
+     "msg": "hidden fifth or octave between the outer voices"
     },
     {
      "rule": "R09",
      "t": 2.0,
-     "msg": "导音重复"
+     "msg": "leading tone doubled"
     },
     {
      "rule": "R03",
      "t": 3.0,
-     "msg": "声部超越"
+     "msg": "voice overlap"
     },
     {
      "rule": "R06",
      "t": 3.0,
-     "msg": "女高音导音未上行解决"
+     "msg": "Soprano leading tone does not rise"
     }
    ],
    "draft": 6
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R02",
    "site": {
     "rule": "R02",
@@ -1332,9 +1572,24 @@
     "t": 11.0,
     "msg": "注入：外声部同向进入纯八度，女高音跳 +5"
    },
+   "outer": {
+    "before": [
+     76,
+     43
+    ],
+    "after": [
+     81,
+     45
+    ],
+    "chords": [
+     "9:m7:1",
+     "2:M:0"
+    ]
+   },
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R02",
    "all_rules": [
     "R02",
@@ -1349,18 +1604,19 @@
     {
      "rule": "R02",
      "t": 11.0,
-     "msg": "外声部隐伏五/八度"
+     "msg": "hidden fifth or octave between the outer voices"
     },
     {
      "rule": "R05",
      "t": 11.0,
-     "msg": "女高音出音域 81"
+     "msg": "Soprano is outside its range (81)"
     }
    ],
    "draft": 7
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R02",
    "site": {
     "rule": "R02",
@@ -1368,9 +1624,24 @@
     "t": 2.0,
     "msg": "注入：外声部同向进入纯八度，女高音跳 +7"
    },
+   "outer": {
+    "before": [
+     67,
+     47
+    ],
+    "after": [
+     74,
+     50
+    ],
+    "chords": [
+     "0:M:1",
+     "7:M:0"
+    ]
+   },
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R02",
    "all_rules": [
     "R01",
@@ -1385,18 +1656,19 @@
     {
      "rule": "R01",
      "t": 2.0,
-     "msg": "女高音与次中音连续纯八度"
+     "msg": "Soprano and Tenor move in parallel perfect octaves"
     },
     {
      "rule": "R02",
      "t": 2.0,
-     "msg": "外声部隐伏五/八度"
+     "msg": "hidden fifth or octave between the outer voices"
     }
    ],
    "draft": 8
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R02",
    "site": {
     "rule": "R02",
@@ -1404,9 +1676,24 @@
     "t": 2.0,
     "msg": "注入：外声部同向进入纯八度，女高音跳 -5"
    },
+   "outer": {
+    "before": [
+     76,
+     48
+    ],
+    "after": [
+     71,
+     47
+    ],
+    "chords": [
+     "5:M:0",
+     "0:M:1"
+    ]
+   },
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R02",
    "all_rules": [
     "R02"
@@ -1418,13 +1705,14 @@
     {
      "rule": "R02",
      "t": 2.0,
-     "msg": "外声部隐伏五/八度"
+     "msg": "hidden fifth or octave between the outer voices"
     }
    ],
    "draft": 9
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R02",
    "site": {
     "rule": "R02",
@@ -1432,9 +1720,24 @@
     "t": 3.0,
     "msg": "注入：外声部同向进入纯五度，女高音跳 -9"
    },
+   "outer": {
+    "before": [
+     71,
+     47
+    ],
+    "after": [
+     62,
+     43
+    ],
+    "chords": [
+     "4:m7:0",
+     "0:M:0"
+    ]
+   },
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R02",
    "all_rules": [
     "R02",
@@ -1449,18 +1752,19 @@
     {
      "rule": "R02",
      "t": 3.0,
-     "msg": "外声部隐伏五/八度"
+     "msg": "hidden fifth or octave between the outer voices"
     },
     {
      "rule": "R09",
      "t": 3.0,
-     "msg": "和弦不完整（缺 ['3']）"
+     "msg": "chord incomplete (missing 3)"
     }
    ],
    "draft": 10
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R02",
    "site": {
     "rule": "R02",
@@ -1468,9 +1772,24 @@
     "t": 2.0,
     "msg": "注入：外声部同向进入纯八度，女高音跳 -3"
    },
+   "outer": {
+    "before": [
+     69,
+     55
+    ],
+    "after": [
+     66,
+     54
+    ],
+    "chords": [
+     "2:7:3",
+     "7:M:1"
+    ]
+   },
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R02",
    "all_rules": [
     "R02",
@@ -1489,28 +1808,29 @@
     {
      "rule": "R02",
      "t": 2.0,
-     "msg": "外声部隐伏五/八度"
+     "msg": "hidden fifth or octave between the outer voices"
     },
     {
      "rule": "R09",
      "t": 2.0,
-     "msg": "导音重复"
+     "msg": "leading tone doubled"
     },
     {
      "rule": "R03",
      "t": 3.0,
-     "msg": "声部超越"
+     "msg": "voice overlap"
     },
     {
      "rule": "R06",
      "t": 3.0,
-     "msg": "女高音导音未上行解决"
+     "msg": "Soprano leading tone does not rise"
     }
    ],
    "draft": 11
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R02",
    "site": {
     "rule": "R02",
@@ -1518,9 +1838,24 @@
     "t": 3.0,
     "msg": "注入：外声部同向进入纯八度，女高音跳 -7"
    },
+   "outer": {
+    "before": [
+     71,
+     54
+    ],
+    "after": [
+     64,
+     52
+    ],
+    "chords": [
+     "0:M7:3",
+     "5:M:1"
+    ]
+   },
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R02",
    "all_rules": [
     "R02",
@@ -1535,18 +1870,19 @@
     {
      "rule": "R02",
      "t": 3.0,
-     "msg": "外声部隐伏五/八度"
+     "msg": "hidden fifth or octave between the outer voices"
     },
     {
      "rule": "R09",
      "t": 3.0,
-     "msg": "和弦不完整（缺 ['R']）"
+     "msg": "chord incomplete (missing R)"
     }
    ],
    "draft": 12
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R02",
    "site": {
     "rule": "R02",
@@ -1554,19 +1890,43 @@
     "t": 2.0,
     "msg": "注入：外声部同向进入纯八度，女高音跳 -7"
    },
+   "outer": {
+    "before": [
+     74,
+     59
+    ],
+    "after": [
+     67,
+     55
+    ],
+    "chords": [
+     "0:M:1",
+     "0:M:0"
+    ]
+   },
    "base_clean": true,
    "base_rules": [],
-   "detected": false,
-   "hit_rule": null,
-   "all_rules": [],
+   "detected": true,
+   "reported_at_site": true,
+   "hit_rule": "R02",
+   "all_rules": [
+    "R02"
+   ],
    "extra_rules": [],
    "n_viol_before": 0,
-   "n_viol_after": 0,
-   "violations": [],
+   "n_viol_after": 1,
+   "violations": [
+    {
+     "rule": "R02",
+     "t": 2.0,
+     "msg": "hidden fifth or octave between the outer voices"
+    }
+   ],
    "draft": 13
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R02",
    "site": {
     "rule": "R02",
@@ -1574,9 +1934,24 @@
     "t": 7.0,
     "msg": "注入：外声部同向进入纯五度，女高音跳 +5"
    },
+   "outer": {
+    "before": [
+     71,
+     55
+    ],
+    "after": [
+     76,
+     57
+    ],
+    "chords": [
+     "0:M:0",
+     "2:m:0"
+    ]
+   },
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R02",
    "all_rules": [
     "R02"
@@ -1588,13 +1963,14 @@
     {
      "rule": "R02",
      "t": 7.0,
-     "msg": "外声部隐伏五/八度"
+     "msg": "hidden fifth or octave between the outer voices"
     }
    ],
    "draft": 14
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R02",
    "site": {
     "rule": "R02",
@@ -1602,9 +1978,24 @@
     "t": 2.0,
     "msg": "注入：外声部同向进入纯五度，女高音跳 +5"
    },
+   "outer": {
+    "before": [
+     69,
+     54
+    ],
+    "after": [
+     74,
+     55
+    ],
+    "chords": [
+     "7:M:1",
+     "0:M:0"
+    ]
+   },
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R02",
    "all_rules": [
     "R01",
@@ -1619,23 +2010,24 @@
     {
      "rule": "R02",
      "t": 2.0,
-     "msg": "外声部隐伏五/八度"
+     "msg": "hidden fifth or octave between the outer voices"
     },
     {
      "rule": "R01",
      "t": 3.0,
-     "msg": "女高音与低音连续纯五度"
+     "msg": "Soprano and Bass move in parallel perfect fifths"
     },
     {
      "rule": "R02",
      "t": 3.0,
-     "msg": "外声部隐伏五/八度"
+     "msg": "hidden fifth or octave between the outer voices"
     }
    ],
    "draft": 15
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R02",
    "site": {
     "rule": "R02",
@@ -1643,9 +2035,24 @@
     "t": 2.0,
     "msg": "注入：外声部同向进入纯五度，女高音跳 +5"
    },
+   "outer": {
+    "before": [
+     69,
+     54
+    ],
+    "after": [
+     74,
+     55
+    ],
+    "chords": [
+     "7:M:1",
+     "0:M:0"
+    ]
+   },
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R02",
    "all_rules": [
     "R01",
@@ -1662,38 +2069,39 @@
     {
      "rule": "R01",
      "t": 2.0,
-     "msg": "女高音与中音连续纯五度"
+     "msg": "Soprano and Alto move in parallel perfect fifths"
     },
     {
      "rule": "R01",
      "t": 2.0,
-     "msg": "女高音与次中音连续纯八度"
+     "msg": "Soprano and Tenor move in parallel perfect octaves"
     },
     {
      "rule": "R02",
      "t": 2.0,
-     "msg": "外声部隐伏五/八度"
+     "msg": "hidden fifth or octave between the outer voices"
     },
     {
      "rule": "R01",
      "t": 3.0,
-     "msg": "女高音与中音连续纯五度"
+     "msg": "Soprano and Alto move in parallel perfect fifths"
     },
     {
      "rule": "R01",
      "t": 3.0,
-     "msg": "女高音与次中音连续纯八度"
+     "msg": "Soprano and Tenor move in parallel perfect octaves"
     },
     {
      "rule": "R09",
      "t": 2.0,
-     "msg": "和弦不完整（缺 ['3']）"
+     "msg": "chord incomplete (missing 3)"
     }
    ],
    "draft": 16
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R02",
    "site": {
     "rule": "R02",
@@ -1701,9 +2109,24 @@
     "t": 1.0,
     "msg": "注入：外声部同向进入纯八度，女高音跳 -5"
    },
+   "outer": {
+    "before": [
+     71,
+     55
+    ],
+    "after": [
+     66,
+     54
+    ],
+    "chords": [
+     "0:M:0",
+     "7:M:1"
+    ]
+   },
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R02",
    "all_rules": [
     "R02",
@@ -1720,28 +2143,29 @@
     {
      "rule": "R02",
      "t": 1.0,
-     "msg": "外声部隐伏五/八度"
+     "msg": "hidden fifth or octave between the outer voices"
     },
     {
      "rule": "R03",
      "t": 1.0,
-     "msg": "声部超越"
+     "msg": "voice overlap"
     },
     {
      "rule": "R09",
      "t": 1.0,
-     "msg": "导音重复"
+     "msg": "leading tone doubled"
     },
     {
      "rule": "R03",
      "t": 2.0,
-     "msg": "声部超越"
+     "msg": "voice overlap"
     }
    ],
    "draft": 17
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R02",
    "site": {
     "rule": "R02",
@@ -1749,9 +2173,24 @@
     "t": 5.0,
     "msg": "注入：外声部同向进入纯八度，女高音跳 +5"
    },
+   "outer": {
+    "before": [
+     71,
+     51
+    ],
+    "after": [
+     76,
+     52
+    ],
+    "chords": [
+     "4:M:1",
+     "9:m:0"
+    ]
+   },
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R02",
    "all_rules": [
     "R02"
@@ -1763,13 +2202,14 @@
     {
      "rule": "R02",
      "t": 5.0,
-     "msg": "外声部隐伏五/八度"
+     "msg": "hidden fifth or octave between the outer voices"
     }
    ],
    "draft": 18
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R02",
    "site": {
     "rule": "R02",
@@ -1777,9 +2217,24 @@
     "t": 6.0,
     "msg": "注入：外声部同向进入纯五度，女高音跳 +5"
    },
+   "outer": {
+    "before": [
+     71,
+     43
+    ],
+    "after": [
+     76,
+     45
+    ],
+    "chords": [
+     "9:m7:1",
+     "2:M:0"
+    ]
+   },
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R02",
    "all_rules": [
     "R01",
@@ -1794,455 +2249,604 @@
     {
      "rule": "R02",
      "t": 6.0,
-     "msg": "外声部隐伏五/八度"
+     "msg": "hidden fifth or octave between the outer voices"
     },
     {
      "rule": "R01",
      "t": 7.0,
-     "msg": "女高音与中音连续纯八度"
+     "msg": "Soprano and Alto move in parallel perfect octaves"
     }
    ],
    "draft": 19
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R03",
    "site": {
     "rule": "R03",
     "index": 1,
     "t": 1.0,
-    "msg": "注入：声部交叉 A=56 < T=57（原 A=62）"
+    "msg": "注入：声部超越，声部 1 62→68，高于前一拍声部 0 的 67，本拍仍保持声部序 [69, 68, 57, 54]"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R03",
    "all_rules": [
     "R03",
-    "R03/R04",
-    "R05",
     "R08",
     "R09"
    ],
    "extra_rules": [
-    "R05",
     "R08",
     "R09"
    ],
    "n_viol_before": 0,
-   "n_viol_after": 6,
+   "n_viol_after": 3,
    "violations": [
-    {
-     "rule": "R03/R04",
-     "t": 1.0,
-     "msg": "交叉或间距过大 [69, 56, 57, 54]"
-    },
-    {
-     "rule": "R05",
-     "t": 1.0,
-     "msg": "中音出音域 56"
-    },
     {
      "rule": "R03",
      "t": 1.0,
-     "msg": "声部超越"
+     "msg": "voice overlap"
     },
     {
      "rule": "R08",
      "t": 1.0,
-     "msg": "中音不良旋律音程 -6"
+     "msg": "Alto forbidden melodic interval +6"
     },
     {
      "rule": "R09",
      "t": 1.0,
-     "msg": "和弦不完整（缺 ['R']）"
-    },
-    {
-     "rule": "R08",
-     "t": 2.0,
-     "msg": "中音不良旋律音程 +11"
+     "msg": "chord incomplete (missing R)"
     }
    ],
    "draft": 0
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R03",
    "site": {
     "rule": "R03",
     "index": 1,
     "t": 1.0,
-    "msg": "注入：声部交叉 A=60 < T=61（原 A=64）"
+    "msg": "注入：声部超越，声部 1 64→68，高于前一拍声部 0 的 67，本拍仍保持声部序 [69, 68, 61, 55]"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
-   "hit_rule": "R03/R04",
+   "reported_at_site": true,
+   "hit_rule": "R03",
    "all_rules": [
-    "R03/R04"
+    "R03",
+    "R08"
    ],
-   "extra_rules": [],
+   "extra_rules": [
+    "R08"
+   ],
    "n_viol_before": 0,
-   "n_viol_after": 1,
+   "n_viol_after": 3,
    "violations": [
     {
-     "rule": "R03/R04",
+     "rule": "R03",
      "t": 1.0,
-     "msg": "交叉或间距过大 [69, 60, 61, 55]"
+     "msg": "voice overlap"
+    },
+    {
+     "rule": "R08",
+     "t": 1.0,
+     "msg": "Alto forbidden melodic interval +6"
+    },
+    {
+     "rule": "R08",
+     "t": 2.0,
+     "msg": "Alto forbidden melodic interval -6"
     }
    ],
    "draft": 1
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R03",
    "site": {
     "rule": "R03",
     "index": 1,
     "t": 1.0,
-    "msg": "注入：声部交叉 A=61 < T=62（原 A=69）"
+    "msg": "注入：声部超越，声部 1 69→72，高于前一拍声部 0 的 71，本拍仍保持声部序 [74, 72, 62, 54]"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R03",
    "all_rules": [
-    "R03",
-    "R03/R04",
-    "R08"
+    "R03"
    ],
-   "extra_rules": [
-    "R08"
-   ],
+   "extra_rules": [],
    "n_viol_before": 0,
-   "n_viol_after": 5,
+   "n_viol_after": 2,
    "violations": [
     {
-     "rule": "R03/R04",
-     "t": 1.0,
-     "msg": "交叉或间距过大 [74, 61, 62, 54]"
-    },
-    {
      "rule": "R03",
      "t": 1.0,
-     "msg": "声部超越"
-    },
-    {
-     "rule": "R08",
-     "t": 1.0,
-     "msg": "中音不良旋律音程 -6"
+     "msg": "voice overlap"
     },
     {
      "rule": "R03",
      "t": 2.0,
-     "msg": "声部超越"
-    },
-    {
-     "rule": "R08",
-     "t": 2.0,
-     "msg": "中音不良旋律音程 +6"
+     "msg": "voice overlap"
     }
    ],
    "draft": 2
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R03",
    "site": {
     "rule": "R03",
-    "index": 1,
-    "t": 1.0,
-    "msg": "注入：声部交叉 A=61 < T=62（原 A=67）"
+    "index": 3,
+    "t": 3.0,
+    "msg": "注入：声部超越，声部 1 67→70，高于前一拍声部 0 的 69，本拍仍保持声部序 [71, 70, 62, 55]"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R03",
    "all_rules": [
-    "R03",
-    "R03/R04",
-    "R08",
-    "R09"
+    "R03"
    ],
-   "extra_rules": [
-    "R08",
-    "R09"
-   ],
+   "extra_rules": [],
    "n_viol_before": 0,
-   "n_viol_after": 5,
+   "n_viol_after": 1,
    "violations": [
     {
-     "rule": "R03/R04",
-     "t": 1.0,
-     "msg": "交叉或间距过大 [71, 61, 62, 47]"
-    },
-    {
      "rule": "R03",
-     "t": 1.0,
-     "msg": "声部超越"
-    },
-    {
-     "rule": "R08",
-     "t": 1.0,
-     "msg": "中音不良旋律音程 -6"
-    },
-    {
-     "rule": "R09",
-     "t": 1.0,
-     "msg": "和弦不完整（缺 ['R']）"
-    },
-    {
-     "rule": "R03",
-     "t": 2.0,
-     "msg": "声部超越"
+     "t": 3.0,
+     "msg": "voice overlap"
     }
    ],
    "draft": 3
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R03",
    "site": {
     "rule": "R03",
     "index": 1,
     "t": 1.0,
-    "msg": "注入：声部交叉 A=63 < T=64（原 A=67）"
+    "msg": "注入：声部超越，声部 1 67→72，高于前一拍声部 0 的 71，本拍仍保持声部序 [76, 72, 64, 48]"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
-   "hit_rule": "R03/R04",
+   "reported_at_site": true,
+   "hit_rule": "R03",
    "all_rules": [
-    "R03/R04"
+    "R01",
+    "R03"
    ],
-   "extra_rules": [],
+   "extra_rules": [
+    "R01"
+   ],
    "n_viol_before": 0,
-   "n_viol_after": 1,
+   "n_viol_after": 2,
    "violations": [
     {
-     "rule": "R03/R04",
+     "rule": "R01",
      "t": 1.0,
-     "msg": "交叉或间距过大 [76, 63, 64, 48]"
+     "msg": "Alto and Bass move in parallel perfect octaves"
+    },
+    {
+     "rule": "R03",
+     "t": 1.0,
+     "msg": "voice overlap"
     }
    ],
    "draft": 4
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R03",
    "site": {
     "rule": "R03",
     "index": 1,
     "t": 1.0,
-    "msg": "注入：声部交叉 A=63 < T=64（原 A=69）"
+    "msg": "注入：声部超越，声部 1 69→72，高于前一拍声部 0 的 71，本拍仍保持声部序 [73, 72, 64, 55]"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
-   "hit_rule": "R03/R04",
+   "reported_at_site": true,
+   "hit_rule": "R03",
    "all_rules": [
-    "R03/R04",
-    "R08",
+    "R03",
     "R09"
    ],
    "extra_rules": [
-    "R08",
     "R09"
    ],
    "n_viol_before": 0,
-   "n_viol_after": 3,
+   "n_viol_after": 2,
    "violations": [
     {
-     "rule": "R03/R04",
+     "rule": "R03",
      "t": 1.0,
-     "msg": "交叉或间距过大 [73, 63, 64, 55]"
+     "msg": "voice overlap"
     },
     {
      "rule": "R09",
      "t": 1.0,
-     "msg": "和弦不完整（缺 ['R']）"
-    },
-    {
-     "rule": "R08",
-     "t": 2.0,
-     "msg": "中音不良旋律音程 +6"
+     "msg": "chord incomplete (missing R)"
     }
    ],
    "draft": 5
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R03",
    "site": {
     "rule": "R03",
     "index": 1,
     "t": 1.0,
-    "msg": "注入：声部交叉 A=60 < T=61（原 A=64）"
+    "msg": "注入：声部超越，声部 1 64→68，高于前一拍声部 0 的 67，本拍仍保持声部序 [69, 68, 61, 55]"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
-   "hit_rule": "R03/R04",
+   "reported_at_site": true,
+   "hit_rule": "R03",
    "all_rules": [
-    "R03/R04"
+    "R03",
+    "R08"
    ],
-   "extra_rules": [],
+   "extra_rules": [
+    "R08"
+   ],
    "n_viol_before": 0,
-   "n_viol_after": 1,
+   "n_viol_after": 3,
    "violations": [
     {
-     "rule": "R03/R04",
+     "rule": "R03",
      "t": 1.0,
-     "msg": "交叉或间距过大 [69, 60, 61, 55]"
+     "msg": "voice overlap"
+    },
+    {
+     "rule": "R08",
+     "t": 1.0,
+     "msg": "Alto forbidden melodic interval +6"
+    },
+    {
+     "rule": "R08",
+     "t": 2.0,
+     "msg": "Alto forbidden melodic interval -6"
     }
    ],
    "draft": 6
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R03",
    "site": {
     "rule": "R03",
     "index": 1,
     "t": 1.0,
-    "msg": "注入：声部交叉 A=61 < T=62（原 A=66）"
+    "msg": "注入：声部超越，声部 1 66→68，高于前一拍声部 0 的 67，本拍仍保持声部序 [69, 68, 62, 50]"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R03",
    "all_rules": [
     "R03",
-    "R03/R04",
+    "R08",
     "R09"
    ],
    "extra_rules": [
+    "R08",
     "R09"
    ],
    "n_viol_before": 0,
    "n_viol_after": 3,
    "violations": [
     {
-     "rule": "R03/R04",
+     "rule": "R03",
      "t": 1.0,
-     "msg": "交叉或间距过大 [69, 61, 62, 50]"
+     "msg": "voice overlap"
+    },
+    {
+     "rule": "R08",
+     "t": 1.0,
+     "msg": "Alto forbidden melodic interval +6"
     },
     {
      "rule": "R09",
      "t": 1.0,
-     "msg": "和弦不完整（缺 ['3']）"
-    },
-    {
-     "rule": "R03",
-     "t": 2.0,
-     "msg": "声部超越"
+     "msg": "chord incomplete (missing 3)"
     }
    ],
    "draft": 7
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R03",
    "site": {
     "rule": "R03",
-    "index": 1,
-    "t": 1.0,
-    "msg": "注入：声部交叉 A=54 < T=55（原 A=62）"
+    "index": 2,
+    "t": 2.0,
+    "msg": "注入：声部超越，声部 1 66→68，高于前一拍声部 0 的 67，本拍仍保持声部序 [69, 68, 62, 50]"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R03",
    "all_rules": [
-    "R01",
     "R03",
-    "R03/R04",
-    "R05"
+    "R08",
+    "R09"
    ],
    "extra_rules": [
-    "R01",
-    "R05"
+    "R08",
+    "R09"
    ],
    "n_viol_before": 0,
-   "n_viol_after": 5,
+   "n_viol_after": 3,
    "violations": [
-    {
-     "rule": "R01",
-     "t": 1.0,
-     "msg": "中音与低音连续纯五度"
-    },
-    {
-     "rule": "R03/R04",
-     "t": 1.0,
-     "msg": "交叉或间距过大 [67, 54, 55, 47]"
-    },
-    {
-     "rule": "R05",
-     "t": 1.0,
-     "msg": "中音出音域 54"
-    },
-    {
-     "rule": "R03",
-     "t": 1.0,
-     "msg": "声部超越"
-    },
     {
      "rule": "R03",
      "t": 2.0,
-     "msg": "声部超越"
+     "msg": "voice overlap"
+    },
+    {
+     "rule": "R08",
+     "t": 2.0,
+     "msg": "Alto forbidden melodic interval +6"
+    },
+    {
+     "rule": "R09",
+     "t": 2.0,
+     "msg": "chord incomplete (missing 3)"
     }
    ],
    "draft": 8
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R03",
    "site": {
     "rule": "R03",
-    "index": 1,
-    "t": 1.0,
-    "msg": "注入：声部交叉 A=59 < T=60（原 A=67）"
+    "index": 2,
+    "t": 2.0,
+    "msg": "注入：声部超越，声部 3 47→61，高于前一拍声部 2 的 60，本拍仍保持声部序 [74, 67, 62, 61]"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R03",
    "all_rules": [
     "R03",
-    "R03/R04"
+    "R05",
+    "R08",
+    "R09"
    ],
-   "extra_rules": [],
+   "extra_rules": [
+    "R05",
+    "R08",
+    "R09"
+   ],
    "n_viol_before": 0,
-   "n_viol_after": 2,
+   "n_viol_after": 5,
    "violations": [
     {
-     "rule": "R03/R04",
-     "t": 1.0,
-     "msg": "交叉或间距过大 [76, 59, 60, 48]"
+     "rule": "R05",
+     "t": 2.0,
+     "msg": "Bass is outside its range (61)"
     },
     {
      "rule": "R03",
      "t": 2.0,
-     "msg": "声部超越"
+     "msg": "voice overlap"
+    },
+    {
+     "rule": "R08",
+     "t": 2.0,
+     "msg": "Bass forbidden melodic interval +13"
+    },
+    {
+     "rule": "R09",
+     "t": 2.0,
+     "msg": "chord incomplete (missing 3)"
+    },
+    {
+     "rule": "R08",
+     "t": 3.0,
+     "msg": "Bass forbidden melodic interval -14"
     }
    ],
    "draft": 9
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R03",
    "site": {
     "rule": "R03",
     "index": 1,
     "t": 1.0,
-    "msg": "注入：声部交叉 A=61 < T=62（原 A=66）"
+    "msg": "注入：声部超越，声部 1 66→68，高于前一拍声部 0 的 67，本拍仍保持声部序 [69, 68, 62, 50]"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
-   "hit_rule": "R03/R04",
+   "reported_at_site": true,
+   "hit_rule": "R03",
    "all_rules": [
-    "R03/R04",
+    "R03",
+    "R08",
+    "R09"
+   ],
+   "extra_rules": [
+    "R08",
+    "R09"
+   ],
+   "n_viol_before": 0,
+   "n_viol_after": 4,
+   "violations": [
+    {
+     "rule": "R03",
+     "t": 1.0,
+     "msg": "voice overlap"
+    },
+    {
+     "rule": "R08",
+     "t": 1.0,
+     "msg": "Alto forbidden melodic interval +6"
+    },
+    {
+     "rule": "R09",
+     "t": 1.0,
+     "msg": "chord incomplete (missing 3)"
+    },
+    {
+     "rule": "R08",
+     "t": 2.0,
+     "msg": "Alto forbidden melodic interval -6"
+    }
+   ],
+   "draft": 10
+  },
+  {
+   "placed": true,
+   "confirmed": true,
+   "rule": "R03",
+   "site": {
+    "rule": "R03",
+    "index": 1,
+    "t": 1.0,
+    "msg": "注入：声部超越，声部 1 64→68，高于前一拍声部 0 的 67，本拍仍保持声部序 [69, 68, 61, 55]"
+   },
+   "outer": null,
+   "base_clean": true,
+   "base_rules": [],
+   "detected": true,
+   "reported_at_site": true,
+   "hit_rule": "R03",
+   "all_rules": [
+    "R03",
+    "R08"
+   ],
+   "extra_rules": [
+    "R08"
+   ],
+   "n_viol_before": 0,
+   "n_viol_after": 3,
+   "violations": [
+    {
+     "rule": "R03",
+     "t": 1.0,
+     "msg": "voice overlap"
+    },
+    {
+     "rule": "R08",
+     "t": 1.0,
+     "msg": "Alto forbidden melodic interval +6"
+    },
+    {
+     "rule": "R08",
+     "t": 2.0,
+     "msg": "Alto forbidden melodic interval -6"
+    }
+   ],
+   "draft": 11
+  },
+  {
+   "placed": true,
+   "confirmed": true,
+   "rule": "R03",
+   "site": {
+    "rule": "R03",
+    "index": 1,
+    "t": 1.0,
+    "msg": "注入：声部超越，声部 1 60→68，高于前一拍声部 0 的 67，本拍仍保持声部序 [69, 68, 57, 55]"
+   },
+   "outer": null,
+   "base_clean": true,
+   "base_rules": [],
+   "detected": true,
+   "reported_at_site": true,
+   "hit_rule": "R03",
+   "all_rules": [
+    "R03",
+    "R08",
+    "R09"
+   ],
+   "extra_rules": [
+    "R08",
+    "R09"
+   ],
+   "n_viol_before": 0,
+   "n_viol_after": 3,
+   "violations": [
+    {
+     "rule": "R03",
+     "t": 1.0,
+     "msg": "voice overlap"
+    },
+    {
+     "rule": "R08",
+     "t": 1.0,
+     "msg": "Alto forbidden melodic interval +6"
+    },
+    {
+     "rule": "R09",
+     "t": 1.0,
+     "msg": "chord incomplete (missing 3)"
+    }
+   ],
+   "draft": 12
+  },
+  {
+   "placed": true,
+   "confirmed": true,
+   "rule": "R03",
+   "site": {
+    "rule": "R03",
+    "index": 1,
+    "t": 1.0,
+    "msg": "注入：声部超越，声部 1 67→72，高于前一拍声部 0 的 71，本拍仍保持声部序 [74, 72, 62, 59]"
+   },
+   "outer": null,
+   "base_clean": true,
+   "base_rules": [],
+   "detected": true,
+   "reported_at_site": true,
+   "hit_rule": "R03",
+   "all_rules": [
+    "R03",
     "R09"
    ],
    "extra_rules": [
@@ -2252,177 +2856,36 @@
    "n_viol_after": 2,
    "violations": [
     {
-     "rule": "R03/R04",
-     "t": 1.0,
-     "msg": "交叉或间距过大 [69, 61, 62, 50]"
-    },
-    {
-     "rule": "R09",
-     "t": 1.0,
-     "msg": "和弦不完整（缺 ['3']）"
-    }
-   ],
-   "draft": 10
-  },
-  {
-   "placed": true,
-   "rule": "R03",
-   "site": {
-    "rule": "R03",
-    "index": 1,
-    "t": 1.0,
-    "msg": "注入：声部交叉 A=60 < T=61（原 A=64）"
-   },
-   "base_clean": true,
-   "base_rules": [],
-   "detected": true,
-   "hit_rule": "R03/R04",
-   "all_rules": [
-    "R03/R04"
-   ],
-   "extra_rules": [],
-   "n_viol_before": 0,
-   "n_viol_after": 1,
-   "violations": [
-    {
-     "rule": "R03/R04",
-     "t": 1.0,
-     "msg": "交叉或间距过大 [69, 60, 61, 55]"
-    }
-   ],
-   "draft": 11
-  },
-  {
-   "placed": true,
-   "rule": "R03",
-   "site": {
-    "rule": "R03",
-    "index": 1,
-    "t": 1.0,
-    "msg": "注入：声部交叉 A=56 < T=57（原 A=60）"
-   },
-   "base_clean": true,
-   "base_rules": [],
-   "detected": true,
-   "hit_rule": "R03",
-   "all_rules": [
-    "R03",
-    "R03/R04",
-    "R05",
-    "R08",
-    "R09"
-   ],
-   "extra_rules": [
-    "R05",
-    "R08",
-    "R09"
-   ],
-   "n_viol_before": 0,
-   "n_viol_after": 6,
-   "violations": [
-    {
-     "rule": "R03/R04",
-     "t": 1.0,
-     "msg": "交叉或间距过大 [69, 56, 57, 55]"
-    },
-    {
-     "rule": "R05",
-     "t": 1.0,
-     "msg": "中音出音域 56"
-    },
-    {
      "rule": "R03",
      "t": 1.0,
-     "msg": "声部超越"
-    },
-    {
-     "rule": "R08",
-     "t": 1.0,
-     "msg": "中音不良旋律音程 -6"
+     "msg": "voice overlap"
     },
     {
      "rule": "R09",
      "t": 1.0,
-     "msg": "和弦不完整（缺 ['3']）"
-    },
-    {
-     "rule": "R08",
-     "t": 2.0,
-     "msg": "中音不良旋律音程 +6"
-    }
-   ],
-   "draft": 12
-  },
-  {
-   "placed": true,
-   "rule": "R03",
-   "site": {
-    "rule": "R03",
-    "index": 1,
-    "t": 1.0,
-    "msg": "注入：声部交叉 A=61 < T=62（原 A=67）"
-   },
-   "base_clean": true,
-   "base_rules": [],
-   "detected": true,
-   "hit_rule": "R03",
-   "all_rules": [
-    "R03",
-    "R03/R04",
-    "R08",
-    "R09"
-   ],
-   "extra_rules": [
-    "R08",
-    "R09"
-   ],
-   "n_viol_before": 0,
-   "n_viol_after": 5,
-   "violations": [
-    {
-     "rule": "R03/R04",
-     "t": 1.0,
-     "msg": "交叉或间距过大 [74, 61, 62, 59]"
-    },
-    {
-     "rule": "R03",
-     "t": 1.0,
-     "msg": "声部超越"
-    },
-    {
-     "rule": "R08",
-     "t": 1.0,
-     "msg": "中音不良旋律音程 -6"
-    },
-    {
-     "rule": "R09",
-     "t": 1.0,
-     "msg": "和弦不完整（缺 ['R']）"
-    },
-    {
-     "rule": "R08",
-     "t": 2.0,
-     "msg": "中音不良旋律音程 +6"
+     "msg": "chord incomplete (missing R)"
     }
    ],
    "draft": 13
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R03",
    "site": {
     "rule": "R03",
     "index": 1,
     "t": 1.0,
-    "msg": "注入：声部交叉 A=56 < T=57（原 A=69）"
+    "msg": "注入：声部超越，声部 2 57→68，高于前一拍声部 1 的 67，本拍仍保持声部序 [73, 69, 68, 55]"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R03",
    "all_rules": [
     "R03",
-    "R03/R04",
     "R05",
     "R08"
    ],
@@ -2431,321 +2894,265 @@
     "R08"
    ],
    "n_viol_before": 0,
-   "n_viol_after": 6,
+   "n_viol_after": 4,
    "violations": [
-    {
-     "rule": "R03/R04",
-     "t": 1.0,
-     "msg": "交叉或间距过大 [73, 56, 57, 55]"
-    },
     {
      "rule": "R05",
      "t": 1.0,
-     "msg": "中音出音域 56"
+     "msg": "Tenor is outside its range (68)"
     },
     {
      "rule": "R03",
      "t": 1.0,
-     "msg": "声部超越"
+     "msg": "voice overlap"
     },
     {
      "rule": "R08",
      "t": 1.0,
-     "msg": "中音不良旋律音程 -11"
-    },
-    {
-     "rule": "R03",
-     "t": 2.0,
-     "msg": "声部超越"
+     "msg": "Tenor forbidden melodic interval +6"
     },
     {
      "rule": "R08",
      "t": 2.0,
-     "msg": "中音不良旋律音程 +13"
+     "msg": "Tenor forbidden melodic interval -11"
     }
    ],
    "draft": 14
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R03",
    "site": {
     "rule": "R03",
     "index": 1,
     "t": 1.0,
-    "msg": "注入：声部交叉 A=56 < T=57（原 A=62）"
+    "msg": "注入：声部超越，声部 1 62→68，高于前一拍声部 0 的 67，本拍仍保持声部序 [69, 68, 57, 54]"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R03",
    "all_rules": [
     "R03",
-    "R03/R04",
-    "R05",
     "R08",
     "R09"
    ],
    "extra_rules": [
-    "R05",
     "R08",
     "R09"
    ],
    "n_viol_before": 0,
-   "n_viol_after": 7,
+   "n_viol_after": 4,
    "violations": [
-    {
-     "rule": "R03/R04",
-     "t": 1.0,
-     "msg": "交叉或间距过大 [69, 56, 57, 54]"
-    },
-    {
-     "rule": "R05",
-     "t": 1.0,
-     "msg": "中音出音域 56"
-    },
     {
      "rule": "R03",
      "t": 1.0,
-     "msg": "声部超越"
+     "msg": "voice overlap"
     },
     {
      "rule": "R08",
      "t": 1.0,
-     "msg": "中音不良旋律音程 -6"
+     "msg": "Alto forbidden melodic interval +6"
     },
     {
      "rule": "R09",
      "t": 1.0,
-     "msg": "和弦不完整（缺 ['R']）"
+     "msg": "chord incomplete (missing R)"
     },
     {
      "rule": "R03",
      "t": 2.0,
-     "msg": "声部超越"
-    },
-    {
-     "rule": "R08",
-     "t": 2.0,
-     "msg": "中音不良旋律音程 +6"
+     "msg": "voice overlap"
     }
    ],
    "draft": 15
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R03",
    "site": {
     "rule": "R03",
     "index": 1,
     "t": 1.0,
-    "msg": "注入：声部交叉 A=56 < T=57（原 A=62）"
+    "msg": "注入：声部超越，声部 1 62→68，高于前一拍声部 0 的 67，本拍仍保持声部序 [69, 68, 57, 54]"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R03",
    "all_rules": [
     "R03",
-    "R03/R04",
-    "R05",
     "R08",
     "R09"
    ],
    "extra_rules": [
-    "R05",
     "R08",
     "R09"
    ],
    "n_viol_before": 0,
-   "n_viol_after": 7,
+   "n_viol_after": 3,
    "violations": [
-    {
-     "rule": "R03/R04",
-     "t": 1.0,
-     "msg": "交叉或间距过大 [69, 56, 57, 54]"
-    },
-    {
-     "rule": "R05",
-     "t": 1.0,
-     "msg": "中音出音域 56"
-    },
     {
      "rule": "R03",
      "t": 1.0,
-     "msg": "声部超越"
+     "msg": "voice overlap"
     },
     {
      "rule": "R08",
      "t": 1.0,
-     "msg": "中音不良旋律音程 -6"
+     "msg": "Alto forbidden melodic interval +6"
     },
     {
      "rule": "R09",
      "t": 1.0,
-     "msg": "和弦不完整（缺 ['R']）"
-    },
-    {
-     "rule": "R03",
-     "t": 2.0,
-     "msg": "声部超越"
-    },
-    {
-     "rule": "R08",
-     "t": 2.0,
-     "msg": "中音不良旋律音程 +11"
+     "msg": "chord incomplete (missing R)"
     }
    ],
    "draft": 16
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R03",
    "site": {
     "rule": "R03",
-    "index": 1,
-    "t": 1.0,
-    "msg": "注入：声部交叉 A=56 < T=57（原 A=62）"
+    "index": 2,
+    "t": 2.0,
+    "msg": "注入：声部超越，声部 1 67→70，高于前一拍声部 0 的 69，本拍仍保持声部序 [71, 70, 62, 52]"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R03",
    "all_rules": [
     "R03",
-    "R03/R04",
-    "R05",
-    "R08",
     "R09"
    ],
    "extra_rules": [
-    "R05",
-    "R08",
     "R09"
    ],
    "n_viol_before": 0,
-   "n_viol_after": 7,
+   "n_viol_after": 2,
    "violations": [
     {
-     "rule": "R03/R04",
-     "t": 1.0,
-     "msg": "交叉或间距过大 [69, 56, 57, 54]"
-    },
-    {
-     "rule": "R05",
-     "t": 1.0,
-     "msg": "中音出音域 56"
-    },
-    {
      "rule": "R03",
-     "t": 1.0,
-     "msg": "声部超越"
-    },
-    {
-     "rule": "R08",
-     "t": 1.0,
-     "msg": "中音不良旋律音程 -11"
+     "t": 2.0,
+     "msg": "voice overlap"
     },
     {
      "rule": "R09",
-     "t": 1.0,
-     "msg": "和弦不完整（缺 ['R']）"
-    },
-    {
-     "rule": "R03",
      "t": 2.0,
-     "msg": "声部超越"
-    },
-    {
-     "rule": "R08",
-     "t": 2.0,
-     "msg": "中音不良旋律音程 +11"
+     "msg": "chord incomplete (missing 3)"
     }
    ],
    "draft": 17
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R03",
    "site": {
     "rule": "R03",
-    "index": 1,
-    "t": 1.0,
-    "msg": "注入：声部交叉 A=61 < T=62（原 A=67）"
+    "index": 2,
+    "t": 2.0,
+    "msg": "注入：声部超越，声部 3 52→63，高于前一拍声部 2 的 62，本拍仍保持声部序 [71, 67, 64, 63]"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R03",
    "all_rules": [
     "R03",
-    "R03/R04",
+    "R05",
     "R08"
    ],
    "extra_rules": [
+    "R05",
     "R08"
    ],
    "n_viol_before": 0,
-   "n_viol_after": 5,
+   "n_viol_after": 4,
    "violations": [
     {
-     "rule": "R03/R04",
-     "t": 1.0,
-     "msg": "交叉或间距过大 [71, 61, 62, 55]"
-    },
-    {
-     "rule": "R03",
-     "t": 1.0,
-     "msg": "声部超越"
-    },
-    {
-     "rule": "R08",
-     "t": 1.0,
-     "msg": "中音不良旋律音程 -6"
+     "rule": "R05",
+     "t": 2.0,
+     "msg": "Bass is outside its range (63)"
     },
     {
      "rule": "R03",
      "t": 2.0,
-     "msg": "声部超越"
+     "msg": "voice overlap"
+    },
+    {
+     "rule": "R03",
+     "t": 3.0,
+     "msg": "voice overlap"
     },
     {
      "rule": "R08",
-     "t": 2.0,
-     "msg": "中音不良旋律音程 +6"
+     "t": 3.0,
+     "msg": "Bass forbidden melodic interval -14"
     }
    ],
    "draft": 18
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R03",
    "site": {
     "rule": "R03",
     "index": 1,
     "t": 1.0,
-    "msg": "注入：声部交叉 A=63 < T=64（原 A=67）"
+    "msg": "注入：声部超越，声部 3 52→63，高于前一拍声部 2 的 62，本拍仍保持声部序 [72, 67, 64, 63]"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
-   "hit_rule": "R03/R04",
+   "reported_at_site": true,
+   "hit_rule": "R03",
    "all_rules": [
-    "R03/R04"
+    "R03",
+    "R05"
    ],
-   "extra_rules": [],
+   "extra_rules": [
+    "R05"
+   ],
    "n_viol_before": 0,
-   "n_viol_after": 1,
+   "n_viol_after": 3,
    "violations": [
     {
-     "rule": "R03/R04",
+     "rule": "R05",
      "t": 1.0,
-     "msg": "交叉或间距过大 [72, 63, 64, 52]"
+     "msg": "Bass is outside its range (63)"
+    },
+    {
+     "rule": "R03",
+     "t": 1.0,
+     "msg": "voice overlap"
+    },
+    {
+     "rule": "R03",
+     "t": 2.0,
+     "msg": "voice overlap"
     }
    ],
    "draft": 19
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R04",
    "site": {
     "rule": "R04",
@@ -2753,9 +3160,11 @@
     "t": 8.0,
     "msg": "注入：次中音-低音间距 24 > 19"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R03/R04",
    "all_rules": [
     "R03/R04"
@@ -2767,13 +3176,14 @@
     {
      "rule": "R03/R04",
      "t": 8.0,
-     "msg": "交叉或间距过大 [69, 66, 62, 38]"
+     "msg": "voices cross or stand too far apart [69, 66, 62, 38]"
     }
    ],
    "draft": 0
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R04",
    "site": {
     "rule": "R04",
@@ -2781,9 +3191,11 @@
     "t": 11.0,
     "msg": "注入：次中音-低音间距 24 > 19"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R03/R04",
    "all_rules": [
     "R03/R04"
@@ -2795,13 +3207,14 @@
     {
      "rule": "R03/R04",
      "t": 11.0,
-     "msg": "交叉或间距过大 [69, 66, 62, 38]"
+     "msg": "voices cross or stand too far apart [69, 66, 62, 38]"
     }
    ],
    "draft": 1
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R04",
    "site": {
     "rule": "R04",
@@ -2809,9 +3222,11 @@
     "t": 32.0,
     "msg": "注入：次中音-低音间距 28 > 19"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R03/R04",
    "all_rules": [
     "R03/R04"
@@ -2823,23 +3238,26 @@
     {
      "rule": "R03/R04",
      "t": 32.0,
-     "msg": "交叉或间距过大 [74, 69, 66, 38]"
+     "msg": "voices cross or stand too far apart [74, 69, 66, 38]"
     }
    ],
    "draft": 2
   },
   {
    "placed": false,
+   "confirmed": false,
    "rule": "R04",
    "base_clean": true,
    "base_rules": [],
    "detected": false,
+   "reported_at_site": false,
    "hit_rule": null,
    "extra_rules": [],
    "draft": 3
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R04",
    "site": {
     "rule": "R04",
@@ -2847,9 +3265,11 @@
     "t": 12.0,
     "msg": "注入：次中音-低音间距 24 > 19"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R03/R04",
    "all_rules": [
     "R03/R04"
@@ -2861,13 +3281,14 @@
     {
      "rule": "R03/R04",
      "t": 12.0,
-     "msg": "交叉或间距过大 [69, 66, 62, 38]"
+     "msg": "voices cross or stand too far apart [69, 66, 62, 38]"
     }
    ],
    "draft": 4
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R04",
    "site": {
     "rule": "R04",
@@ -2875,9 +3296,11 @@
     "t": 7.0,
     "msg": "注入：次中音-低音间距 24 > 19"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R03/R04",
    "all_rules": [
     "R03/R04"
@@ -2889,13 +3312,14 @@
     {
      "rule": "R03/R04",
      "t": 7.0,
-     "msg": "交叉或间距过大 [69, 66, 62, 38]"
+     "msg": "voices cross or stand too far apart [69, 66, 62, 38]"
     }
    ],
    "draft": 5
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R04",
    "site": {
     "rule": "R04",
@@ -2903,9 +3327,11 @@
     "t": 15.0,
     "msg": "注入：次中音-低音间距 24 > 19"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R03/R04",
    "all_rules": [
     "R03/R04"
@@ -2917,13 +3343,14 @@
     {
      "rule": "R03/R04",
      "t": 15.0,
-     "msg": "交叉或间距过大 [69, 66, 62, 38]"
+     "msg": "voices cross or stand too far apart [69, 66, 62, 38]"
     }
    ],
    "draft": 6
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R04",
    "site": {
     "rule": "R04",
@@ -2931,9 +3358,11 @@
     "t": 2.0,
     "msg": "注入：次中音-低音间距 24 > 19"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R03/R04",
    "all_rules": [
     "R03/R04"
@@ -2945,13 +3374,14 @@
     {
      "rule": "R03/R04",
      "t": 2.0,
-     "msg": "交叉或间距过大 [69, 66, 62, 38]"
+     "msg": "voices cross or stand too far apart [69, 66, 62, 38]"
     }
    ],
    "draft": 7
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R04",
    "site": {
     "rule": "R04",
@@ -2959,9 +3389,11 @@
     "t": 2.0,
     "msg": "注入：次中音-低音间距 24 > 19"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R03/R04",
    "all_rules": [
     "R03/R04"
@@ -2973,13 +3405,14 @@
     {
      "rule": "R03/R04",
      "t": 2.0,
-     "msg": "交叉或间距过大 [69, 66, 62, 38]"
+     "msg": "voices cross or stand too far apart [69, 66, 62, 38]"
     }
    ],
    "draft": 8
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R04",
    "site": {
     "rule": "R04",
@@ -2987,9 +3420,11 @@
     "t": 3.0,
     "msg": "注入：次中音-低音间距 29 > 19"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R03/R04",
    "all_rules": [
     "R03/R04",
@@ -3006,23 +3441,24 @@
     {
      "rule": "R03/R04",
      "t": 3.0,
-     "msg": "交叉或间距过大 [72, 67, 64, 35]"
+     "msg": "voices cross or stand too far apart [72, 67, 64, 35]"
     },
     {
      "rule": "R05",
      "t": 3.0,
-     "msg": "低音出音域 35"
+     "msg": "Bass is outside its range (35)"
     },
     {
      "rule": "R07",
      "t": 4.0,
-     "msg": "低音七音未级进下行解决"
+     "msg": "Bass seventh does not fall by step"
     }
    ],
    "draft": 9
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R04",
    "site": {
     "rule": "R04",
@@ -3030,9 +3466,11 @@
     "t": 12.0,
     "msg": "注入：次中音-低音间距 24 > 19"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R03/R04",
    "all_rules": [
     "R03/R04"
@@ -3044,13 +3482,14 @@
     {
      "rule": "R03/R04",
      "t": 12.0,
-     "msg": "交叉或间距过大 [69, 66, 62, 38]"
+     "msg": "voices cross or stand too far apart [69, 66, 62, 38]"
     }
    ],
    "draft": 10
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R04",
    "site": {
     "rule": "R04",
@@ -3058,9 +3497,11 @@
     "t": 36.0,
     "msg": "注入：次中音-低音间距 24 > 19"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R03/R04",
    "all_rules": [
     "R03/R04",
@@ -3075,18 +3516,19 @@
     {
      "rule": "R03/R04",
      "t": 36.0,
-     "msg": "交叉或间距过大 [69, 64, 60, 36]"
+     "msg": "voices cross or stand too far apart [69, 64, 60, 36]"
     },
     {
      "rule": "R05",
      "t": 36.0,
-     "msg": "低音出音域 36"
+     "msg": "Bass is outside its range (36)"
     }
    ],
    "draft": 11
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R04",
    "site": {
     "rule": "R04",
@@ -3094,9 +3536,11 @@
     "t": 27.0,
     "msg": "注入：次中音-低音间距 28 > 19"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R03/R04",
    "all_rules": [
     "R03/R04"
@@ -3108,13 +3552,14 @@
     {
      "rule": "R03/R04",
      "t": 27.0,
-     "msg": "交叉或间距过大 [74, 69, 66, 38]"
+     "msg": "voices cross or stand too far apart [74, 69, 66, 38]"
     }
    ],
    "draft": 12
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R04",
    "site": {
     "rule": "R04",
@@ -3122,9 +3567,11 @@
     "t": 15.0,
     "msg": "注入：次中音-低音间距 28 > 19"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R03/R04",
    "all_rules": [
     "R03/R04"
@@ -3136,13 +3583,14 @@
     {
      "rule": "R03/R04",
      "t": 15.0,
-     "msg": "交叉或间距过大 [74, 69, 66, 38]"
+     "msg": "voices cross or stand too far apart [74, 69, 66, 38]"
     }
    ],
    "draft": 13
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R04",
    "site": {
     "rule": "R04",
@@ -3150,9 +3598,11 @@
     "t": 19.0,
     "msg": "注入：次中音-低音间距 24 > 19"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R03/R04",
    "all_rules": [
     "R03/R04"
@@ -3164,13 +3614,14 @@
     {
      "rule": "R03/R04",
      "t": 19.0,
-     "msg": "交叉或间距过大 [69, 66, 62, 38]"
+     "msg": "voices cross or stand too far apart [69, 66, 62, 38]"
     }
    ],
    "draft": 14
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R04",
    "site": {
     "rule": "R04",
@@ -3178,9 +3629,11 @@
     "t": 7.0,
     "msg": "注入：次中音-低音间距 28 > 19"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R03/R04",
    "all_rules": [
     "R03/R04"
@@ -3192,13 +3645,14 @@
     {
      "rule": "R03/R04",
      "t": 7.0,
-     "msg": "交叉或间距过大 [74, 69, 66, 38]"
+     "msg": "voices cross or stand too far apart [74, 69, 66, 38]"
     }
    ],
    "draft": 15
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R04",
    "site": {
     "rule": "R04",
@@ -3206,9 +3660,11 @@
     "t": 19.0,
     "msg": "注入：次中音-低音间距 24 > 19"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R03/R04",
    "all_rules": [
     "R03/R04"
@@ -3220,13 +3676,14 @@
     {
      "rule": "R03/R04",
      "t": 19.0,
-     "msg": "交叉或间距过大 [74, 71, 67, 43]"
+     "msg": "voices cross or stand too far apart [74, 71, 67, 43]"
     }
    ],
    "draft": 16
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R04",
    "site": {
     "rule": "R04",
@@ -3234,9 +3691,11 @@
     "t": 23.0,
     "msg": "注入：次中音-低音间距 24 > 19"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R03/R04",
    "all_rules": [
     "R03/R04"
@@ -3248,13 +3707,14 @@
     {
      "rule": "R03/R04",
      "t": 23.0,
-     "msg": "交叉或间距过大 [69, 66, 62, 38]"
+     "msg": "voices cross or stand too far apart [69, 66, 62, 38]"
     }
    ],
    "draft": 17
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R04",
    "site": {
     "rule": "R04",
@@ -3262,9 +3722,11 @@
     "t": 19.0,
     "msg": "注入：次中音-低音间距 24 > 19"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R03/R04",
    "all_rules": [
     "R03/R04"
@@ -3276,13 +3738,14 @@
     {
      "rule": "R03/R04",
      "t": 19.0,
-     "msg": "交叉或间距过大 [69, 66, 62, 38]"
+     "msg": "voices cross or stand too far apart [69, 66, 62, 38]"
     }
    ],
    "draft": 18
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R04",
    "site": {
     "rule": "R04",
@@ -3290,9 +3753,11 @@
     "t": 24.0,
     "msg": "注入：次中音-低音间距 24 > 19"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R03/R04",
    "all_rules": [
     "R03/R04"
@@ -3304,13 +3769,14 @@
     {
      "rule": "R03/R04",
      "t": 24.0,
-     "msg": "交叉或间距过大 [74, 71, 67, 43]"
+     "msg": "voices cross or stand too far apart [74, 71, 67, 43]"
     }
    ],
    "draft": 19
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R05",
    "site": {
     "rule": "R05",
@@ -3318,9 +3784,11 @@
     "t": 1.0,
     "msg": "注入：S 69→81 出音域 [62,78]"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R05",
    "all_rules": [
     "R02",
@@ -3339,33 +3807,34 @@
     {
      "rule": "R02",
      "t": 2.0,
-     "msg": "外声部隐伏五/八度"
+     "msg": "hidden fifth or octave between the outer voices"
     },
     {
      "rule": "R03/R04",
      "t": 1.0,
-     "msg": "交叉或间距过大 [81, 62, 57, 54]"
+     "msg": "voices cross or stand too far apart [81, 62, 57, 54]"
     },
     {
      "rule": "R05",
      "t": 1.0,
-     "msg": "女高音出音域 81"
+     "msg": "Soprano is outside its range (81)"
     },
     {
      "rule": "R08",
      "t": 1.0,
-     "msg": "女高音不良旋律音程 +14"
+     "msg": "Soprano forbidden melodic interval +14"
     },
     {
      "rule": "R08",
      "t": 2.0,
-     "msg": "女高音不良旋律音程 -10"
+     "msg": "Soprano forbidden melodic interval -10"
     }
    ],
    "draft": 0
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R05",
    "site": {
     "rule": "R05",
@@ -3373,9 +3842,11 @@
     "t": 1.0,
     "msg": "注入：S 69→81 出音域 [62,78]"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R05",
    "all_rules": [
     "R03/R04",
@@ -3392,23 +3863,24 @@
     {
      "rule": "R03/R04",
      "t": 1.0,
-     "msg": "交叉或间距过大 [81, 64, 61, 55]"
+     "msg": "voices cross or stand too far apart [81, 64, 61, 55]"
     },
     {
      "rule": "R05",
      "t": 1.0,
-     "msg": "女高音出音域 81"
+     "msg": "Soprano is outside its range (81)"
     },
     {
      "rule": "R08",
      "t": 1.0,
-     "msg": "女高音不良旋律音程 +14"
+     "msg": "Soprano forbidden melodic interval +14"
     }
    ],
    "draft": 1
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R05",
    "site": {
     "rule": "R05",
@@ -3416,9 +3888,11 @@
     "t": 1.0,
     "msg": "注入：S 74→86 出音域 [62,78]"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R05",
    "all_rules": [
     "R03/R04",
@@ -3435,28 +3909,29 @@
     {
      "rule": "R03/R04",
      "t": 1.0,
-     "msg": "交叉或间距过大 [86, 69, 62, 54]"
+     "msg": "voices cross or stand too far apart [86, 69, 62, 54]"
     },
     {
      "rule": "R05",
      "t": 1.0,
-     "msg": "女高音出音域 86"
+     "msg": "Soprano is outside its range (86)"
     },
     {
      "rule": "R08",
      "t": 1.0,
-     "msg": "女高音不良旋律音程 +15"
+     "msg": "Soprano forbidden melodic interval +15"
     },
     {
      "rule": "R08",
      "t": 2.0,
-     "msg": "女高音不良旋律音程 -15"
+     "msg": "Soprano forbidden melodic interval -15"
     }
    ],
    "draft": 2
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R05",
    "site": {
     "rule": "R05",
@@ -3464,42 +3939,52 @@
     "t": 1.0,
     "msg": "注入：S 71→83 出音域 [62,78]"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R05",
    "all_rules": [
+    "R02",
     "R03/R04",
     "R05",
     "R08"
    ],
    "extra_rules": [
+    "R02",
     "R03/R04",
     "R08"
    ],
    "n_viol_before": 0,
-   "n_viol_after": 3,
+   "n_viol_after": 4,
    "violations": [
+    {
+     "rule": "R02",
+     "t": 1.0,
+     "msg": "hidden fifth or octave between the outer voices"
+    },
     {
      "rule": "R03/R04",
      "t": 1.0,
-     "msg": "交叉或间距过大 [83, 67, 62, 47]"
+     "msg": "voices cross or stand too far apart [83, 67, 62, 47]"
     },
     {
      "rule": "R05",
      "t": 1.0,
-     "msg": "女高音出音域 83"
+     "msg": "Soprano is outside its range (83)"
     },
     {
      "rule": "R08",
      "t": 2.0,
-     "msg": "女高音不良旋律音程 -14"
+     "msg": "Soprano forbidden melodic interval -14"
     }
    ],
    "draft": 3
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R05",
    "site": {
     "rule": "R05",
@@ -3507,9 +3992,11 @@
     "t": 1.0,
     "msg": "注入：S 76→88 出音域 [62,78]"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R05",
    "all_rules": [
     "R03/R04",
@@ -3526,28 +4013,29 @@
     {
      "rule": "R03/R04",
      "t": 1.0,
-     "msg": "交叉或间距过大 [88, 67, 64, 48]"
+     "msg": "voices cross or stand too far apart [88, 67, 64, 48]"
     },
     {
      "rule": "R05",
      "t": 1.0,
-     "msg": "女高音出音域 88"
+     "msg": "Soprano is outside its range (88)"
     },
     {
      "rule": "R08",
      "t": 1.0,
-     "msg": "女高音不良旋律音程 +17"
+     "msg": "Soprano forbidden melodic interval +17"
     },
     {
      "rule": "R08",
      "t": 2.0,
-     "msg": "女高音不良旋律音程 -14"
+     "msg": "Soprano forbidden melodic interval -14"
     }
    ],
    "draft": 4
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R05",
    "site": {
     "rule": "R05",
@@ -3555,9 +4043,11 @@
     "t": 1.0,
     "msg": "注入：S 73→85 出音域 [62,78]"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R05",
    "all_rules": [
     "R03/R04",
@@ -3576,33 +4066,34 @@
     {
      "rule": "R03/R04",
      "t": 1.0,
-     "msg": "交叉或间距过大 [85, 69, 64, 55]"
+     "msg": "voices cross or stand too far apart [85, 69, 64, 55]"
     },
     {
      "rule": "R05",
      "t": 1.0,
-     "msg": "女高音出音域 85"
+     "msg": "Soprano is outside its range (85)"
     },
     {
      "rule": "R08",
      "t": 1.0,
-     "msg": "女高音不良旋律音程 +14"
+     "msg": "Soprano forbidden melodic interval +14"
     },
     {
      "rule": "R08",
      "t": 2.0,
-     "msg": "女高音不良旋律音程 -11"
+     "msg": "Soprano forbidden melodic interval -11"
     },
     {
      "rule": "R06",
      "t": 2.0,
-     "msg": "女高音副导音未上行解决"
+     "msg": "Soprano secondary leading tone does not rise"
     }
    ],
    "draft": 5
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R05",
    "site": {
     "rule": "R05",
@@ -3610,9 +4101,11 @@
     "t": 1.0,
     "msg": "注入：S 69→81 出音域 [62,78]"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R05",
    "all_rules": [
     "R03/R04",
@@ -3629,23 +4122,24 @@
     {
      "rule": "R03/R04",
      "t": 1.0,
-     "msg": "交叉或间距过大 [81, 64, 61, 55]"
+     "msg": "voices cross or stand too far apart [81, 64, 61, 55]"
     },
     {
      "rule": "R05",
      "t": 1.0,
-     "msg": "女高音出音域 81"
+     "msg": "Soprano is outside its range (81)"
     },
     {
      "rule": "R08",
      "t": 1.0,
-     "msg": "女高音不良旋律音程 +14"
+     "msg": "Soprano forbidden melodic interval +14"
     }
    ],
    "draft": 6
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R05",
    "site": {
     "rule": "R05",
@@ -3653,9 +4147,11 @@
     "t": 1.0,
     "msg": "注入：S 69→81 出音域 [62,78]"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R05",
    "all_rules": [
     "R03/R04",
@@ -3672,23 +4168,24 @@
     {
      "rule": "R03/R04",
      "t": 1.0,
-     "msg": "交叉或间距过大 [81, 66, 62, 50]"
+     "msg": "voices cross or stand too far apart [81, 66, 62, 50]"
     },
     {
      "rule": "R05",
      "t": 1.0,
-     "msg": "女高音出音域 81"
+     "msg": "Soprano is outside its range (81)"
     },
     {
      "rule": "R08",
      "t": 1.0,
-     "msg": "女高音不良旋律音程 +14"
+     "msg": "Soprano forbidden melodic interval +14"
     }
    ],
    "draft": 7
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R05",
    "site": {
     "rule": "R05",
@@ -3696,9 +4193,11 @@
     "t": 1.0,
     "msg": "注入：S 67→79 出音域 [62,78]"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R05",
    "all_rules": [
     "R03/R04",
@@ -3715,23 +4214,24 @@
     {
      "rule": "R03/R04",
      "t": 1.0,
-     "msg": "交叉或间距过大 [79, 62, 55, 47]"
+     "msg": "voices cross or stand too far apart [79, 62, 55, 47]"
     },
     {
      "rule": "R05",
      "t": 1.0,
-     "msg": "女高音出音域 79"
+     "msg": "Soprano is outside its range (79)"
     },
     {
      "rule": "R08",
      "t": 2.0,
-     "msg": "女高音不良旋律音程 -10"
+     "msg": "Soprano forbidden melodic interval -10"
     }
    ],
    "draft": 8
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R05",
    "site": {
     "rule": "R05",
@@ -3739,9 +4239,11 @@
     "t": 1.0,
     "msg": "注入：S 76→88 出音域 [62,78]"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R05",
    "all_rules": [
     "R03/R04",
@@ -3758,28 +4260,29 @@
     {
      "rule": "R03/R04",
      "t": 1.0,
-     "msg": "交叉或间距过大 [88, 67, 60, 48]"
+     "msg": "voices cross or stand too far apart [88, 67, 60, 48]"
     },
     {
      "rule": "R05",
      "t": 1.0,
-     "msg": "女高音出音域 88"
+     "msg": "Soprano is outside its range (88)"
     },
     {
      "rule": "R08",
      "t": 1.0,
-     "msg": "女高音不良旋律音程 +14"
+     "msg": "Soprano forbidden melodic interval +14"
     },
     {
      "rule": "R08",
      "t": 2.0,
-     "msg": "女高音不良旋律音程 -14"
+     "msg": "Soprano forbidden melodic interval -14"
     }
    ],
    "draft": 9
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R05",
    "site": {
     "rule": "R05",
@@ -3787,9 +4290,11 @@
     "t": 1.0,
     "msg": "注入：S 69→81 出音域 [62,78]"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R05",
    "all_rules": [
     "R02",
@@ -3808,33 +4313,34 @@
     {
      "rule": "R02",
      "t": 2.0,
-     "msg": "外声部隐伏五/八度"
+     "msg": "hidden fifth or octave between the outer voices"
     },
     {
      "rule": "R03/R04",
      "t": 1.0,
-     "msg": "交叉或间距过大 [81, 66, 62, 50]"
+     "msg": "voices cross or stand too far apart [81, 66, 62, 50]"
     },
     {
      "rule": "R05",
      "t": 1.0,
-     "msg": "女高音出音域 81"
+     "msg": "Soprano is outside its range (81)"
     },
     {
      "rule": "R08",
      "t": 1.0,
-     "msg": "女高音不良旋律音程 +14"
+     "msg": "Soprano forbidden melodic interval +14"
     },
     {
      "rule": "R08",
      "t": 2.0,
-     "msg": "女高音不良旋律音程 -10"
+     "msg": "Soprano forbidden melodic interval -10"
     }
    ],
    "draft": 10
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R05",
    "site": {
     "rule": "R05",
@@ -3842,9 +4348,11 @@
     "t": 1.0,
     "msg": "注入：S 69→81 出音域 [62,78]"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R05",
    "all_rules": [
     "R03/R04",
@@ -3861,23 +4369,24 @@
     {
      "rule": "R03/R04",
      "t": 1.0,
-     "msg": "交叉或间距过大 [81, 64, 61, 55]"
+     "msg": "voices cross or stand too far apart [81, 64, 61, 55]"
     },
     {
      "rule": "R05",
      "t": 1.0,
-     "msg": "女高音出音域 81"
+     "msg": "Soprano is outside its range (81)"
     },
     {
      "rule": "R08",
      "t": 1.0,
-     "msg": "女高音不良旋律音程 +14"
+     "msg": "Soprano forbidden melodic interval +14"
     }
    ],
    "draft": 11
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R05",
    "site": {
     "rule": "R05",
@@ -3885,9 +4394,11 @@
     "t": 1.0,
     "msg": "注入：S 69→81 出音域 [62,78]"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R05",
    "all_rules": [
     "R03/R04",
@@ -3904,28 +4415,29 @@
     {
      "rule": "R03/R04",
      "t": 1.0,
-     "msg": "交叉或间距过大 [81, 60, 57, 55]"
+     "msg": "voices cross or stand too far apart [81, 60, 57, 55]"
     },
     {
      "rule": "R05",
      "t": 1.0,
-     "msg": "女高音出音域 81"
+     "msg": "Soprano is outside its range (81)"
     },
     {
      "rule": "R08",
      "t": 1.0,
-     "msg": "女高音不良旋律音程 +14"
+     "msg": "Soprano forbidden melodic interval +14"
     },
     {
      "rule": "R08",
      "t": 2.0,
-     "msg": "女高音不良旋律音程 -10"
+     "msg": "Soprano forbidden melodic interval -10"
     }
    ],
    "draft": 12
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R05",
    "site": {
     "rule": "R05",
@@ -3933,42 +4445,52 @@
     "t": 1.0,
     "msg": "注入：S 74→86 出音域 [62,78]"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R05",
    "all_rules": [
+    "R02",
     "R03/R04",
     "R05",
     "R08"
    ],
    "extra_rules": [
+    "R02",
     "R03/R04",
     "R08"
    ],
    "n_viol_before": 0,
-   "n_viol_after": 3,
+   "n_viol_after": 4,
    "violations": [
+    {
+     "rule": "R02",
+     "t": 2.0,
+     "msg": "hidden fifth or octave between the outer voices"
+    },
     {
      "rule": "R03/R04",
      "t": 1.0,
-     "msg": "交叉或间距过大 [86, 67, 62, 59]"
+     "msg": "voices cross or stand too far apart [86, 67, 62, 59]"
     },
     {
      "rule": "R05",
      "t": 1.0,
-     "msg": "女高音出音域 86"
+     "msg": "Soprano is outside its range (86)"
     },
     {
      "rule": "R08",
      "t": 1.0,
-     "msg": "女高音不良旋律音程 +15"
+     "msg": "Soprano forbidden melodic interval +15"
     }
    ],
    "draft": 13
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R05",
    "site": {
     "rule": "R05",
@@ -3976,9 +4498,11 @@
     "t": 1.0,
     "msg": "注入：S 73→85 出音域 [62,78]"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R05",
    "all_rules": [
     "R03/R04",
@@ -3997,33 +4521,34 @@
     {
      "rule": "R03/R04",
      "t": 1.0,
-     "msg": "交叉或间距过大 [85, 69, 57, 55]"
+     "msg": "voices cross or stand too far apart [85, 69, 57, 55]"
     },
     {
      "rule": "R05",
      "t": 1.0,
-     "msg": "女高音出音域 85"
+     "msg": "Soprano is outside its range (85)"
     },
     {
      "rule": "R08",
      "t": 1.0,
-     "msg": "女高音不良旋律音程 +14"
+     "msg": "Soprano forbidden melodic interval +14"
     },
     {
      "rule": "R08",
      "t": 2.0,
-     "msg": "女高音不良旋律音程 -11"
+     "msg": "Soprano forbidden melodic interval -11"
     },
     {
      "rule": "R06",
      "t": 2.0,
-     "msg": "女高音副导音未上行解决"
+     "msg": "Soprano secondary leading tone does not rise"
     }
    ],
    "draft": 14
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R05",
    "site": {
     "rule": "R05",
@@ -4031,9 +4556,11 @@
     "t": 1.0,
     "msg": "注入：S 69→81 出音域 [62,78]"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R05",
    "all_rules": [
     "R03/R04",
@@ -4050,28 +4577,29 @@
     {
      "rule": "R03/R04",
      "t": 1.0,
-     "msg": "交叉或间距过大 [81, 62, 57, 54]"
+     "msg": "voices cross or stand too far apart [81, 62, 57, 54]"
     },
     {
      "rule": "R05",
      "t": 1.0,
-     "msg": "女高音出音域 81"
+     "msg": "Soprano is outside its range (81)"
     },
     {
      "rule": "R08",
      "t": 1.0,
-     "msg": "女高音不良旋律音程 +14"
+     "msg": "Soprano forbidden melodic interval +14"
     },
     {
      "rule": "R08",
      "t": 2.0,
-     "msg": "女高音不良旋律音程 -14"
+     "msg": "Soprano forbidden melodic interval -14"
     }
    ],
    "draft": 15
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R05",
    "site": {
     "rule": "R05",
@@ -4079,9 +4607,11 @@
     "t": 1.0,
     "msg": "注入：S 69→81 出音域 [62,78]"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R05",
    "all_rules": [
     "R03/R04",
@@ -4098,28 +4628,29 @@
     {
      "rule": "R03/R04",
      "t": 1.0,
-     "msg": "交叉或间距过大 [81, 62, 57, 54]"
+     "msg": "voices cross or stand too far apart [81, 62, 57, 54]"
     },
     {
      "rule": "R05",
      "t": 1.0,
-     "msg": "女高音出音域 81"
+     "msg": "Soprano is outside its range (81)"
     },
     {
      "rule": "R08",
      "t": 1.0,
-     "msg": "女高音不良旋律音程 +14"
+     "msg": "Soprano forbidden melodic interval +14"
     },
     {
      "rule": "R08",
      "t": 2.0,
-     "msg": "女高音不良旋律音程 -10"
+     "msg": "Soprano forbidden melodic interval -10"
     }
    ],
    "draft": 16
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R05",
    "site": {
     "rule": "R05",
@@ -4127,9 +4658,11 @@
     "t": 1.0,
     "msg": "注入：S 69→81 出音域 [62,78]"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R05",
    "all_rules": [
     "R02",
@@ -4148,33 +4681,34 @@
     {
      "rule": "R02",
      "t": 2.0,
-     "msg": "外声部隐伏五/八度"
+     "msg": "hidden fifth or octave between the outer voices"
     },
     {
      "rule": "R03/R04",
      "t": 1.0,
-     "msg": "交叉或间距过大 [81, 62, 57, 54]"
+     "msg": "voices cross or stand too far apart [81, 62, 57, 54]"
     },
     {
      "rule": "R05",
      "t": 1.0,
-     "msg": "女高音出音域 81"
+     "msg": "Soprano is outside its range (81)"
     },
     {
      "rule": "R08",
      "t": 1.0,
-     "msg": "女高音不良旋律音程 +10"
+     "msg": "Soprano forbidden melodic interval +10"
     },
     {
      "rule": "R08",
      "t": 2.0,
-     "msg": "女高音不良旋律音程 -10"
+     "msg": "Soprano forbidden melodic interval -10"
     }
    ],
    "draft": 17
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R05",
    "site": {
     "rule": "R05",
@@ -4182,9 +4716,11 @@
     "t": 1.0,
     "msg": "注入：S 71→83 出音域 [62,78]"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R05",
    "all_rules": [
     "R02",
@@ -4201,23 +4737,24 @@
     {
      "rule": "R02",
      "t": 2.0,
-     "msg": "外声部隐伏五/八度"
+     "msg": "hidden fifth or octave between the outer voices"
     },
     {
      "rule": "R03/R04",
      "t": 1.0,
-     "msg": "交叉或间距过大 [83, 67, 62, 55]"
+     "msg": "voices cross or stand too far apart [83, 67, 62, 55]"
     },
     {
      "rule": "R05",
      "t": 1.0,
-     "msg": "女高音出音域 83"
+     "msg": "Soprano is outside its range (83)"
     }
    ],
    "draft": 18
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R05",
    "site": {
     "rule": "R05",
@@ -4225,9 +4762,11 @@
     "t": 1.0,
     "msg": "注入：S 72→84 出音域 [62,78]"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R05",
    "all_rules": [
     "R03/R04",
@@ -4244,28 +4783,29 @@
     {
      "rule": "R03/R04",
      "t": 1.0,
-     "msg": "交叉或间距过大 [84, 67, 64, 52]"
+     "msg": "voices cross or stand too far apart [84, 67, 64, 52]"
     },
     {
      "rule": "R05",
      "t": 1.0,
-     "msg": "女高音出音域 84"
+     "msg": "Soprano is outside its range (84)"
     },
     {
      "rule": "R08",
      "t": 1.0,
-     "msg": "女高音不良旋律音程 +13"
+     "msg": "Soprano forbidden melodic interval +13"
     },
     {
      "rule": "R08",
      "t": 2.0,
-     "msg": "女高音不良旋律音程 -13"
+     "msg": "Soprano forbidden melodic interval -13"
     }
    ],
    "draft": 19
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R06",
    "site": {
     "rule": "R06",
@@ -4273,9 +4813,11 @@
     "t": 38.0,
     "msg": "注入：低音导音未上行解决 (55→54)"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R06",
    "all_rules": [
     "R06"
@@ -4287,13 +4829,14 @@
     {
      "rule": "R06",
      "t": 38.0,
-     "msg": "低音导音未上行解决"
+     "msg": "Bass leading tone does not rise"
     }
    ],
    "draft": 0
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R06",
    "site": {
     "rule": "R06",
@@ -4301,9 +4844,11 @@
     "t": 3.0,
     "msg": "注入：低音导音未上行解决 (55→54)"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R06",
    "all_rules": [
     "R06"
@@ -4315,13 +4860,14 @@
     {
      "rule": "R06",
      "t": 3.0,
-     "msg": "低音导音未上行解决"
+     "msg": "Bass leading tone does not rise"
     }
    ],
    "draft": 1
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R06",
    "site": {
     "rule": "R06",
@@ -4329,9 +4875,11 @@
     "t": 2.0,
     "msg": "注入：低音导音未上行解决 (55→54)"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R06",
    "all_rules": [
     "R06"
@@ -4343,13 +4891,14 @@
     {
      "rule": "R06",
      "t": 2.0,
-     "msg": "低音导音未上行解决"
+     "msg": "Bass leading tone does not rise"
     }
    ],
    "draft": 2
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R06",
    "site": {
     "rule": "R06",
@@ -4357,9 +4906,11 @@
     "t": 23.0,
     "msg": "注入：低音导音未上行解决 (55→54)"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R06",
    "all_rules": [
     "R06"
@@ -4371,13 +4922,14 @@
     {
      "rule": "R06",
      "t": 23.0,
-     "msg": "低音导音未上行解决"
+     "msg": "Bass leading tone does not rise"
     }
    ],
    "draft": 3
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R06",
    "site": {
     "rule": "R06",
@@ -4385,9 +4937,11 @@
     "t": 9.0,
     "msg": "注入：低音导音未上行解决 (55→54)"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R06",
    "all_rules": [
     "R06"
@@ -4399,13 +4953,14 @@
     {
      "rule": "R06",
      "t": 9.0,
-     "msg": "低音导音未上行解决"
+     "msg": "Bass leading tone does not rise"
     }
    ],
    "draft": 4
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R06",
    "site": {
     "rule": "R06",
@@ -4413,9 +4968,11 @@
     "t": 3.0,
     "msg": "注入：低音导音未上行解决 (55→54)"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R06",
    "all_rules": [
     "R06"
@@ -4427,13 +4984,14 @@
     {
      "rule": "R06",
      "t": 3.0,
-     "msg": "低音导音未上行解决"
+     "msg": "Bass leading tone does not rise"
     }
    ],
    "draft": 5
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R06",
    "site": {
     "rule": "R06",
@@ -4441,9 +4999,11 @@
     "t": 3.0,
     "msg": "注入：低音导音未上行解决 (55→54)"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R06",
    "all_rules": [
     "R06"
@@ -4455,13 +5015,14 @@
     {
      "rule": "R06",
      "t": 3.0,
-     "msg": "低音导音未上行解决"
+     "msg": "Bass leading tone does not rise"
     }
    ],
    "draft": 6
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R06",
    "site": {
     "rule": "R06",
@@ -4469,9 +5030,11 @@
     "t": 14.0,
     "msg": "注入：低音导音未上行解决 (43→42)"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R06",
    "all_rules": [
     "R06"
@@ -4483,13 +5046,14 @@
     {
      "rule": "R06",
      "t": 14.0,
-     "msg": "低音导音未上行解决"
+     "msg": "Bass leading tone does not rise"
     }
    ],
    "draft": 7
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R06",
    "site": {
     "rule": "R06",
@@ -4497,9 +5061,11 @@
     "t": 10.0,
     "msg": "注入：低音导音未上行解决 (55→54)"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R06",
    "all_rules": [
     "R06",
@@ -4514,18 +5080,19 @@
     {
      "rule": "R06",
      "t": 10.0,
-     "msg": "低音导音未上行解决"
+     "msg": "Bass leading tone does not rise"
     },
     {
      "rule": "R09",
      "t": 10.0,
-     "msg": "和弦不完整（缺 ['R']）"
+     "msg": "chord incomplete (missing R)"
     }
    ],
    "draft": 8
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R06",
    "site": {
     "rule": "R06",
@@ -4533,9 +5100,11 @@
     "t": 47.0,
     "msg": "注入：女高音导音未上行解决 (67→66)"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R06",
    "all_rules": [
     "R06"
@@ -4547,13 +5116,14 @@
     {
      "rule": "R06",
      "t": 47.0,
-     "msg": "女高音导音未上行解决"
+     "msg": "Soprano leading tone does not rise"
     }
    ],
    "draft": 9
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R06",
    "site": {
     "rule": "R06",
@@ -4561,9 +5131,11 @@
     "t": 11.0,
     "msg": "注入：女高音导音未上行解决 (67→66)"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R06",
    "all_rules": [
     "R01",
@@ -4580,23 +5152,24 @@
     {
      "rule": "R01",
      "t": 12.0,
-     "msg": "女高音与低音连续纯五度"
+     "msg": "Soprano and Bass move in parallel perfect fifths"
     },
     {
      "rule": "R02",
      "t": 12.0,
-     "msg": "外声部隐伏五/八度"
+     "msg": "hidden fifth or octave between the outer voices"
     },
     {
      "rule": "R06",
      "t": 11.0,
-     "msg": "女高音导音未上行解决"
+     "msg": "Soprano leading tone does not rise"
     }
    ],
    "draft": 10
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R06",
    "site": {
     "rule": "R06",
@@ -4604,9 +5177,11 @@
     "t": 3.0,
     "msg": "注入：低音导音未上行解决 (55→54)"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R06",
    "all_rules": [
     "R06"
@@ -4618,13 +5193,14 @@
     {
      "rule": "R06",
      "t": 3.0,
-     "msg": "低音导音未上行解决"
+     "msg": "Bass leading tone does not rise"
     }
    ],
    "draft": 11
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R06",
    "site": {
     "rule": "R06",
@@ -4632,9 +5208,11 @@
     "t": 11.0,
     "msg": "注入：低音导音未上行解决 (55→54)"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R06",
    "all_rules": [
     "R06"
@@ -4646,13 +5224,14 @@
     {
      "rule": "R06",
      "t": 11.0,
-     "msg": "低音导音未上行解决"
+     "msg": "Bass leading tone does not rise"
     }
    ],
    "draft": 12
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R06",
    "site": {
     "rule": "R06",
@@ -4660,9 +5239,11 @@
     "t": 9.0,
     "msg": "注入：女高音导音未上行解决 (67→66)"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R06",
    "all_rules": [
     "R01",
@@ -4679,23 +5260,24 @@
     {
      "rule": "R01",
      "t": 10.0,
-     "msg": "女高音与低音连续纯五度"
+     "msg": "Soprano and Bass move in parallel perfect fifths"
     },
     {
      "rule": "R02",
      "t": 10.0,
-     "msg": "外声部隐伏五/八度"
+     "msg": "hidden fifth or octave between the outer voices"
     },
     {
      "rule": "R06",
      "t": 9.0,
-     "msg": "女高音导音未上行解决"
+     "msg": "Soprano leading tone does not rise"
     }
    ],
    "draft": 13
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R06",
    "site": {
     "rule": "R06",
@@ -4703,9 +5285,11 @@
     "t": 11.0,
     "msg": "注入：女高音导音未上行解决 (67→66)"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R06",
    "all_rules": [
     "R06"
@@ -4717,13 +5301,14 @@
     {
      "rule": "R06",
      "t": 11.0,
-     "msg": "女高音导音未上行解决"
+     "msg": "Soprano leading tone does not rise"
     }
    ],
    "draft": 14
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R06",
    "site": {
     "rule": "R06",
@@ -4731,9 +5316,11 @@
     "t": 2.0,
     "msg": "注入：低音导音未上行解决 (55→54)"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R06",
    "all_rules": [
     "R06"
@@ -4745,13 +5332,14 @@
     {
      "rule": "R06",
      "t": 2.0,
-     "msg": "低音导音未上行解决"
+     "msg": "Bass leading tone does not rise"
     }
    ],
    "draft": 15
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R06",
    "site": {
     "rule": "R06",
@@ -4759,9 +5347,11 @@
     "t": 2.0,
     "msg": "注入：低音导音未上行解决 (55→54)"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R06",
    "all_rules": [
     "R06"
@@ -4773,13 +5363,14 @@
     {
      "rule": "R06",
      "t": 2.0,
-     "msg": "低音导音未上行解决"
+     "msg": "Bass leading tone does not rise"
     }
    ],
    "draft": 16
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R06",
    "site": {
     "rule": "R06",
@@ -4787,9 +5378,11 @@
     "t": 15.0,
     "msg": "注入：低音导音未上行解决 (55→54)"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R06",
    "all_rules": [
     "R06"
@@ -4801,13 +5394,14 @@
     {
      "rule": "R06",
      "t": 15.0,
-     "msg": "低音导音未上行解决"
+     "msg": "Bass leading tone does not rise"
     }
    ],
    "draft": 17
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R06",
    "site": {
     "rule": "R06",
@@ -4815,9 +5409,11 @@
     "t": 15.0,
     "msg": "注入：低音导音未上行解决 (55→54)"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R06",
    "all_rules": [
     "R06"
@@ -4829,13 +5425,14 @@
     {
      "rule": "R06",
      "t": 15.0,
-     "msg": "低音导音未上行解决"
+     "msg": "Bass leading tone does not rise"
     }
    ],
    "draft": 18
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R06",
    "site": {
     "rule": "R06",
@@ -4843,9 +5440,11 @@
     "t": 13.0,
     "msg": "注入：低音导音未上行解决 (55→54)"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R06",
    "all_rules": [
     "R06"
@@ -4857,13 +5456,14 @@
     {
      "rule": "R06",
      "t": 13.0,
-     "msg": "低音导音未上行解决"
+     "msg": "Bass leading tone does not rise"
     }
    ],
    "draft": 19
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R07",
    "site": {
     "rule": "R07",
@@ -4871,9 +5471,11 @@
     "t": 4.0,
     "msg": "注入：七音 55→57 上行"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R07",
    "all_rules": [
     "R07",
@@ -4888,18 +5490,19 @@
     {
      "rule": "R07",
      "t": 4.0,
-     "msg": "低音七音未级进下行解决"
+     "msg": "Bass seventh does not fall by step"
     },
     {
      "rule": "R09",
      "t": 4.0,
-     "msg": "和弦不完整（缺 ['3']）"
+     "msg": "chord incomplete (missing 3)"
     }
    ],
    "draft": 0
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R07",
    "site": {
     "rule": "R07",
@@ -4907,9 +5510,11 @@
     "t": 2.0,
     "msg": "注入：七音 55→57 上行"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R07",
    "all_rules": [
     "R07",
@@ -4924,18 +5529,19 @@
     {
      "rule": "R07",
      "t": 2.0,
-     "msg": "低音七音未级进下行解决"
+     "msg": "Bass seventh does not fall by step"
     },
     {
      "rule": "R09",
      "t": 2.0,
-     "msg": "和弦不完整（缺 ['3']）"
+     "msg": "chord incomplete (missing 3)"
     }
    ],
    "draft": 1
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R07",
    "site": {
     "rule": "R07",
@@ -4943,9 +5549,11 @@
     "t": 13.0,
     "msg": "注入：七音 54→55 上行"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R07",
    "all_rules": [
     "R07"
@@ -4957,13 +5565,14 @@
     {
      "rule": "R07",
      "t": 13.0,
-     "msg": "低音七音未级进下行解决"
+     "msg": "Bass seventh does not fall by step"
     }
    ],
    "draft": 2
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R07",
    "site": {
     "rule": "R07",
@@ -4971,9 +5580,11 @@
     "t": 10.0,
     "msg": "注入：七音 53→55 上行"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R07",
    "all_rules": [
     "R07",
@@ -4988,18 +5599,19 @@
     {
      "rule": "R07",
      "t": 10.0,
-     "msg": "低音七音未级进下行解决"
+     "msg": "Bass seventh does not fall by step"
     },
     {
      "rule": "R09",
      "t": 10.0,
-     "msg": "和弦不完整（缺 ['3']）"
+     "msg": "chord incomplete (missing 3)"
     }
    ],
    "draft": 3
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R07",
    "site": {
     "rule": "R07",
@@ -5007,9 +5619,11 @@
     "t": 4.0,
     "msg": "注入：七音 59→60 上行"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R07",
    "all_rules": [
     "R07",
@@ -5024,18 +5638,19 @@
     {
      "rule": "R07",
      "t": 4.0,
-     "msg": "次中音七音未级进下行解决"
+     "msg": "Tenor seventh does not fall by step"
     },
     {
      "rule": "R09",
      "t": 4.0,
-     "msg": "和弦不完整（缺 ['3']）"
+     "msg": "chord incomplete (missing 3)"
     }
    ],
    "draft": 4
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R07",
    "site": {
     "rule": "R07",
@@ -5043,9 +5658,11 @@
     "t": 2.0,
     "msg": "注入：七音 55→57 上行"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R07",
    "all_rules": [
     "R01",
@@ -5062,23 +5679,24 @@
     {
      "rule": "R01",
      "t": 3.0,
-     "msg": "中音与低音连续纯八度"
+     "msg": "Alto and Bass move in parallel perfect octaves"
     },
     {
      "rule": "R07",
      "t": 2.0,
-     "msg": "低音七音未级进下行解决"
+     "msg": "Bass seventh does not fall by step"
     },
     {
      "rule": "R09",
      "t": 2.0,
-     "msg": "和弦不完整（缺 ['3']）"
+     "msg": "chord incomplete (missing 3)"
     }
    ],
    "draft": 5
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R07",
    "site": {
     "rule": "R07",
@@ -5086,9 +5704,11 @@
     "t": 2.0,
     "msg": "注入：七音 55→57 上行"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R07",
    "all_rules": [
     "R07",
@@ -5103,18 +5723,19 @@
     {
      "rule": "R07",
      "t": 2.0,
-     "msg": "低音七音未级进下行解决"
+     "msg": "Bass seventh does not fall by step"
     },
     {
      "rule": "R09",
      "t": 2.0,
-     "msg": "和弦不完整（缺 ['3']）"
+     "msg": "chord incomplete (missing 3)"
     }
    ],
    "draft": 6
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R07",
    "site": {
     "rule": "R07",
@@ -5122,9 +5743,11 @@
     "t": 5.0,
     "msg": "注入：七音 59→60 上行"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R07",
    "all_rules": [
     "R07"
@@ -5136,13 +5759,14 @@
     {
      "rule": "R07",
      "t": 5.0,
-     "msg": "次中音七音未级进下行解决"
+     "msg": "Tenor seventh does not fall by step"
     }
    ],
    "draft": 7
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R07",
    "site": {
     "rule": "R07",
@@ -5150,9 +5774,11 @@
     "t": 12.0,
     "msg": "注入：七音 55→57 上行"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R07",
    "all_rules": [
     "R01",
@@ -5169,23 +5795,24 @@
     {
      "rule": "R01",
      "t": 13.0,
-     "msg": "中音与低音连续纯八度"
+     "msg": "Alto and Bass move in parallel perfect octaves"
     },
     {
      "rule": "R07",
      "t": 12.0,
-     "msg": "低音七音未级进下行解决"
+     "msg": "Bass seventh does not fall by step"
     },
     {
      "rule": "R09",
      "t": 12.0,
-     "msg": "和弦不完整（缺 ['3']）"
+     "msg": "chord incomplete (missing 3)"
     }
    ],
    "draft": 8
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R07",
    "site": {
     "rule": "R07",
@@ -5193,9 +5820,11 @@
     "t": 4.0,
     "msg": "注入：七音 47→48 上行"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R07",
    "all_rules": [
     "R07",
@@ -5210,18 +5839,19 @@
     {
      "rule": "R07",
      "t": 4.0,
-     "msg": "低音七音未级进下行解决"
+     "msg": "Bass seventh does not fall by step"
     },
     {
      "rule": "R09",
      "t": 4.0,
-     "msg": "和弦不完整（缺 ['3']）"
+     "msg": "chord incomplete (missing 3)"
     }
    ],
    "draft": 9
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R07",
    "site": {
     "rule": "R07",
@@ -5229,9 +5859,11 @@
     "t": 3.0,
     "msg": "注入：七音 57→59 上行"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R07",
    "all_rules": [
     "R01",
@@ -5246,18 +5878,19 @@
     {
      "rule": "R01",
      "t": 4.0,
-     "msg": "女高音与次中音连续纯八度"
+     "msg": "Soprano and Tenor move in parallel perfect octaves"
     },
     {
      "rule": "R07",
      "t": 3.0,
-     "msg": "次中音七音未级进下行解决"
+     "msg": "Tenor seventh does not fall by step"
     }
    ],
    "draft": 10
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R07",
    "site": {
     "rule": "R07",
@@ -5265,9 +5898,11 @@
     "t": 2.0,
     "msg": "注入：七音 55→57 上行"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R07",
    "all_rules": [
     "R07",
@@ -5282,18 +5917,19 @@
     {
      "rule": "R07",
      "t": 2.0,
-     "msg": "低音七音未级进下行解决"
+     "msg": "Bass seventh does not fall by step"
     },
     {
      "rule": "R09",
      "t": 2.0,
-     "msg": "和弦不完整（缺 ['3']）"
+     "msg": "chord incomplete (missing 3)"
     }
    ],
    "draft": 11
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R07",
    "site": {
     "rule": "R07",
@@ -5301,9 +5937,11 @@
     "t": 3.0,
     "msg": "注入：七音 54→55 上行"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R07",
    "all_rules": [
     "R07"
@@ -5315,13 +5953,14 @@
     {
      "rule": "R07",
      "t": 3.0,
-     "msg": "低音七音未级进下行解决"
+     "msg": "Bass seventh does not fall by step"
     }
    ],
    "draft": 12
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R07",
    "site": {
     "rule": "R07",
@@ -5329,9 +5968,11 @@
     "t": 5.0,
     "msg": "注入：七音 50→52 上行"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R07",
    "all_rules": [
     "R07",
@@ -5346,18 +5987,19 @@
     {
      "rule": "R07",
      "t": 5.0,
-     "msg": "低音七音未级进下行解决"
+     "msg": "Bass seventh does not fall by step"
     },
     {
      "rule": "R09",
      "t": 5.0,
-     "msg": "和弦不完整（缺 ['3']）"
+     "msg": "chord incomplete (missing 3)"
     }
    ],
    "draft": 13
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R07",
    "site": {
     "rule": "R07",
@@ -5365,9 +6007,11 @@
     "t": 2.0,
     "msg": "注入：七音 55→57 上行"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R07",
    "all_rules": [
     "R07",
@@ -5382,18 +6026,19 @@
     {
      "rule": "R07",
      "t": 2.0,
-     "msg": "低音七音未级进下行解决"
+     "msg": "Bass seventh does not fall by step"
     },
     {
      "rule": "R09",
      "t": 2.0,
-     "msg": "和弦不完整（缺 ['3']）"
+     "msg": "chord incomplete (missing 3)"
     }
    ],
    "draft": 14
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R07",
    "site": {
     "rule": "R07",
@@ -5401,9 +6046,11 @@
     "t": 6.0,
     "msg": "注入：七音 62→64 上行"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R07",
    "all_rules": [
     "R01",
@@ -5420,23 +6067,24 @@
     {
      "rule": "R01",
      "t": 6.0,
-     "msg": "次中音与低音连续纯五度"
+     "msg": "Tenor and Bass move in parallel perfect fifths"
     },
     {
      "rule": "R07",
      "t": 6.0,
-     "msg": "次中音七音未级进下行解决"
+     "msg": "Tenor seventh does not fall by step"
     },
     {
      "rule": "R09",
      "t": 6.0,
-     "msg": "和弦不完整（缺 ['3']）"
+     "msg": "chord incomplete (missing 3)"
     }
    ],
    "draft": 15
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R07",
    "site": {
     "rule": "R07",
@@ -5444,9 +6092,11 @@
     "t": 21.0,
     "msg": "注入：七音 71→72 上行"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R07",
    "all_rules": [
     "R07"
@@ -5458,18 +6108,19 @@
     {
      "rule": "R07",
      "t": 21.0,
-     "msg": "中音七音未级进下行解决"
+     "msg": "Alto seventh does not fall by step"
     },
     {
      "rule": "R07",
      "t": 22.0,
-     "msg": "中音七音未级进下行解决"
+     "msg": "Alto seventh does not fall by step"
     }
    ],
    "draft": 16
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R07",
    "site": {
     "rule": "R07",
@@ -5477,9 +6128,11 @@
     "t": 3.0,
     "msg": "注入：七音 62→64 上行"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R07",
    "all_rules": [
     "R07"
@@ -5491,13 +6144,14 @@
     {
      "rule": "R07",
      "t": 3.0,
-     "msg": "次中音七音未级进下行解决"
+     "msg": "Tenor seventh does not fall by step"
     }
    ],
    "draft": 17
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R07",
    "site": {
     "rule": "R07",
@@ -5505,9 +6159,11 @@
     "t": 4.0,
     "msg": "注入：七音 67→68 上行"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R07",
    "all_rules": [
     "R07"
@@ -5519,13 +6175,14 @@
     {
      "rule": "R07",
      "t": 4.0,
-     "msg": "中音七音未级进下行解决"
+     "msg": "Alto seventh does not fall by step"
     }
    ],
    "draft": 18
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R07",
    "site": {
     "rule": "R07",
@@ -5533,9 +6190,11 @@
     "t": 6.0,
     "msg": "注入：七音 62→64 上行"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R07",
    "all_rules": [
     "R01",
@@ -5550,18 +6209,19 @@
     {
      "rule": "R01",
      "t": 6.0,
-     "msg": "次中音与低音连续纯五度"
+     "msg": "Tenor and Bass move in parallel perfect fifths"
     },
     {
      "rule": "R07",
      "t": 6.0,
-     "msg": "次中音七音未级进下行解决"
+     "msg": "Tenor seventh does not fall by step"
     }
    ],
    "draft": 19
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R08",
    "site": {
     "rule": "R08",
@@ -5569,9 +6229,11 @@
     "t": 1.0,
     "msg": "注入：声部 3 跳进 -10"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R08",
    "all_rules": [
     "R01",
@@ -5588,23 +6250,24 @@
     {
      "rule": "R01",
      "t": 1.0,
-     "msg": "女高音与低音连续纯八度"
+     "msg": "Soprano and Bass move in parallel perfect octaves"
     },
     {
      "rule": "R08",
      "t": 1.0,
-     "msg": "低音不良旋律音程 -10"
+     "msg": "Bass forbidden melodic interval -10"
     },
     {
      "rule": "R09",
      "t": 1.0,
-     "msg": "和弦不完整（缺 ['3']）"
+     "msg": "chord incomplete (missing 3)"
     }
    ],
    "draft": 0
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R08",
    "site": {
     "rule": "R08",
@@ -5612,9 +6275,11 @@
     "t": 1.0,
     "msg": "注入：声部 0 跳进 +6"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R08",
    "all_rules": [
     "R01",
@@ -5633,28 +6298,29 @@
     {
      "rule": "R01",
      "t": 2.0,
-     "msg": "女高音与次中音连续纯八度"
+     "msg": "Soprano and Tenor move in parallel perfect octaves"
     },
     {
      "rule": "R08",
      "t": 1.0,
-     "msg": "女高音不良旋律音程 +6"
+     "msg": "Soprano forbidden melodic interval +6"
     },
     {
      "rule": "R09",
      "t": 1.0,
-     "msg": "和弦不完整（缺 ['R']）"
+     "msg": "chord incomplete (missing R)"
     },
     {
      "rule": "R06",
      "t": 2.0,
-     "msg": "女高音副导音未上行解决"
+     "msg": "Soprano secondary leading tone does not rise"
     }
    ],
    "draft": 1
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R08",
    "site": {
     "rule": "R08",
@@ -5662,9 +6328,11 @@
     "t": 1.0,
     "msg": "注入：声部 0 跳进 +10"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R08",
    "all_rules": [
     "R05",
@@ -5679,23 +6347,24 @@
     {
      "rule": "R05",
      "t": 1.0,
-     "msg": "女高音出音域 81"
+     "msg": "Soprano is outside its range (81)"
     },
     {
      "rule": "R08",
      "t": 1.0,
-     "msg": "女高音不良旋律音程 +10"
+     "msg": "Soprano forbidden melodic interval +10"
     },
     {
      "rule": "R08",
      "t": 2.0,
-     "msg": "女高音不良旋律音程 -10"
+     "msg": "Soprano forbidden melodic interval -10"
     }
    ],
    "draft": 2
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R08",
    "site": {
     "rule": "R08",
@@ -5703,9 +6372,11 @@
     "t": 2.0,
     "msg": "注入：声部 3 跳进 +10"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R08",
    "all_rules": [
     "R01",
@@ -5720,18 +6391,19 @@
     {
      "rule": "R01",
      "t": 2.0,
-     "msg": "女高音与低音连续纯八度"
+     "msg": "Soprano and Bass move in parallel perfect octaves"
     },
     {
      "rule": "R08",
      "t": 2.0,
-     "msg": "低音不良旋律音程 +10"
+     "msg": "Bass forbidden melodic interval +10"
     }
    ],
    "draft": 3
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R08",
    "site": {
     "rule": "R08",
@@ -5739,9 +6411,11 @@
     "t": 2.0,
     "msg": "注入：声部 2 跳进 -10"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R08",
    "all_rules": [
     "R08",
@@ -5756,18 +6430,19 @@
     {
      "rule": "R08",
      "t": 2.0,
-     "msg": "次中音不良旋律音程 -10"
+     "msg": "Tenor forbidden melodic interval -10"
     },
     {
      "rule": "R09",
      "t": 2.0,
-     "msg": "和弦不完整（缺 ['R']）"
+     "msg": "chord incomplete (missing R)"
     }
    ],
    "draft": 4
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R08",
    "site": {
     "rule": "R08",
@@ -5775,9 +6450,11 @@
     "t": 1.0,
     "msg": "注入：声部 1 跳进 +6"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R08",
    "all_rules": [
     "R03",
@@ -5796,28 +6473,29 @@
     {
      "rule": "R05",
      "t": 1.0,
-     "msg": "中音出音域 73"
+     "msg": "Alto is outside its range (73)"
     },
     {
      "rule": "R03",
      "t": 1.0,
-     "msg": "声部超越"
+     "msg": "voice overlap"
     },
     {
      "rule": "R08",
      "t": 1.0,
-     "msg": "中音不良旋律音程 +6"
+     "msg": "Alto forbidden melodic interval +6"
     },
     {
      "rule": "R09",
      "t": 1.0,
-     "msg": "和弦不完整（缺 ['R']）"
+     "msg": "chord incomplete (missing R)"
     }
    ],
    "draft": 5
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R08",
    "site": {
     "rule": "R08",
@@ -5825,9 +6503,11 @@
     "t": 1.0,
     "msg": "注入：声部 0 跳进 +6"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R08",
    "all_rules": [
     "R01",
@@ -5846,28 +6526,29 @@
     {
      "rule": "R01",
      "t": 2.0,
-     "msg": "女高音与次中音连续纯八度"
+     "msg": "Soprano and Tenor move in parallel perfect octaves"
     },
     {
      "rule": "R08",
      "t": 1.0,
-     "msg": "女高音不良旋律音程 +6"
+     "msg": "Soprano forbidden melodic interval +6"
     },
     {
      "rule": "R09",
      "t": 1.0,
-     "msg": "和弦不完整（缺 ['R']）"
+     "msg": "chord incomplete (missing R)"
     },
     {
      "rule": "R06",
      "t": 2.0,
-     "msg": "女高音副导音未上行解决"
+     "msg": "Soprano secondary leading tone does not rise"
     }
    ],
    "draft": 6
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R08",
    "site": {
     "rule": "R08",
@@ -5875,9 +6556,11 @@
     "t": 1.0,
     "msg": "注入：声部 0 跳进 +11"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R08",
    "all_rules": [
     "R08",
@@ -5892,18 +6575,19 @@
     {
      "rule": "R08",
      "t": 1.0,
-     "msg": "女高音不良旋律音程 +11"
+     "msg": "Soprano forbidden melodic interval +11"
     },
     {
      "rule": "R09",
      "t": 1.0,
-     "msg": "导音重复"
+     "msg": "leading tone doubled"
     }
    ],
    "draft": 7
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R08",
    "site": {
     "rule": "R08",
@@ -5911,9 +6595,11 @@
     "t": 2.0,
     "msg": "注入：声部 2 跳进 +11"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R08",
    "all_rules": [
     "R03",
@@ -5930,23 +6616,24 @@
     {
      "rule": "R03",
      "t": 2.0,
-     "msg": "声部超越"
+     "msg": "voice overlap"
     },
     {
      "rule": "R08",
      "t": 2.0,
-     "msg": "次中音不良旋律音程 +11"
+     "msg": "Tenor forbidden melodic interval +11"
     },
     {
      "rule": "R09",
      "t": 2.0,
-     "msg": "导音重复"
+     "msg": "leading tone doubled"
     }
    ],
    "draft": 8
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R08",
    "site": {
     "rule": "R08",
@@ -5954,9 +6641,11 @@
     "t": 2.0,
     "msg": "注入：声部 3 跳进 +11"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R08",
    "all_rules": [
     "R08"
@@ -5968,13 +6657,14 @@
     {
      "rule": "R08",
      "t": 2.0,
-     "msg": "低音不良旋律音程 +11"
+     "msg": "Bass forbidden melodic interval +11"
     }
    ],
    "draft": 9
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R08",
    "site": {
     "rule": "R08",
@@ -5982,9 +6672,11 @@
     "t": 1.0,
     "msg": "注入：声部 0 跳进 +11"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R08",
    "all_rules": [
     "R02",
@@ -6001,23 +6693,24 @@
     {
      "rule": "R02",
      "t": 2.0,
-     "msg": "外声部隐伏五/八度"
+     "msg": "hidden fifth or octave between the outer voices"
     },
     {
      "rule": "R08",
      "t": 1.0,
-     "msg": "女高音不良旋律音程 +11"
+     "msg": "Soprano forbidden melodic interval +11"
     },
     {
      "rule": "R09",
      "t": 1.0,
-     "msg": "导音重复"
+     "msg": "leading tone doubled"
     }
    ],
    "draft": 10
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R08",
    "site": {
     "rule": "R08",
@@ -6025,9 +6718,11 @@
     "t": 1.0,
     "msg": "注入：声部 0 跳进 +6"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R08",
    "all_rules": [
     "R01",
@@ -6046,28 +6741,29 @@
     {
      "rule": "R01",
      "t": 2.0,
-     "msg": "女高音与次中音连续纯八度"
+     "msg": "Soprano and Tenor move in parallel perfect octaves"
     },
     {
      "rule": "R08",
      "t": 1.0,
-     "msg": "女高音不良旋律音程 +6"
+     "msg": "Soprano forbidden melodic interval +6"
     },
     {
      "rule": "R09",
      "t": 1.0,
-     "msg": "和弦不完整（缺 ['R']）"
+     "msg": "chord incomplete (missing R)"
     },
     {
      "rule": "R06",
      "t": 2.0,
-     "msg": "女高音副导音未上行解决"
+     "msg": "Soprano secondary leading tone does not rise"
     }
    ],
    "draft": 11
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R08",
    "site": {
     "rule": "R08",
@@ -6075,9 +6771,11 @@
     "t": 1.0,
     "msg": "注入：声部 3 跳进 -10"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R08",
    "all_rules": [
     "R01",
@@ -6094,23 +6792,24 @@
     {
      "rule": "R01",
      "t": 1.0,
-     "msg": "女高音与低音连续纯八度"
+     "msg": "Soprano and Bass move in parallel perfect octaves"
     },
     {
      "rule": "R08",
      "t": 1.0,
-     "msg": "低音不良旋律音程 -10"
+     "msg": "Bass forbidden melodic interval -10"
     },
     {
      "rule": "R09",
      "t": 1.0,
-     "msg": "和弦不完整（缺 ['7']）"
+     "msg": "chord incomplete (missing 7)"
     }
    ],
    "draft": 12
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R08",
    "site": {
     "rule": "R08",
@@ -6118,9 +6817,11 @@
     "t": 5.0,
     "msg": "注入：声部 2 跳进 +6"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R08",
    "all_rules": [
     "R08"
@@ -6132,13 +6833,14 @@
     {
      "rule": "R08",
      "t": 5.0,
-     "msg": "次中音不良旋律音程 +6"
+     "msg": "Tenor forbidden melodic interval +6"
     }
    ],
    "draft": 13
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R08",
    "site": {
     "rule": "R08",
@@ -6146,9 +6848,11 @@
     "t": 1.0,
     "msg": "注入：声部 1 跳进 -6"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R08",
    "all_rules": [
     "R03",
@@ -6163,18 +6867,19 @@
     {
      "rule": "R03",
      "t": 1.0,
-     "msg": "声部超越"
+     "msg": "voice overlap"
     },
     {
      "rule": "R08",
      "t": 1.0,
-     "msg": "中音不良旋律音程 -6"
+     "msg": "Alto forbidden melodic interval -6"
     }
    ],
    "draft": 14
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R08",
    "site": {
     "rule": "R08",
@@ -6182,9 +6887,11 @@
     "t": 1.0,
     "msg": "注入：声部 3 跳进 -10"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R08",
    "all_rules": [
     "R01",
@@ -6201,33 +6908,34 @@
     {
      "rule": "R01",
      "t": 1.0,
-     "msg": "女高音与低音连续纯八度"
+     "msg": "Soprano and Bass move in parallel perfect octaves"
     },
     {
      "rule": "R01",
      "t": 2.0,
-     "msg": "女高音与低音连续纯八度"
+     "msg": "Soprano and Bass move in parallel perfect octaves"
     },
     {
      "rule": "R08",
      "t": 1.0,
-     "msg": "低音不良旋律音程 -10"
+     "msg": "Bass forbidden melodic interval -10"
     },
     {
      "rule": "R09",
      "t": 1.0,
-     "msg": "和弦不完整（缺 ['3']）"
+     "msg": "chord incomplete (missing 3)"
     },
     {
      "rule": "R08",
      "t": 2.0,
-     "msg": "低音不良旋律音程 +10"
+     "msg": "Bass forbidden melodic interval +10"
     }
    ],
    "draft": 15
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R08",
    "site": {
     "rule": "R08",
@@ -6235,9 +6943,11 @@
     "t": 1.0,
     "msg": "注入：声部 3 跳进 -10"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R08",
    "all_rules": [
     "R01",
@@ -6254,28 +6964,29 @@
     {
      "rule": "R01",
      "t": 1.0,
-     "msg": "女高音与低音连续纯八度"
+     "msg": "Soprano and Bass move in parallel perfect octaves"
     },
     {
      "rule": "R08",
      "t": 1.0,
-     "msg": "低音不良旋律音程 -10"
+     "msg": "Bass forbidden melodic interval -10"
     },
     {
      "rule": "R09",
      "t": 1.0,
-     "msg": "和弦不完整（缺 ['3']）"
+     "msg": "chord incomplete (missing 3)"
     },
     {
      "rule": "R08",
      "t": 2.0,
-     "msg": "低音不良旋律音程 +10"
+     "msg": "Bass forbidden melodic interval +10"
     }
    ],
    "draft": 16
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R08",
    "site": {
     "rule": "R08",
@@ -6283,9 +6994,11 @@
     "t": 1.0,
     "msg": "注入：声部 1 跳进 -10"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R08",
    "all_rules": [
     "R03",
@@ -6302,28 +7015,29 @@
     {
      "rule": "R03",
      "t": 1.0,
-     "msg": "声部超越"
+     "msg": "voice overlap"
     },
     {
      "rule": "R08",
      "t": 1.0,
-     "msg": "中音不良旋律音程 -10"
+     "msg": "Alto forbidden melodic interval -10"
     },
     {
      "rule": "R09",
      "t": 1.0,
-     "msg": "和弦不完整（缺 ['R']）"
+     "msg": "chord incomplete (missing R)"
     },
     {
      "rule": "R08",
      "t": 2.0,
-     "msg": "中音不良旋律音程 +10"
+     "msg": "Alto forbidden melodic interval +10"
     }
    ],
    "draft": 17
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R08",
    "site": {
     "rule": "R08",
@@ -6331,9 +7045,11 @@
     "t": 3.0,
     "msg": "注入：声部 1 跳进 -6"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R08",
    "all_rules": [
     "R03",
@@ -6350,23 +7066,24 @@
     {
      "rule": "R03",
      "t": 3.0,
-     "msg": "声部超越"
+     "msg": "voice overlap"
     },
     {
      "rule": "R08",
      "t": 3.0,
-     "msg": "中音不良旋律音程 -6"
+     "msg": "Alto forbidden melodic interval -6"
     },
     {
      "rule": "R09",
      "t": 3.0,
-     "msg": "和弦不完整（缺 ['7']）"
+     "msg": "chord incomplete (missing 7)"
     }
    ],
    "draft": 18
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R08",
    "site": {
     "rule": "R08",
@@ -6374,9 +7091,11 @@
     "t": 2.0,
     "msg": "注入：声部 3 跳进 +10"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R08",
    "all_rules": [
     "R01",
@@ -6393,23 +7112,24 @@
     {
      "rule": "R01",
      "t": 2.0,
-     "msg": "次中音与低音连续纯八度"
+     "msg": "Tenor and Bass move in parallel perfect octaves"
     },
     {
      "rule": "R05",
      "t": 2.0,
-     "msg": "低音出音域 62"
+     "msg": "Bass is outside its range (62)"
     },
     {
      "rule": "R08",
      "t": 2.0,
-     "msg": "低音不良旋律音程 +10"
+     "msg": "Bass forbidden melodic interval +10"
     }
    ],
    "draft": 19
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R09",
    "site": {
     "rule": "R09",
@@ -6417,9 +7137,11 @@
     "t": 5.0,
     "msg": "注入：去掉三音（声部 2: 61→64）"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R09",
    "all_rules": [
     "R09"
@@ -6431,13 +7153,14 @@
     {
      "rule": "R09",
      "t": 5.0,
-     "msg": "和弦不完整（缺 ['3']）"
+     "msg": "chord incomplete (missing 3)"
     }
    ],
    "draft": 0
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R09",
    "site": {
     "rule": "R09",
@@ -6445,9 +7168,11 @@
     "t": 1.0,
     "msg": "注入：去掉三音（声部 2: 61→64）"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R09",
    "all_rules": [
     "R03",
@@ -6462,18 +7187,19 @@
     {
      "rule": "R03",
      "t": 1.0,
-     "msg": "声部超越"
+     "msg": "voice overlap"
     },
     {
      "rule": "R09",
      "t": 1.0,
-     "msg": "和弦不完整（缺 ['3']）"
+     "msg": "chord incomplete (missing 3)"
     }
    ],
    "draft": 1
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R09",
    "site": {
     "rule": "R09",
@@ -6481,9 +7207,11 @@
     "t": 3.0,
     "msg": "注入：去掉三音（声部 2: 59→62）"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R09",
    "all_rules": [
     "R09"
@@ -6495,13 +7223,14 @@
     {
      "rule": "R09",
      "t": 3.0,
-     "msg": "和弦不完整（缺 ['3']）"
+     "msg": "chord incomplete (missing 3)"
     }
    ],
    "draft": 2
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R09",
    "site": {
     "rule": "R09",
@@ -6509,9 +7238,11 @@
     "t": 2.0,
     "msg": "注入：去掉三音（声部 1: 66→69）"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R09",
    "all_rules": [
     "R09"
@@ -6523,13 +7254,14 @@
     {
      "rule": "R09",
      "t": 2.0,
-     "msg": "和弦不完整（缺 ['3']）"
+     "msg": "chord incomplete (missing 3)"
     }
    ],
    "draft": 3
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R09",
    "site": {
     "rule": "R09",
@@ -6537,9 +7269,11 @@
     "t": 4.0,
     "msg": "注入：去掉三音（声部 2: 59→62）"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R09",
    "all_rules": [
     "R01",
@@ -6556,28 +7290,29 @@
     {
      "rule": "R01",
      "t": 4.0,
-     "msg": "次中音与低音连续纯五度"
+     "msg": "Tenor and Bass move in parallel perfect fifths"
     },
     {
      "rule": "R01",
      "t": 5.0,
-     "msg": "女高音与次中音连续纯八度"
+     "msg": "Soprano and Tenor move in parallel perfect octaves"
     },
     {
      "rule": "R07",
      "t": 4.0,
-     "msg": "次中音七音未级进下行解决"
+     "msg": "Tenor seventh does not fall by step"
     },
     {
      "rule": "R09",
      "t": 4.0,
-     "msg": "和弦不完整（缺 ['3']）"
+     "msg": "chord incomplete (missing 3)"
     }
    ],
    "draft": 4
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R09",
    "site": {
     "rule": "R09",
@@ -6585,9 +7320,11 @@
     "t": 7.0,
     "msg": "注入：去掉三音（声部 1: 66→69）"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R09",
    "all_rules": [
     "R09"
@@ -6599,13 +7336,14 @@
     {
      "rule": "R09",
      "t": 7.0,
-     "msg": "和弦不完整（缺 ['3']）"
+     "msg": "chord incomplete (missing 3)"
     }
    ],
    "draft": 5
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R09",
    "site": {
     "rule": "R09",
@@ -6613,9 +7351,11 @@
     "t": 1.0,
     "msg": "注入：去掉三音（声部 2: 61→64）"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R09",
    "all_rules": [
     "R03",
@@ -6630,18 +7370,19 @@
     {
      "rule": "R03",
      "t": 1.0,
-     "msg": "声部超越"
+     "msg": "voice overlap"
     },
     {
      "rule": "R09",
      "t": 1.0,
-     "msg": "和弦不完整（缺 ['3']）"
+     "msg": "chord incomplete (missing 3)"
     }
    ],
    "draft": 6
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R09",
    "site": {
     "rule": "R09",
@@ -6649,9 +7390,11 @@
     "t": 1.0,
     "msg": "注入：去掉三音（声部 1: 66→69）"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R09",
    "all_rules": [
     "R01",
@@ -6668,23 +7411,24 @@
     {
      "rule": "R01",
      "t": 1.0,
-     "msg": "中音与低音连续纯五度"
+     "msg": "Alto and Bass move in parallel perfect fifths"
     },
     {
      "rule": "R03",
      "t": 1.0,
-     "msg": "声部超越"
+     "msg": "voice overlap"
     },
     {
      "rule": "R09",
      "t": 1.0,
-     "msg": "和弦不完整（缺 ['3']）"
+     "msg": "chord incomplete (missing 3)"
     }
    ],
    "draft": 7
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R09",
    "site": {
     "rule": "R09",
@@ -6692,9 +7436,11 @@
     "t": 2.0,
     "msg": "注入：去掉三音（声部 1: 66→69）"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R09",
    "all_rules": [
     "R01",
@@ -6711,23 +7457,24 @@
     {
      "rule": "R01",
      "t": 2.0,
-     "msg": "中音与次中音连续纯五度"
+     "msg": "Alto and Tenor move in parallel perfect fifths"
     },
     {
      "rule": "R03",
      "t": 2.0,
-     "msg": "声部超越"
+     "msg": "voice overlap"
     },
     {
      "rule": "R09",
      "t": 2.0,
-     "msg": "和弦不完整（缺 ['3']）"
+     "msg": "chord incomplete (missing 3)"
     }
    ],
    "draft": 8
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R09",
    "site": {
     "rule": "R09",
@@ -6735,9 +7482,11 @@
     "t": 3.0,
     "msg": "注入：去掉三音（声部 2: 64→60）"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R09",
    "all_rules": [
     "R01",
@@ -6752,23 +7501,24 @@
     {
      "rule": "R01",
      "t": 3.0,
-     "msg": "女高音与次中音连续纯八度"
+     "msg": "Soprano and Tenor move in parallel perfect octaves"
     },
     {
      "rule": "R01",
      "t": 4.0,
-     "msg": "女高音与次中音连续纯八度"
+     "msg": "Soprano and Tenor move in parallel perfect octaves"
     },
     {
      "rule": "R09",
      "t": 3.0,
-     "msg": "和弦不完整（缺 ['3']）"
+     "msg": "chord incomplete (missing 3)"
     }
    ],
    "draft": 9
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R09",
    "site": {
     "rule": "R09",
@@ -6776,9 +7526,11 @@
     "t": 1.0,
     "msg": "注入：去掉三音（声部 1: 66→69）"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R09",
    "all_rules": [
     "R01",
@@ -6795,23 +7547,24 @@
     {
      "rule": "R01",
      "t": 1.0,
-     "msg": "中音与低音连续纯五度"
+     "msg": "Alto and Bass move in parallel perfect fifths"
     },
     {
      "rule": "R03",
      "t": 1.0,
-     "msg": "声部超越"
+     "msg": "voice overlap"
     },
     {
      "rule": "R09",
      "t": 1.0,
-     "msg": "和弦不完整（缺 ['3']）"
+     "msg": "chord incomplete (missing 3)"
     }
    ],
    "draft": 10
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R09",
    "site": {
     "rule": "R09",
@@ -6819,9 +7572,11 @@
     "t": 1.0,
     "msg": "注入：去掉三音（声部 2: 61→64）"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R09",
    "all_rules": [
     "R03",
@@ -6836,18 +7591,19 @@
     {
      "rule": "R03",
      "t": 1.0,
-     "msg": "声部超越"
+     "msg": "voice overlap"
     },
     {
      "rule": "R09",
      "t": 1.0,
-     "msg": "和弦不完整（缺 ['3']）"
+     "msg": "chord incomplete (missing 3)"
     }
    ],
    "draft": 11
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R09",
    "site": {
     "rule": "R09",
@@ -6855,9 +7611,11 @@
     "t": 1.0,
     "msg": "注入：去掉三音（声部 1: 60→57）"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R09",
    "all_rules": [
     "R03",
@@ -6872,18 +7630,19 @@
     {
      "rule": "R03",
      "t": 1.0,
-     "msg": "声部超越"
+     "msg": "voice overlap"
     },
     {
      "rule": "R09",
      "t": 1.0,
-     "msg": "和弦不完整（缺 ['3']）"
+     "msg": "chord incomplete (missing 3)"
     }
    ],
    "draft": 12
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R09",
    "site": {
     "rule": "R09",
@@ -6891,9 +7650,11 @@
     "t": 2.0,
     "msg": "注入：去掉三音（声部 2: 59→62）"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R09",
    "all_rules": [
     "R09"
@@ -6905,13 +7666,14 @@
     {
      "rule": "R09",
      "t": 2.0,
-     "msg": "和弦不完整（缺 ['3']）"
+     "msg": "chord incomplete (missing 3)"
     }
    ],
    "draft": 13
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R09",
    "site": {
     "rule": "R09",
@@ -6919,9 +7681,11 @@
     "t": 4.0,
     "msg": "注入：去掉三音（声部 2: 59→62）"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R09",
    "all_rules": [
     "R01",
@@ -6936,18 +7700,19 @@
     {
      "rule": "R01",
      "t": 5.0,
-     "msg": "女高音与次中音连续纯八度"
+     "msg": "Soprano and Tenor move in parallel perfect octaves"
     },
     {
      "rule": "R09",
      "t": 4.0,
-     "msg": "和弦不完整（缺 ['3']）"
+     "msg": "chord incomplete (missing 3)"
     }
    ],
    "draft": 14
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R09",
    "site": {
     "rule": "R09",
@@ -6955,9 +7720,11 @@
     "t": 2.0,
     "msg": "注入：去掉三音（声部 2: 59→62）"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R09",
    "all_rules": [
     "R09"
@@ -6969,13 +7736,14 @@
     {
      "rule": "R09",
      "t": 2.0,
-     "msg": "和弦不完整（缺 ['3']）"
+     "msg": "chord incomplete (missing 3)"
     }
    ],
    "draft": 15
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R09",
    "site": {
     "rule": "R09",
@@ -6983,9 +7751,11 @@
     "t": 13.0,
     "msg": "注入：去掉三音（声部 1: 66→69）"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R09",
    "all_rules": [
     "R01",
@@ -7000,18 +7770,19 @@
     {
      "rule": "R01",
      "t": 14.0,
-     "msg": "中音与低音连续纯五度"
+     "msg": "Alto and Bass move in parallel perfect fifths"
     },
     {
      "rule": "R09",
      "t": 13.0,
-     "msg": "和弦不完整（缺 ['3']）"
+     "msg": "chord incomplete (missing 3)"
     }
    ],
    "draft": 16
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R09",
    "site": {
     "rule": "R09",
@@ -7019,9 +7790,11 @@
     "t": 2.0,
     "msg": "注入：去掉三音（声部 1: 67→64）"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R09",
    "all_rules": [
     "R01",
@@ -7036,18 +7809,19 @@
     {
      "rule": "R01",
      "t": 2.0,
-     "msg": "女高音与中音连续纯五度"
+     "msg": "Soprano and Alto move in parallel perfect fifths"
     },
     {
      "rule": "R09",
      "t": 2.0,
-     "msg": "和弦不完整（缺 ['3']）"
+     "msg": "chord incomplete (missing 3)"
     }
    ],
    "draft": 17
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R09",
    "site": {
     "rule": "R09",
@@ -7055,9 +7829,11 @@
     "t": 2.0,
     "msg": "注入：去掉三音（声部 1: 67→64）"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R09",
    "all_rules": [
     "R01",
@@ -7072,18 +7848,19 @@
     {
      "rule": "R01",
      "t": 2.0,
-     "msg": "中音与低音连续纯八度"
+     "msg": "Alto and Bass move in parallel perfect octaves"
     },
     {
      "rule": "R09",
      "t": 2.0,
-     "msg": "和弦不完整（缺 ['3']）"
+     "msg": "chord incomplete (missing 3)"
     }
    ],
    "draft": 18
   },
   {
    "placed": true,
+   "confirmed": true,
    "rule": "R09",
    "site": {
     "rule": "R09",
@@ -7091,9 +7868,11 @@
     "t": 3.0,
     "msg": "注入：去掉三音（声部 1: 66→69）"
    },
+   "outer": null,
    "base_clean": true,
    "base_rules": [],
    "detected": true,
+   "reported_at_site": true,
    "hit_rule": "R09",
    "all_rules": [
     "R09"
@@ -7105,7 +7884,7 @@
     {
      "rule": "R09",
      "t": 3.0,
-     "msg": "和弦不完整（缺 ['3']）"
+     "msg": "chord incomplete (missing 3)"
     }
    ],
    "draft": 19

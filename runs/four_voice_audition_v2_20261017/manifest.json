@@ -1,0 +1,132 @@
+{
+  "command": "/key D /tempo 60 /compose-grammar strings allegro 32 downbeat seed=four-voice-audition-v2-20261017",
+  "seed": "four-voice-audition-v2-20261017",
+  "form_abac": true,
+  "theme_a_reprise_exact": true,
+  "inner_onset_jaccard": 0.005917159763313609,
+  "hard_rule_violations": [],
+  "voice_stats": {
+    "duration_ql": 128.0,
+    "voices": [
+      {
+        "voice": "Violin I",
+        "attacks": 141,
+        "attacks_per_quarter": 1.1015625,
+        "median_duration_ql": 0.5,
+        "range_midi": [
+          62,
+          82
+        ],
+        "repeated_pitch_fraction": 0.17857142857142858,
+        "short_note_fraction": 0.7446808510638298
+      },
+      {
+        "voice": "Violin II",
+        "attacks": 125,
+        "attacks_per_quarter": 0.9765625,
+        "median_duration_ql": 0.5,
+        "range_midi": [
+          57,
+          71
+        ],
+        "repeated_pitch_fraction": 0.7983870967741935,
+        "short_note_fraction": 0.992
+      },
+      {
+        "voice": "Viola",
+        "attacks": 45,
+        "attacks_per_quarter": 0.3515625,
+        "median_duration_ql": 2.0,
+        "range_midi": [
+          54,
+          62
+        ],
+        "repeated_pitch_fraction": 0.5681818181818182,
+        "short_note_fraction": 0.0
+      },
+      {
+        "voice": "Continuo bass",
+        "attacks": 125,
+        "attacks_per_quarter": 0.9765625,
+        "median_duration_ql": 1.0,
+        "range_midi": [
+          45,
+          54
+        ],
+        "repeated_pitch_fraction": 0.8225806451612904,
+        "short_note_fraction": 0.0
+      }
+    ],
+    "onset_pair_jaccard": [
+      {
+        "voices": [
+          "Violin I",
+          "Violin II"
+        ],
+        "onset_jaccard": 0.27884615384615385
+      },
+      {
+        "voices": [
+          "Violin I",
+          "Viola"
+        ],
+        "onset_jaccard": 0.273972602739726
+      },
+      {
+        "voices": [
+          "Violin I",
+          "Continuo bass"
+        ],
+        "onset_jaccard": 0.3854166666666667
+      },
+      {
+        "voices": [
+          "Violin II",
+          "Viola"
+        ],
+        "onset_jaccard": 0.005917159763313609
+      },
+      {
+        "voices": [
+          "Violin II",
+          "Continuo bass"
+        ],
+        "onset_jaccard": 0.004016064257028112
+      },
+      {
+        "voices": [
+          "Viola",
+          "Continuo bass"
+        ],
+        "onset_jaccard": 0.36
+      }
+    ],
+    "four_way_attack_fraction": 0.003861003861003861,
+    "mean_voices_per_attack": 1.6833976833976834
+  },
+  "render": {
+    "soundfont": "generaluser",
+    "piano": false,
+    "sample_rate": 44100,
+    "reverb_on": true,
+    "reverb_wet": 0.12,
+    "reverb_tail": 1.6,
+    "reverb_seed": 42,
+    "velocity_scale": 1.0,
+    "velocity_curve": 1.0,
+    "velocity_accent": 0.0,
+    "velocity_preset": "natural"
+  },
+  "audio_qa": {
+    "duration_seconds": 129.0,
+    "sample_rate": 44100,
+    "peak": 0.89996337890625,
+    "rms": 0.18287130003312818,
+    "near_full_scale_samples": 0
+  },
+  "sha256": {
+    "musicxml": "206f480fa716bcd33aa094959fa74125f9c76ded178786f38b1832eff11c0d55",
+    "midi": "769a4a6e6e1403cb09b30917613bc37e8a4e15d5bfce64a4f6bf25a01f8f81c0",
+    "wav": "807634c0195356601b3d47af4c53bfa7dcfea5892e4e14a6660deca345ad5c4e"
+  }
+}

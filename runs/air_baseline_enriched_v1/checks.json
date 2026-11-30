@@ -1,0 +1,732 @@
+{
+  "time_events_exact": true,
+  "notes": 980,
+  "changed_from_baseline": 78,
+  "changed_by_voice": [
+    6,
+    41,
+    31,
+    0
+  ],
+  "bass_preserved": true,
+  "no_voice_crossing_by_disjoint_ranges": true,
+  "changes": [
+    {
+      "voice": 0,
+      "index": 13,
+      "on": 10.5,
+      "duration": 0.25,
+      "before": 76,
+      "after": 78,
+      "operation": "neighbor"
+    },
+    {
+      "voice": 0,
+      "index": 135,
+      "on": 68.25,
+      "duration": 0.25,
+      "before": 83,
+      "after": 81,
+      "operation": "neighbor"
+    },
+    {
+      "voice": 0,
+      "index": 150,
+      "on": 77.5,
+      "duration": 0.25,
+      "before": 78,
+      "after": 79,
+      "operation": "neighbor"
+    },
+    {
+      "voice": 0,
+      "index": 197,
+      "on": 101.5,
+      "duration": 0.25,
+      "before": 78,
+      "after": 81,
+      "operation": "neighbor"
+    },
+    {
+      "voice": 0,
+      "index": 218,
+      "on": 109.25,
+      "duration": 0.12272727272727273,
+      "before": 84,
+      "after": 81,
+      "operation": "neighbor"
+    },
+    {
+      "voice": 0,
+      "index": 243,
+      "on": 123.5,
+      "duration": 0.25,
+      "before": 76,
+      "after": 78,
+      "operation": "neighbor"
+    },
+    {
+      "voice": 1,
+      "index": 18,
+      "on": 18.5,
+      "duration": 0.25,
+      "before": 69,
+      "after": 66,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 1,
+      "index": 20,
+      "on": 19.0,
+      "duration": 0.5,
+      "before": 69,
+      "after": 66,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 1,
+      "index": 33,
+      "on": 33.5,
+      "duration": 0.25,
+      "before": 72,
+      "after": 69,
+      "operation": "neighbor"
+    },
+    {
+      "voice": 1,
+      "index": 40,
+      "on": 37.25,
+      "duration": 0.25,
+      "before": 71,
+      "after": 68,
+      "operation": "chromatic_approach"
+    },
+    {
+      "voice": 1,
+      "index": 46,
+      "on": 42.75,
+      "duration": 0.25,
+      "before": 71,
+      "after": 68,
+      "operation": "chromatic_approach"
+    },
+    {
+      "voice": 1,
+      "index": 55,
+      "on": 50.25,
+      "duration": 0.25,
+      "before": 72,
+      "after": 69,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 1,
+      "index": 57,
+      "on": 51.25,
+      "duration": 0.25,
+      "before": 72,
+      "after": 69,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 1,
+      "index": 59,
+      "on": 51.75,
+      "duration": 0.25,
+      "before": 72,
+      "after": 69,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 1,
+      "index": 61,
+      "on": 53.5,
+      "duration": 0.5,
+      "before": 66,
+      "after": 69,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 1,
+      "index": 70,
+      "on": 60.5,
+      "duration": 0.5,
+      "before": 72,
+      "after": 69,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 1,
+      "index": 72,
+      "on": 61.5,
+      "duration": 0.5,
+      "before": 72,
+      "after": 69,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 1,
+      "index": 75,
+      "on": 65.0,
+      "duration": 1.0,
+      "before": 69,
+      "after": 66,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 1,
+      "index": 77,
+      "on": 66.5,
+      "duration": 0.25,
+      "before": 69,
+      "after": 66,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 1,
+      "index": 79,
+      "on": 67.0,
+      "duration": 0.25,
+      "before": 69,
+      "after": 66,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 1,
+      "index": 85,
+      "on": 72.5,
+      "duration": 0.25,
+      "before": 72,
+      "after": 69,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 1,
+      "index": 87,
+      "on": 73.0,
+      "duration": 0.25,
+      "before": 72,
+      "after": 69,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 1,
+      "index": 89,
+      "on": 73.5,
+      "duration": 1.0,
+      "before": 72,
+      "after": 69,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 1,
+      "index": 91,
+      "on": 74.75,
+      "duration": 0.25,
+      "before": 72,
+      "after": 69,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 1,
+      "index": 93,
+      "on": 75.25,
+      "duration": 0.25,
+      "before": 72,
+      "after": 69,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 1,
+      "index": 95,
+      "on": 76.5,
+      "duration": 0.25,
+      "before": 72,
+      "after": 69,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 1,
+      "index": 97,
+      "on": 77.0,
+      "duration": 0.25,
+      "before": 72,
+      "after": 71,
+      "operation": "neighbor"
+    },
+    {
+      "voice": 1,
+      "index": 99,
+      "on": 77.5,
+      "duration": 0.75,
+      "before": 72,
+      "after": 69,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 1,
+      "index": 101,
+      "on": 78.5,
+      "duration": 0.25,
+      "before": 66,
+      "after": 69,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 1,
+      "index": 103,
+      "on": 79.0,
+      "duration": 1.25,
+      "before": 72,
+      "after": 69,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 1,
+      "index": 105,
+      "on": 80.5,
+      "duration": 0.25,
+      "before": 67,
+      "after": 70,
+      "operation": "chromatic_approach"
+    },
+    {
+      "voice": 1,
+      "index": 115,
+      "on": 88.5,
+      "duration": 0.5,
+      "before": 69,
+      "after": 72,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 1,
+      "index": 117,
+      "on": 90.25,
+      "duration": 0.25,
+      "before": 69,
+      "after": 72,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 1,
+      "index": 119,
+      "on": 90.75,
+      "duration": 0.25,
+      "before": 69,
+      "after": 72,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 1,
+      "index": 123,
+      "on": 93.0,
+      "duration": 0.25,
+      "before": 69,
+      "after": 66,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 1,
+      "index": 125,
+      "on": 93.5,
+      "duration": 0.5,
+      "before": 66,
+      "after": 69,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 1,
+      "index": 131,
+      "on": 99.5,
+      "duration": 0.25,
+      "before": 71,
+      "after": 69,
+      "operation": "neighbor"
+    },
+    {
+      "voice": 1,
+      "index": 139,
+      "on": 107.0,
+      "duration": 0.25,
+      "before": 71,
+      "after": 68,
+      "operation": "chromatic_approach"
+    },
+    {
+      "voice": 1,
+      "index": 148,
+      "on": 113.0,
+      "duration": 1.0,
+      "before": 72,
+      "after": 69,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 1,
+      "index": 150,
+      "on": 114.5,
+      "duration": 0.25,
+      "before": 72,
+      "after": 69,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 1,
+      "index": 152,
+      "on": 115.0,
+      "duration": 0.25,
+      "before": 69,
+      "after": 72,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 1,
+      "index": 155,
+      "on": 116.5,
+      "duration": 1.0,
+      "before": 66,
+      "after": 69,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 1,
+      "index": 169,
+      "on": 124.75,
+      "duration": 0.25,
+      "before": 66,
+      "after": 69,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 1,
+      "index": 171,
+      "on": 125.25,
+      "duration": 0.25,
+      "before": 66,
+      "after": 69,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 1,
+      "index": 173,
+      "on": 126.25,
+      "duration": 0.25,
+      "before": 66,
+      "after": 69,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 1,
+      "index": 175,
+      "on": 126.75,
+      "duration": 0.25,
+      "before": 66,
+      "after": 69,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 1,
+      "index": 182,
+      "on": 130.5,
+      "duration": 0.25,
+      "before": 71,
+      "after": 68,
+      "operation": "chromatic_approach"
+    },
+    {
+      "voice": 2,
+      "index": 20,
+      "on": 20.5,
+      "duration": 0.5,
+      "before": 59,
+      "after": 62,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 2,
+      "index": 22,
+      "on": 21.5,
+      "duration": 0.5,
+      "before": 59,
+      "after": 62,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 2,
+      "index": 34,
+      "on": 36.5,
+      "duration": 0.5,
+      "before": 62,
+      "after": 59,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 2,
+      "index": 36,
+      "on": 37.5,
+      "duration": 0.5,
+      "before": 62,
+      "after": 59,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 2,
+      "index": 43,
+      "on": 43.5,
+      "duration": 0.5,
+      "before": 59,
+      "after": 62,
+      "operation": "passing"
+    },
+    {
+      "voice": 2,
+      "index": 50,
+      "on": 50.5,
+      "duration": 0.25,
+      "before": 60,
+      "after": 57,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 2,
+      "index": 52,
+      "on": 51.0,
+      "duration": 1.25,
+      "before": 60,
+      "after": 57,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 2,
+      "index": 65,
+      "on": 57.25,
+      "duration": 0.25,
+      "before": 55,
+      "after": 57,
+      "operation": "neighbor"
+    },
+    {
+      "voice": 2,
+      "index": 74,
+      "on": 60.5,
+      "duration": 0.25,
+      "before": 57,
+      "after": 60,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 2,
+      "index": 76,
+      "on": 61.0,
+      "duration": 0.5,
+      "before": 57,
+      "after": 60,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 2,
+      "index": 78,
+      "on": 61.75,
+      "duration": 0.25,
+      "before": 57,
+      "after": 60,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 2,
+      "index": 82,
+      "on": 65.0,
+      "duration": 0.25,
+      "before": 62,
+      "after": 59,
+      "operation": "neighbor"
+    },
+    {
+      "voice": 2,
+      "index": 98,
+      "on": 72.5,
+      "duration": 1.0,
+      "before": 57,
+      "after": 60,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 2,
+      "index": 100,
+      "on": 74.5,
+      "duration": 1.0,
+      "before": 57,
+      "after": 60,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 2,
+      "index": 105,
+      "on": 79.25,
+      "duration": 0.25,
+      "before": 60,
+      "after": 62,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 2,
+      "index": 107,
+      "on": 79.75,
+      "duration": 0.25,
+      "before": 60,
+      "after": 62,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 2,
+      "index": 118,
+      "on": 88.25,
+      "duration": 0.25,
+      "before": 60,
+      "after": 57,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 2,
+      "index": 120,
+      "on": 88.75,
+      "duration": 0.25,
+      "before": 57,
+      "after": 60,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 2,
+      "index": 122,
+      "on": 89.25,
+      "duration": 0.25,
+      "before": 57,
+      "after": 60,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 2,
+      "index": 124,
+      "on": 89.75,
+      "duration": 0.25,
+      "before": 57,
+      "after": 60,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 2,
+      "index": 126,
+      "on": 90.5,
+      "duration": 1.0,
+      "before": 57,
+      "after": 60,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 2,
+      "index": 133,
+      "on": 98.5,
+      "duration": 0.25,
+      "before": 62,
+      "after": 59,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 2,
+      "index": 136,
+      "on": 100.25,
+      "duration": 0.25,
+      "before": 59,
+      "after": 62,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 2,
+      "index": 138,
+      "on": 100.75,
+      "duration": 0.25,
+      "before": 62,
+      "after": 59,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 2,
+      "index": 142,
+      "on": 103.0,
+      "duration": 1.0,
+      "before": 62,
+      "after": 59,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 2,
+      "index": 155,
+      "on": 107.5,
+      "duration": 0.5,
+      "before": 59,
+      "after": 62,
+      "operation": "passing"
+    },
+    {
+      "voice": 2,
+      "index": 164,
+      "on": 112.5,
+      "duration": 0.5,
+      "before": 57,
+      "after": 60,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 2,
+      "index": 166,
+      "on": 113.25,
+      "duration": 0.25,
+      "before": 57,
+      "after": 60,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 2,
+      "index": 169,
+      "on": 114.75,
+      "duration": 0.25,
+      "before": 60,
+      "after": 57,
+      "operation": "inner_chord_variation"
+    },
+    {
+      "voice": 2,
+      "index": 196,
+      "on": 131.0,
+      "duration": 1.5,
+      "before": 59,
+      "after": 62,
+      "operation": "passing"
+    },
+    {
+      "voice": 2,
+      "index": 204,
+      "on": 137.0,
+      "duration": 0.25,
+      "before": 62,
+      "after": 59,
+      "operation": "neighbor"
+    }
+  ],
+  "audio": {
+    "accepted_baseline": {
+      "seconds": 145.0,
+      "sample_rate": 44100,
+      "peak": 0.89996,
+      "rms": 0.17676
+    },
+    "enriched_air": {
+      "seconds": 145.0,
+      "sample_rate": 44100,
+      "peak": 0.89981,
+      "rms": 0.17689
+    }
+  },
+  "scope": "Conservative handwritten elaboration, preserving the accepted baseline. Not trained, not full counterpoint validation."
+}

@@ -37,10 +37,27 @@ def test_voices_parting_from_unison_is_not_overlap():
     assert 'R03' not in rules(bs, refined=True)
 
 
-def test_hidden_octave_within_one_chord_is_licensed():
-    bs = [beat(0.0, [76, 67, 60, 52], 0, 'M'), beat(1.0, [72, 67, 64, 48], 0, 'M')]
+def test_voice_exchange_within_one_chord_is_licensed():
+    # G4/D3 → D4/G2: the outer voices swap pitch classes, both fall, and the
+    # arrival is a fifth. That is the configured exchange licence.
+    bs = [beat(0.0, [67, 64, 60, 50], 0, 'M'), beat(1.0, [62, 60, 55, 43], 0, 'M')]
     assert 'R02' in rules(bs)
     assert 'R02' not in rules(bs, refined=True)
+
+
+def test_same_chord_without_exchange_is_reported():
+    # Parallel octave inside one chord. The voices do not swap, so the
+    # same-chord line does not licence it.
+    bs = [beat(0.0, [76, 67, 60, 52], 0, 'M'), beat(1.0, [72, 67, 64, 48], 0, 'M')]
+    assert 'R02' in rules(bs, refined=True)
+
+
+def test_i6_to_i_leap_of_a_fifth_is_a_hidden_octave():
+    # The unresolved injection: soprano 74→67, bass 59→55, both descending
+    # into an octave. Both beats are tonic, but the voices do not exchange
+    # and the bass does not move by an octave.
+    bs = [beat(1.0, [74, 67, 62, 59], 0, 'M'), beat(2.0, [67, 67, 59, 55], 0, 'M')]
+    assert 'R02' in rules(bs, refined=True)
 
 
 def test_descending_tritone_recovered_by_step():

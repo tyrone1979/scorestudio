@@ -1,0 +1,42 @@
+{
+  "command": "/key D /tempo 60 /compose-grammar strings allegro 32 downbeat seed=orchestral-four-voice-v2 memory=on",
+  "source_attribution": "CC BY-SA 3.0, Mutopia-2008/10/28-242, Jeff Covey, Bach-Gesellschaft",
+  "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=242",
+  "derivative_changes": "repeat unfolding, 60 BPM, String Ensemble 1, per-role velocities 92/70/66/74, reverb and common gain; no pitch edits",
+  "bach_render_license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "render_preset": {
+    "soundfont": "generaluser",
+    "piano": false,
+    "sample_rate": 44100,
+    "reverb_on": true,
+    "reverb_wet": 0.12,
+    "reverb_tail": 1.6,
+    "reverb_seed": 42,
+    "velocity_scale": 1.0,
+    "velocity_curve": 1.0,
+    "velocity_accent": 0.0,
+    "velocity_preset": "natural"
+  },
+  "common_gain": 0.9753433598112395,
+  "audio": [
+    {
+      "file": "runs/orchestral_four_voice_v2/generated_strings.wav",
+      "duration_seconds": 129.0,
+      "sample_rate": 44100,
+      "peak": 0.88507080078125,
+      "rms": 0.16895409198739544,
+      "near_full_scale_samples": 0,
+      "sha256": "9634a37cb95cdc602f8ffb893df460b349a3ac1542ae9cf3485ff36315c12984"
+    },
+    {
+      "file": "runs/orchestral_four_voice_v2/bach_bwv1068_air.wav",
+      "duration_seconds": 145.0,
+      "sample_rate": 44100,
+      "peak": 0.89996337890625,
+      "rms": 0.16646196274407624,
+      "near_full_scale_samples": 0,
+      "sha256": "bcd0de6ee241824c1f7067ff603c13c617844b93d6e36e3600b4b2a12be064b8"
+    }
+  ],
+  "source_sha256": "35807002e83528038bd53bed791d71356c937ac792e8ba4c4aef8eb54ffe0859"
+}

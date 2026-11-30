@@ -1,0 +1,97 @@
+{
+  "command": "/tempo 72 /compose-grammar 四重奏 downbeat seed=composer-llm-v5 composer=on",
+  "wav": "runs/composer_llm_v5/llm_composer.wav",
+  "tempo": 72,
+  "render_seconds": 107.667,
+  "ok": true,
+  "rounds": 6,
+  "dynamics": [
+    [
+      [
+        1,
+        "mf"
+      ],
+      [
+        11,
+        "f"
+      ],
+      [
+        17,
+        "ff"
+      ],
+      [
+        25,
+        "mf"
+      ]
+    ],
+    [
+      [
+        1,
+        "pp"
+      ],
+      [
+        11,
+        "p"
+      ],
+      [
+        17,
+        "mp"
+      ],
+      [
+        25,
+        "pp"
+      ]
+    ],
+    [
+      [
+        1,
+        "pp"
+      ],
+      [
+        11,
+        "p"
+      ],
+      [
+        17,
+        "mp"
+      ],
+      [
+        25,
+        "pp"
+      ]
+    ],
+    [
+      [
+        1,
+        "pp"
+      ],
+      [
+        11,
+        "p"
+      ],
+      [
+        17,
+        "mp"
+      ],
+      [
+        25,
+        "pp"
+      ]
+    ]
+  ],
+  "chord_roots": "A A G C G E G G G G C C A C G B A A G C C A D E C F# A G G G D G",
+  "longest_same_chord": 4,
+  "jury": {
+    "scores": {
+      "theme": 4,
+      "breath": 4,
+      "arc": 4,
+      "contrast": 3,
+      "layers": 3,
+      "ending": 4
+    },
+    "mean": 3.67,
+    "veto": [],
+    "comment": "开头动机清楚、易记，句读有呼吸；中段离开得不算彻底，回归主要靠原样重放，层次上伴奏偶尔与旋律同密度，收束能落地。"
+  }
+}

@@ -1,0 +1,2288 @@
+{
+  "method": "exact note attacks, ties merged; IOI preserves gaps; no time-warping or ornament removal",
+  "note_counts": {
+    "generated_soprano": 59,
+    "bach_soprano": 46
+  },
+  "whole_sequence_edit_similarity_pitch_duration": 0.27118644067796616,
+  "best_transposed_whole_sequence_edit_similarity": 0.27118644067796616,
+  "best_global_shift": 0,
+  "strict": {
+    "longest_notes": 3,
+    "matches": [
+      {
+        "notes": 3,
+        "generated_index": 0,
+        "bach_index": 23,
+        "transpose_semitones": 0,
+        "generated_measure": 1,
+        "bach_measure": 7,
+        "generated_on": 0.0,
+        "bach_on": 25.0,
+        "duration_ql": 3.0
+      },
+      {
+        "notes": 3,
+        "generated_index": 0,
+        "bach_index": 39,
+        "transpose_semitones": 0,
+        "generated_measure": 1,
+        "bach_measure": 12,
+        "generated_on": 0.0,
+        "bach_on": 44.0,
+        "duration_ql": 3.0
+      },
+      {
+        "notes": 3,
+        "generated_index": 7,
+        "bach_index": 23,
+        "transpose_semitones": 0,
+        "generated_measure": 2,
+        "bach_measure": 7,
+        "generated_on": 7.0,
+        "bach_on": 25.0,
+        "duration_ql": 3.0
+      },
+      {
+        "notes": 3,
+        "generated_index": 7,
+        "bach_index": 39,
+        "transpose_semitones": 0,
+        "generated_measure": 2,
+        "bach_measure": 12,
+        "generated_on": 7.0,
+        "bach_on": 44.0,
+        "duration_ql": 3.0
+      },
+      {
+        "notes": 3,
+        "generated_index": 11,
+        "bach_index": 23,
+        "transpose_semitones": 0,
+        "generated_measure": 4,
+        "bach_measure": 7,
+        "generated_on": 12.0,
+        "bach_on": 25.0,
+        "duration_ql": 3.0
+      },
+      {
+        "notes": 3,
+        "generated_index": 11,
+        "bach_index": 39,
+        "transpose_semitones": 0,
+        "generated_measure": 4,
+        "bach_measure": 12,
+        "generated_on": 12.0,
+        "bach_on": 44.0,
+        "duration_ql": 3.0
+      },
+      {
+        "notes": 3,
+        "generated_index": 27,
+        "bach_index": 23,
+        "transpose_semitones": 0,
+        "generated_measure": 8,
+        "bach_measure": 7,
+        "generated_on": 28.0,
+        "bach_on": 25.0,
+        "duration_ql": 3.0
+      },
+      {
+        "notes": 3,
+        "generated_index": 27,
+        "bach_index": 39,
+        "transpose_semitones": 0,
+        "generated_measure": 8,
+        "bach_measure": 12,
+        "generated_on": 28.0,
+        "bach_on": 44.0,
+        "duration_ql": 3.0
+      },
+      {
+        "notes": 3,
+        "generated_index": 34,
+        "bach_index": 23,
+        "transpose_semitones": 0,
+        "generated_measure": 10,
+        "bach_measure": 7,
+        "generated_on": 36.0,
+        "bach_on": 25.0,
+        "duration_ql": 3.0
+      },
+      {
+        "notes": 3,
+        "generated_index": 34,
+        "bach_index": 39,
+        "transpose_semitones": 0,
+        "generated_measure": 10,
+        "bach_measure": 12,
+        "generated_on": 36.0,
+        "bach_on": 44.0,
+        "duration_ql": 3.0
+      },
+      {
+        "notes": 3,
+        "generated_index": 41,
+        "bach_index": 23,
+        "transpose_semitones": 0,
+        "generated_measure": 12,
+        "bach_measure": 7,
+        "generated_on": 44.0,
+        "bach_on": 25.0,
+        "duration_ql": 3.0
+      },
+      {
+        "notes": 3,
+        "generated_index": 41,
+        "bach_index": 39,
+        "transpose_semitones": 0,
+        "generated_measure": 12,
+        "bach_measure": 12,
+        "generated_on": 44.0,
+        "bach_on": 44.0,
+        "duration_ql": 3.0
+      }
+    ]
+  },
+  "transposed_rhythm_preserving": {
+    "longest_notes": 4,
+    "matches": [
+      {
+        "notes": 4,
+        "generated_index": 23,
+        "bach_index": 4,
+        "transpose_semitones": 2,
+        "generated_measure": 6,
+        "bach_measure": 1,
+        "generated_on": 23.0,
+        "bach_on": 3.0,
+        "duration_ql": 5.0
+      },
+      {
+        "notes": 4,
+        "generated_index": 23,
+        "bach_index": 35,
+        "transpose_semitones": 2,
+        "generated_measure": 6,
+        "bach_measure": 10,
+        "generated_on": 23.0,
+        "bach_on": 39.0,
+        "duration_ql": 5.0
+      },
+      {
+        "notes": 3,
+        "generated_index": 0,
+        "bach_index": 4,
+        "transpose_semitones": -5,
+        "generated_measure": 1,
+        "bach_measure": 1,
+        "generated_on": 0.0,
+        "bach_on": 3.0,
+        "duration_ql": 3.0
+      },
+      {
+        "notes": 3,
+        "generated_index": 0,
+        "bach_index": 23,
+        "transpose_semitones": 0,
+        "generated_measure": 1,
+        "bach_measure": 7,
+        "generated_on": 0.0,
+        "bach_on": 25.0,
+        "duration_ql": 3.0
+      },
+      {
+        "notes": 3,
+        "generated_index": 0,
+        "bach_index": 35,
+        "transpose_semitones": -5,
+        "generated_measure": 1,
+        "bach_measure": 10,
+        "generated_on": 0.0,
+        "bach_on": 39.0,
+        "duration_ql": 3.0
+      },
+      {
+        "notes": 3,
+        "generated_index": 0,
+        "bach_index": 39,
+        "transpose_semitones": 0,
+        "generated_measure": 1,
+        "bach_measure": 12,
+        "generated_on": 0.0,
+        "bach_on": 44.0,
+        "duration_ql": 3.0
+      },
+      {
+        "notes": 3,
+        "generated_index": 7,
+        "bach_index": 4,
+        "transpose_semitones": -5,
+        "generated_measure": 2,
+        "bach_measure": 1,
+        "generated_on": 7.0,
+        "bach_on": 3.0,
+        "duration_ql": 3.0
+      },
+      {
+        "notes": 3,
+        "generated_index": 7,
+        "bach_index": 23,
+        "transpose_semitones": 0,
+        "generated_measure": 2,
+        "bach_measure": 7,
+        "generated_on": 7.0,
+        "bach_on": 25.0,
+        "duration_ql": 3.0
+      },
+      {
+        "notes": 3,
+        "generated_index": 7,
+        "bach_index": 35,
+        "transpose_semitones": -5,
+        "generated_measure": 2,
+        "bach_measure": 10,
+        "generated_on": 7.0,
+        "bach_on": 39.0,
+        "duration_ql": 3.0
+      },
+      {
+        "notes": 3,
+        "generated_index": 7,
+        "bach_index": 39,
+        "transpose_semitones": 0,
+        "generated_measure": 2,
+        "bach_measure": 12,
+        "generated_on": 7.0,
+        "bach_on": 44.0,
+        "duration_ql": 3.0
+      },
+      {
+        "notes": 3,
+        "generated_index": 11,
+        "bach_index": 4,
+        "transpose_semitones": -5,
+        "generated_measure": 4,
+        "bach_measure": 1,
+        "generated_on": 12.0,
+        "bach_on": 3.0,
+        "duration_ql": 3.0
+      },
+      {
+        "notes": 3,
+        "generated_index": 11,
+        "bach_index": 23,
+        "transpose_semitones": 0,
+        "generated_measure": 4,
+        "bach_measure": 7,
+        "generated_on": 12.0,
+        "bach_on": 25.0,
+        "duration_ql": 3.0
+      }
+    ]
+  },
+  "repetition_inclusive": {
+    "strict": 3,
+    "transposed_rhythmic": 4
+  },
+  "transposed_pitch_only": {
+    "longest_notes": 5,
+    "matches": [
+      {
+        "notes": 5,
+        "generated_index": 54,
+        "bach_index": 19,
+        "transpose_semitones": 0,
+        "generated_measure": 15,
+        "bach_measure": 6,
+        "generated_on": 58.0,
+        "bach_on": 20.0,
+        "duration_ql": 6.0
+      },
+      {
+        "notes": 5,
+        "generated_index": 0,
+        "bach_index": 4,
+        "transpose_semitones": -5,
+        "generated_measure": 1,
+        "bach_measure": 1,
+        "generated_on": 0.0,
+        "bach_on": 3.0,
+        "duration_ql": 5.0
+      },
+      {
+        "notes": 5,
+        "generated_index": 11,
+        "bach_index": 4,
+        "transpose_semitones": -5,
+        "generated_measure": 4,
+        "bach_measure": 1,
+        "generated_on": 12.0,
+        "bach_on": 3.0,
+        "duration_ql": 5.0
+      },
+      {
+        "notes": 5,
+        "generated_index": 27,
+        "bach_index": 4,
+        "transpose_semitones": -5,
+        "generated_measure": 8,
+        "bach_measure": 1,
+        "generated_on": 28.0,
+        "bach_on": 3.0,
+        "duration_ql": 5.0
+      },
+      {
+        "notes": 5,
+        "generated_index": 34,
+        "bach_index": 4,
+        "transpose_semitones": -5,
+        "generated_measure": 10,
+        "bach_measure": 1,
+        "generated_on": 36.0,
+        "bach_on": 3.0,
+        "duration_ql": 5.0
+      },
+      {
+        "notes": 5,
+        "generated_index": 41,
+        "bach_index": 4,
+        "transpose_semitones": -5,
+        "generated_measure": 12,
+        "bach_measure": 1,
+        "generated_on": 44.0,
+        "bach_on": 3.0,
+        "duration_ql": 5.0
+      },
+      {
+        "notes": 5,
+        "generated_index": 48,
+        "bach_index": 4,
+        "transpose_semitones": -5,
+        "generated_measure": 14,
+        "bach_measure": 1,
+        "generated_on": 52.0,
+        "bach_on": 3.0,
+        "duration_ql": 5.0
+      },
+      {
+        "notes": 5,
+        "generated_index": 20,
+        "bach_index": 2,
+        "transpose_semitones": 0,
+        "generated_measure": 6,
+        "bach_measure": 1,
+        "generated_on": 21.0,
+        "bach_on": 1.5,
+        "duration_ql": 4.0
+      },
+      {
+        "notes": 5,
+        "generated_index": 20,
+        "bach_index": 33,
+        "transpose_semitones": 0,
+        "generated_measure": 6,
+        "bach_measure": 10,
+        "generated_on": 21.0,
+        "bach_on": 37.5,
+        "duration_ql": 4.0
+      },
+      {
+        "notes": 4,
+        "generated_index": 10,
+        "bach_index": 0,
+        "transpose_semitones": 0,
+        "generated_measure": 3,
+        "bach_measure": 1,
+        "generated_on": 10.0,
+        "bach_on": 0.0,
+        "duration_ql": 5.0
+      },
+      {
+        "notes": 4,
+        "generated_index": 10,
+        "bach_index": 31,
+        "transpose_semitones": 0,
+        "generated_measure": 3,
+        "bach_measure": 10,
+        "generated_on": 10.0,
+        "bach_on": 36.0,
+        "duration_ql": 5.0
+      },
+      {
+        "notes": 4,
+        "generated_index": 23,
+        "bach_index": 4,
+        "transpose_semitones": 2,
+        "generated_measure": 6,
+        "bach_measure": 1,
+        "generated_on": 23.0,
+        "bach_on": 3.0,
+        "duration_ql": 5.0
+      }
+    ]
+  },
+  "window_matches": [
+    {
+      "n": 4,
+      "eligible_generated_windows": 40,
+      "exact": 0,
+      "transposed": 1
+    },
+    {
+      "n": 6,
+      "eligible_generated_windows": 47,
+      "exact": 0,
+      "transposed": 0
+    },
+    {
+      "n": 8,
+      "eligible_generated_windows": 49,
+      "exact": 0,
+      "transposed": 0
+    },
+    {
+      "n": 12,
+      "eligible_generated_windows": 48,
+      "exact": 0,
+      "transposed": 0
+    }
+  ],
+  "all_voice_pair_matches": [
+    {
+      "generated_voice": "Soprano",
+      "bach_voice": "Soprano",
+      "same_voice": true,
+      "longest_including_repeated_tones": 4,
+      "longest_notes": 4,
+      "matches": [
+        {
+          "notes": 4,
+          "generated_index": 23,
+          "bach_index": 4,
+          "transpose_semitones": 2,
+          "generated_measure": 6,
+          "bach_measure": 1,
+          "generated_on": 23.0,
+          "bach_on": 3.0,
+          "duration_ql": 5.0
+        },
+        {
+          "notes": 4,
+          "generated_index": 23,
+          "bach_index": 35,
+          "transpose_semitones": 2,
+          "generated_measure": 6,
+          "bach_measure": 10,
+          "generated_on": 23.0,
+          "bach_on": 39.0,
+          "duration_ql": 5.0
+        },
+        {
+          "notes": 3,
+          "generated_index": 0,
+          "bach_index": 4,
+          "transpose_semitones": -5,
+          "generated_measure": 1,
+          "bach_measure": 1,
+          "generated_on": 0.0,
+          "bach_on": 3.0,
+          "duration_ql": 3.0
+        },
+        {
+          "notes": 3,
+          "generated_index": 0,
+          "bach_index": 23,
+          "transpose_semitones": 0,
+          "generated_measure": 1,
+          "bach_measure": 7,
+          "generated_on": 0.0,
+          "bach_on": 25.0,
+          "duration_ql": 3.0
+        },
+        {
+          "notes": 3,
+          "generated_index": 0,
+          "bach_index": 35,
+          "transpose_semitones": -5,
+          "generated_measure": 1,
+          "bach_measure": 10,
+          "generated_on": 0.0,
+          "bach_on": 39.0,
+          "duration_ql": 3.0
+        },
+        {
+          "notes": 3,
+          "generated_index": 0,
+          "bach_index": 39,
+          "transpose_semitones": 0,
+          "generated_measure": 1,
+          "bach_measure": 12,
+          "generated_on": 0.0,
+          "bach_on": 44.0,
+          "duration_ql": 3.0
+        },
+        {
+          "notes": 3,
+          "generated_index": 7,
+          "bach_index": 4,
+          "transpose_semitones": -5,
+          "generated_measure": 2,
+          "bach_measure": 1,
+          "generated_on": 7.0,
+          "bach_on": 3.0,
+          "duration_ql": 3.0
+        },
+        {
+          "notes": 3,
+          "generated_index": 7,
+          "bach_index": 23,
+          "transpose_semitones": 0,
+          "generated_measure": 2,
+          "bach_measure": 7,
+          "generated_on": 7.0,
+          "bach_on": 25.0,
+          "duration_ql": 3.0
+        },
+        {
+          "notes": 3,
+          "generated_index": 7,
+          "bach_index": 35,
+          "transpose_semitones": -5,
+          "generated_measure": 2,
+          "bach_measure": 10,
+          "generated_on": 7.0,
+          "bach_on": 39.0,
+          "duration_ql": 3.0
+        },
+        {
+          "notes": 3,
+          "generated_index": 7,
+          "bach_index": 39,
+          "transpose_semitones": 0,
+          "generated_measure": 2,
+          "bach_measure": 12,
+          "generated_on": 7.0,
+          "bach_on": 44.0,
+          "duration_ql": 3.0
+        },
+        {
+          "notes": 3,
+          "generated_index": 11,
+          "bach_index": 4,
+          "transpose_semitones": -5,
+          "generated_measure": 4,
+          "bach_measure": 1,
+          "generated_on": 12.0,
+          "bach_on": 3.0,
+          "duration_ql": 3.0
+        },
+        {
+          "notes": 3,
+          "generated_index": 11,
+          "bach_index": 23,
+          "transpose_semitones": 0,
+          "generated_measure": 4,
+          "bach_measure": 7,
+          "generated_on": 12.0,
+          "bach_on": 25.0,
+          "duration_ql": 3.0
+        }
+      ]
+    },
+    {
+      "generated_voice": "Soprano",
+      "bach_voice": "Alto",
+      "same_voice": false,
+      "longest_including_repeated_tones": 3,
+      "longest_notes": 0,
+      "matches": []
+    },
+    {
+      "generated_voice": "Soprano",
+      "bach_voice": "Tenor",
+      "same_voice": false,
+      "longest_including_repeated_tones": 3,
+      "longest_notes": 3,
+      "matches": [
+        {
+          "notes": 3,
+          "generated_index": 21,
+          "bach_index": 47,
+          "transpose_semitones": 12,
+          "generated_measure": 6,
+          "bach_measure": 13,
+          "generated_on": 22.0,
+          "bach_on": 48.0,
+          "duration_ql": 2.0
+        }
+      ]
+    },
+    {
+      "generated_voice": "Soprano",
+      "bach_voice": "Bass",
+      "same_voice": false,
+      "longest_including_repeated_tones": 3,
+      "longest_notes": 3,
+      "matches": [
+        {
+          "notes": 3,
+          "generated_index": 0,
+          "bach_index": 11,
+          "transpose_semitones": 17,
+          "generated_measure": 1,
+          "bach_measure": 3,
+          "generated_on": 0.0,
+          "bach_on": 9.0,
+          "duration_ql": 3.0
+        },
+        {
+          "notes": 3,
+          "generated_index": 0,
+          "bach_index": 25,
+          "transpose_semitones": 17,
+          "generated_measure": 1,
+          "bach_measure": 7,
+          "generated_on": 0.0,
+          "bach_on": 24.0,
+          "duration_ql": 3.0
+        },
+        {
+          "notes": 3,
+          "generated_index": 5,
+          "bach_index": 37,
+          "transpose_semitones": 19,
+          "generated_measure": 2,
+          "bach_measure": 10,
+          "generated_on": 5.0,
+          "bach_on": 39.0,
+          "duration_ql": 3.0
+        },
+        {
+          "notes": 3,
+          "generated_index": 7,
+          "bach_index": 11,
+          "transpose_semitones": 17,
+          "generated_measure": 2,
+          "bach_measure": 3,
+          "generated_on": 7.0,
+          "bach_on": 9.0,
+          "duration_ql": 3.0
+        },
+        {
+          "notes": 3,
+          "generated_index": 7,
+          "bach_index": 25,
+          "transpose_semitones": 17,
+          "generated_measure": 2,
+          "bach_measure": 7,
+          "generated_on": 7.0,
+          "bach_on": 24.0,
+          "duration_ql": 3.0
+        },
+        {
+          "notes": 3,
+          "generated_index": 11,
+          "bach_index": 11,
+          "transpose_semitones": 17,
+          "generated_measure": 4,
+          "bach_measure": 3,
+          "generated_on": 12.0,
+          "bach_on": 9.0,
+          "duration_ql": 3.0
+        },
+        {
+          "notes": 3,
+          "generated_index": 11,
+          "bach_index": 25,
+          "transpose_semitones": 17,
+          "generated_measure": 4,
+          "bach_measure": 7,
+          "generated_on": 12.0,
+          "bach_on": 24.0,
+          "duration_ql": 3.0
+        },
+        {
+          "notes": 3,
+          "generated_index": 23,
+          "bach_index": 11,
+          "transpose_semitones": 24,
+          "generated_measure": 6,
+          "bach_measure": 3,
+          "generated_on": 23.0,
+          "bach_on": 9.0,
+          "duration_ql": 3.0
+        },
+        {
+          "notes": 3,
+          "generated_index": 23,
+          "bach_index": 25,
+          "transpose_semitones": 24,
+          "generated_measure": 6,
+          "bach_measure": 7,
+          "generated_on": 23.0,
+          "bach_on": 24.0,
+          "duration_ql": 3.0
+        },
+        {
+          "notes": 3,
+          "generated_index": 27,
+          "bach_index": 11,
+          "transpose_semitones": 17,
+          "generated_measure": 8,
+          "bach_measure": 3,
+          "generated_on": 28.0,
+          "bach_on": 9.0,
+          "duration_ql": 3.0
+        },
+        {
+          "notes": 3,
+          "generated_index": 27,
+          "bach_index": 25,
+          "transpose_semitones": 17,
+          "generated_measure": 8,
+          "bach_measure": 7,
+          "generated_on": 28.0,
+          "bach_on": 24.0,
+          "duration_ql": 3.0
+        },
+        {
+          "notes": 3,
+          "generated_index": 34,
+          "bach_index": 11,
+          "transpose_semitones": 17,
+          "generated_measure": 10,
+          "bach_measure": 3,
+          "generated_on": 36.0,
+          "bach_on": 9.0,
+          "duration_ql": 3.0
+        }
+      ]
+    },
+    {
+      "generated_voice": "Alto",
+      "bach_voice": "Soprano",
+      "same_voice": false,
+      "longest_including_repeated_tones": 4,
+      "longest_notes": 4,
+      "matches": [
+        {
+          "notes": 4,
+          "generated_index": 40,
+          "bach_index": 16,
+          "transpose_semitones": -5,
+          "generated_measure": 12,
+          "bach_measure": 5,
+          "generated_on": 44.0,
+          "bach_on": 17.0,
+          "duration_ql": 4.0
+        },
+        {
+          "notes": 4,
+          "generated_index": 40,
+          "bach_index": 40,
+          "transpose_semitones": -5,
+          "generated_measure": 12,
+          "bach_measure": 12,
+          "generated_on": 44.0,
+          "bach_on": 45.0,
+          "duration_ql": 4.0
+        },
+        {
+          "notes": 3,
+          "generated_index": 5,
+          "bach_index": 18,
+          "transpose_semitones": -5,
+          "generated_measure": 2,
+          "bach_measure": 5,
+          "generated_on": 5.0,
+          "bach_on": 19.0,
+          "duration_ql": 3.0
+        },
+        {
+          "notes": 3,
+          "generated_index": 5,
+          "bach_index": 42,
+          "transpose_semitones": -5,
+          "generated_measure": 2,
+          "bach_measure": 12,
+          "generated_on": 5.0,
+          "bach_on": 47.0,
+          "duration_ql": 3.0
+        },
+        {
+          "notes": 3,
+          "generated_index": 40,
+          "bach_index": 8,
+          "transpose_semitones": -12,
+          "generated_measure": 12,
+          "bach_measure": 3,
+          "generated_on": 44.0,
+          "bach_on": 8.0,
+          "duration_ql": 3.0
+        }
+      ]
+    },
+    {
+      "generated_voice": "Alto",
+      "bach_voice": "Alto",
+      "same_voice": true,
+      "longest_including_repeated_tones": 3,
+      "longest_notes": 3,
+      "matches": [
+        {
+          "notes": 3,
+          "generated_index": 34,
+          "bach_index": 15,
+          "transpose_semitones": 0,
+          "generated_measure": 10,
+          "bach_measure": 4,
+          "generated_on": 38.0,
+          "bach_on": 12.0,
+          "duration_ql": 2.0
+        }
+      ]
+    },
+    {
+      "generated_voice": "Alto",
+      "bach_voice": "Tenor",
+      "same_voice": false,
+      "longest_including_repeated_tones": 3,
+      "longest_notes": 3,
+      "matches": [
+        {
+          "notes": 3,
+          "generated_index": 26,
+          "bach_index": 13,
+          "transpose_semitones": 5,
+          "generated_measure": 8,
+          "bach_measure": 3,
+          "generated_on": 28.0,
+          "bach_on": 10.0,
+          "duration_ql": 3.0
+        },
+        {
+          "notes": 3,
+          "generated_index": 26,
+          "bach_index": 42,
+          "transpose_semitones": 5,
+          "generated_measure": 8,
+          "bach_measure": 12,
+          "generated_on": 28.0,
+          "bach_on": 44.0,
+          "duration_ql": 3.0
+        },
+        {
+          "notes": 3,
+          "generated_index": 34,
+          "bach_index": 28,
+          "transpose_semitones": 5,
+          "generated_measure": 10,
+          "bach_measure": 7,
+          "generated_on": 38.0,
+          "bach_on": 26.0,
+          "duration_ql": 2.0
+        }
+      ]
+    },
+    {
+      "generated_voice": "Alto",
+      "bach_voice": "Bass",
+      "same_voice": false,
+      "longest_including_repeated_tones": 3,
+      "longest_notes": 3,
+      "matches": [
+        {
+          "notes": 3,
+          "generated_index": 40,
+          "bach_index": 12,
+          "transpose_semitones": 12,
+          "generated_measure": 12,
+          "bach_measure": 3,
+          "generated_on": 44.0,
+          "bach_on": 10.0,
+          "duration_ql": 3.0
+        },
+        {
+          "notes": 3,
+          "generated_index": 40,
+          "bach_index": 17,
+          "transpose_semitones": 12,
+          "generated_measure": 12,
+          "bach_measure": 5,
+          "generated_on": 44.0,
+          "bach_on": 16.0,
+          "duration_ql": 3.0
+        },
+        {
+          "notes": 3,
+          "generated_index": 40,
+          "bach_index": 26,
+          "transpose_semitones": 12,
+          "generated_measure": 12,
+          "bach_measure": 7,
+          "generated_on": 44.0,
+          "bach_on": 25.0,
+          "duration_ql": 3.0
+        },
+        {
+          "notes": 3,
+          "generated_index": 40,
+          "bach_index": 41,
+          "transpose_semitones": 12,
+          "generated_measure": 12,
+          "bach_measure": 12,
+          "generated_on": 44.0,
+          "bach_on": 44.0,
+          "duration_ql": 3.0
+        }
+      ]
+    },
+    {
+      "generated_voice": "Tenor",
+      "bach_voice": "Soprano",
+      "same_voice": false,
+      "longest_including_repeated_tones": 3,
+      "longest_notes": 0,
+      "matches": []
+    },
+    {
+      "generated_voice": "Tenor",
+      "bach_voice": "Alto",
+      "same_voice": false,
+      "longest_including_repeated_tones": 3,
+      "longest_notes": 3,
+      "matches": [
+        {
+          "notes": 3,
+          "generated_index": 20,
+          "bach_index": 15,
+          "transpose_semitones": 0,
+          "generated_measure": 6,
+          "bach_measure": 4,
+          "generated_on": 23.0,
+          "bach_on": 12.0,
+          "duration_ql": 2.0
+        }
+      ]
+    },
+    {
+      "generated_voice": "Tenor",
+      "bach_voice": "Tenor",
+      "same_voice": true,
+      "longest_including_repeated_tones": 4,
+      "longest_notes": 4,
+      "matches": [
+        {
+          "notes": 4,
+          "generated_index": 24,
+          "bach_index": 41,
+          "transpose_semitones": 0,
+          "generated_measure": 7,
+          "bach_measure": 11,
+          "generated_on": 26.0,
+          "bach_on": 42.0,
+          "duration_ql": 5.0
+        },
+        {
+          "notes": 4,
+          "generated_index": 9,
+          "bach_index": 13,
+          "transpose_semitones": 0,
+          "generated_measure": 4,
+          "bach_measure": 3,
+          "generated_on": 12.0,
+          "bach_on": 10.0,
+          "duration_ql": 4.0
+        },
+        {
+          "notes": 3,
+          "generated_index": 9,
+          "bach_index": 42,
+          "transpose_semitones": 0,
+          "generated_measure": 4,
+          "bach_measure": 12,
+          "generated_on": 12.0,
+          "bach_on": 44.0,
+          "duration_ql": 3.0
+        },
+        {
+          "notes": 3,
+          "generated_index": 25,
+          "bach_index": 13,
+          "transpose_semitones": 0,
+          "generated_measure": 8,
+          "bach_measure": 3,
+          "generated_on": 28.0,
+          "bach_on": 10.0,
+          "duration_ql": 3.0
+        },
+        {
+          "notes": 3,
+          "generated_index": 31,
+          "bach_index": 13,
+          "transpose_semitones": 0,
+          "generated_measure": 10,
+          "bach_measure": 3,
+          "generated_on": 36.0,
+          "bach_on": 10.0,
+          "duration_ql": 3.0
+        },
+        {
+          "notes": 3,
+          "generated_index": 31,
+          "bach_index": 42,
+          "transpose_semitones": 0,
+          "generated_measure": 10,
+          "bach_measure": 12,
+          "generated_on": 36.0,
+          "bach_on": 44.0,
+          "duration_ql": 3.0
+        },
+        {
+          "notes": 3,
+          "generated_index": 20,
+          "bach_index": 28,
+          "transpose_semitones": 5,
+          "generated_measure": 6,
+          "bach_measure": 7,
+          "generated_on": 23.0,
+          "bach_on": 26.0,
+          "duration_ql": 2.0
+        }
+      ]
+    },
+    {
+      "generated_voice": "Tenor",
+      "bach_voice": "Bass",
+      "same_voice": false,
+      "longest_including_repeated_tones": 3,
+      "longest_notes": 0,
+      "matches": []
+    },
+    {
+      "generated_voice": "Bass",
+      "bach_voice": "Soprano",
+      "same_voice": false,
+      "longest_including_repeated_tones": 4,
+      "longest_notes": 4,
+      "matches": [
+        {
+          "notes": 4,
+          "generated_index": 28,
+          "bach_index": 8,
+          "transpose_semitones": -24,
+          "generated_measure": 8,
+          "bach_measure": 3,
+          "generated_on": 28.0,
+          "bach_on": 8.0,
+          "duration_ql": 4.0
+        },
+        {
+          "notes": 4,
+          "generated_index": 53,
+          "bach_index": 9,
+          "transpose_semitones": -24,
+          "generated_measure": 14,
+          "bach_measure": 3,
+          "generated_on": 53.0,
+          "bach_on": 9.0,
+          "duration_ql": 4.0
+        },
+        {
+          "notes": 3,
+          "generated_index": 28,
+          "bach_index": 16,
+          "transpose_semitones": -17,
+          "generated_measure": 8,
+          "bach_measure": 5,
+          "generated_on": 28.0,
+          "bach_on": 17.0,
+          "duration_ql": 3.0
+        },
+        {
+          "notes": 3,
+          "generated_index": 28,
+          "bach_index": 40,
+          "transpose_semitones": -17,
+          "generated_measure": 8,
+          "bach_measure": 12,
+          "generated_on": 28.0,
+          "bach_on": 45.0,
+          "duration_ql": 3.0
+        },
+        {
+          "notes": 3,
+          "generated_index": 36,
+          "bach_index": 8,
+          "transpose_semitones": -24,
+          "generated_measure": 10,
+          "bach_measure": 3,
+          "generated_on": 36.0,
+          "bach_on": 8.0,
+          "duration_ql": 3.0
+        },
+        {
+          "notes": 3,
+          "generated_index": 36,
+          "bach_index": 16,
+          "transpose_semitones": -17,
+          "generated_measure": 10,
+          "bach_measure": 5,
+          "generated_on": 36.0,
+          "bach_on": 17.0,
+          "duration_ql": 3.0
+        },
+        {
+          "notes": 3,
+          "generated_index": 36,
+          "bach_index": 40,
+          "transpose_semitones": -17,
+          "generated_measure": 10,
+          "bach_measure": 12,
+          "generated_on": 36.0,
+          "bach_on": 45.0,
+          "duration_ql": 3.0
+        }
+      ]
+    },
+    {
+      "generated_voice": "Bass",
+      "bach_voice": "Alto",
+      "same_voice": false,
+      "longest_including_repeated_tones": 3,
+      "longest_notes": 3,
+      "matches": [
+        {
+          "notes": 3,
+          "generated_index": 59,
+          "bach_index": 0,
+          "transpose_semitones": -14,
+          "generated_measure": 15,
+          "bach_measure": 1,
+          "generated_on": 59.0,
+          "bach_on": 0.0,
+          "duration_ql": 2.0
+        },
+        {
+          "notes": 3,
+          "generated_index": 59,
+          "bach_index": 35,
+          "transpose_semitones": -14,
+          "generated_measure": 15,
+          "bach_measure": 10,
+          "generated_on": 59.0,
+          "bach_on": 36.0,
+          "duration_ql": 2.0
+        }
+      ]
+    },
+    {
+      "generated_voice": "Bass",
+      "bach_voice": "Tenor",
+      "same_voice": false,
+      "longest_including_repeated_tones": 4,
+      "longest_notes": 4,
+      "matches": [
+        {
+          "notes": 4,
+          "generated_index": 42,
+          "bach_index": 41,
+          "transpose_semitones": -7,
+          "generated_measure": 11,
+          "bach_measure": 11,
+          "generated_on": 42.0,
+          "bach_on": 42.0,
+          "duration_ql": 5.0
+        },
+        {
+          "notes": 4,
+          "generated_index": 43,
+          "bach_index": 13,
+          "transpose_semitones": -7,
+          "generated_measure": 12,
+          "bach_measure": 3,
+          "generated_on": 44.0,
+          "bach_on": 10.0,
+          "duration_ql": 4.0
+        },
+        {
+          "notes": 3,
+          "generated_index": 10,
+          "bach_index": 30,
+          "transpose_semitones": -9,
+          "generated_measure": 3,
+          "bach_measure": 7,
+          "generated_on": 8.0,
+          "bach_on": 27.0,
+          "duration_ql": 4.0
+        },
+        {
+          "notes": 3,
+          "generated_index": 6,
+          "bach_index": 47,
+          "transpose_semitones": -12,
+          "generated_measure": 2,
+          "bach_measure": 13,
+          "generated_on": 5.0,
+          "bach_on": 48.0,
+          "duration_ql": 2.0
+        },
+        {
+          "notes": 3,
+          "generated_index": 48,
+          "bach_index": 46,
+          "transpose_semitones": -12,
+          "generated_measure": 13,
+          "bach_measure": 12,
+          "generated_on": 48.5,
+          "bach_on": 47.5,
+          "duration_ql": 1.5
+        }
+      ]
+    },
+    {
+      "generated_voice": "Bass",
+      "bach_voice": "Bass",
+      "same_voice": true,
+      "longest_including_repeated_tones": 3,
+      "longest_notes": 3,
+      "matches": [
+        {
+          "notes": 3,
+          "generated_index": 28,
+          "bach_index": 12,
+          "transpose_semitones": 0,
+          "generated_measure": 8,
+          "bach_measure": 3,
+          "generated_on": 28.0,
+          "bach_on": 10.0,
+          "duration_ql": 3.0
+        },
+        {
+          "notes": 3,
+          "generated_index": 28,
+          "bach_index": 17,
+          "transpose_semitones": 0,
+          "generated_measure": 8,
+          "bach_measure": 5,
+          "generated_on": 28.0,
+          "bach_on": 16.0,
+          "duration_ql": 3.0
+        },
+        {
+          "notes": 3,
+          "generated_index": 28,
+          "bach_index": 26,
+          "transpose_semitones": 0,
+          "generated_measure": 8,
+          "bach_measure": 7,
+          "generated_on": 28.0,
+          "bach_on": 25.0,
+          "duration_ql": 3.0
+        },
+        {
+          "notes": 3,
+          "generated_index": 28,
+          "bach_index": 41,
+          "transpose_semitones": 0,
+          "generated_measure": 8,
+          "bach_measure": 12,
+          "generated_on": 28.0,
+          "bach_on": 44.0,
+          "duration_ql": 3.0
+        },
+        {
+          "notes": 3,
+          "generated_index": 36,
+          "bach_index": 12,
+          "transpose_semitones": 0,
+          "generated_measure": 10,
+          "bach_measure": 3,
+          "generated_on": 36.0,
+          "bach_on": 10.0,
+          "duration_ql": 3.0
+        },
+        {
+          "notes": 3,
+          "generated_index": 36,
+          "bach_index": 17,
+          "transpose_semitones": 0,
+          "generated_measure": 10,
+          "bach_measure": 5,
+          "generated_on": 36.0,
+          "bach_on": 16.0,
+          "duration_ql": 3.0
+        },
+        {
+          "notes": 3,
+          "generated_index": 36,
+          "bach_index": 26,
+          "transpose_semitones": 0,
+          "generated_measure": 10,
+          "bach_measure": 7,
+          "generated_on": 36.0,
+          "bach_on": 25.0,
+          "duration_ql": 3.0
+        },
+        {
+          "notes": 3,
+          "generated_index": 36,
+          "bach_index": 41,
+          "transpose_semitones": 0,
+          "generated_measure": 10,
+          "bach_measure": 12,
+          "generated_on": 36.0,
+          "bach_on": 44.0,
+          "duration_ql": 3.0
+        }
+      ]
+    }
+  ],
+  "four_voice_quarter_grid": {
+    "beats": 1,
+    "generated_on": 0,
+    "bach_on": 0,
+    "pitches": [
+      [
+        67,
+        62,
+        59,
+        55
+      ]
+    ]
+  },
+  "background_heldout_major_4_4": [
+    {
+      "id": "bwv104.6",
+      "notes": 46,
+      "longest_transposed_rhythmic": 3
+    },
+    {
+      "id": "bwv127.5",
+      "notes": 49,
+      "longest_transposed_rhythmic": 4
+    },
+    {
+      "id": "bwv151.5",
+      "notes": 43,
+      "longest_transposed_rhythmic": 3
+    },
+    {
+      "id": "bwv20.11",
+      "notes": 41,
+      "longest_transposed_rhythmic": 3
+    },
+    {
+      "id": "bwv226.2",
+      "notes": 95,
+      "longest_transposed_rhythmic": 4
+    },
+    {
+      "id": "bwv267",
+      "notes": 78,
+      "longest_transposed_rhythmic": 4
+    },
+    {
+      "id": "bwv304",
+      "notes": 87,
+      "longest_transposed_rhythmic": 3
+    },
+    {
+      "id": "bwv322",
+      "notes": 71,
+      "longest_transposed_rhythmic": 3
+    },
+    {
+      "id": "bwv328",
+      "notes": 185,
+      "longest_transposed_rhythmic": 4
+    },
+    {
+      "id": "bwv385",
+      "notes": 52,
+      "longest_transposed_rhythmic": 4
+    },
+    {
+      "id": "bwv407",
+      "notes": 65,
+      "longest_transposed_rhythmic": 0
+    },
+    {
+      "id": "bwv427",
+      "notes": 46,
+      "longest_transposed_rhythmic": 4
+    },
+    {
+      "id": "bwv45.7",
+      "notes": 55,
+      "longest_transposed_rhythmic": 5
+    },
+    {
+      "id": "bwv64.2",
+      "notes": 38,
+      "longest_transposed_rhythmic": 3
+    }
+  ],
+  "v1_training_provenance": {
+    "bwv318_heldout": true,
+    "bwv318_in_v1_train": false,
+    "train_hash_verified": true
+  },
+  "files": {
+    "runs/theme_memory_v1/take2/generated_theme_memory_piano.musicxml": "a6646c4c25fcf44d553877189f0660231657385e633fc1152bf02541a1c2d4ff",
+    "runs/theme_memory_v1/bach_bwv318_piano.musicxml": "8c7ea0ee70f2984a41eddf006dbdafe067d44a000ec34c8a1f4e470e29acfd15"
+  },
+  "generated_events": [
+    {
+      "midi": 67,
+      "name": "G4",
+      "on": 0.0,
+      "dur": 1.0,
+      "measure": 1,
+      "ioi": 1.0
+    },
+    {
+      "midi": 69,
+      "name": "A4",
+      "on": 1.0,
+      "dur": 1.0,
+      "measure": 1,
+      "ioi": 1.0
+    },
+    {
+      "midi": 71,
+      "name": "B4",
+      "on": 2.0,
+      "dur": 1.0,
+      "measure": 1,
+      "ioi": 1.0
+    },
+    {
+      "midi": 69,
+      "name": "A4",
+      "on": 3.0,
+      "dur": 1.0,
+      "measure": 1,
+      "ioi": 1.0
+    },
+    {
+      "midi": 71,
+      "name": "B4",
+      "on": 4.0,
+      "dur": 1.0,
+      "measure": 2,
+      "ioi": 1.0
+    },
+    {
+      "midi": 71,
+      "name": "B4",
+      "on": 5.0,
+      "dur": 1.0,
+      "measure": 2,
+      "ioi": 1.0
+    },
+    {
+      "midi": 69,
+      "name": "A4",
+      "on": 6.0,
+      "dur": 1.0,
+      "measure": 2,
+      "ioi": 1.0
+    },
+    {
+      "midi": 67,
+      "name": "G4",
+      "on": 7.0,
+      "dur": 1.0,
+      "measure": 2,
+      "ioi": 1.0
+    },
+    {
+      "midi": 69,
+      "name": "A4",
+      "on": 8.0,
+      "dur": 1.0,
+      "measure": 3,
+      "ioi": 1.0
+    },
+    {
+      "midi": 71,
+      "name": "B4",
+      "on": 9.0,
+      "dur": 1.0,
+      "measure": 3,
+      "ioi": 1.0
+    },
+    {
+      "midi": 67,
+      "name": "G4",
+      "on": 10.0,
+      "dur": 2.0,
+      "measure": 3,
+      "ioi": 2.0
+    },
+    {
+      "midi": 67,
+      "name": "G4",
+      "on": 12.0,
+      "dur": 1.0,
+      "measure": 4,
+      "ioi": 1.0
+    },
+    {
+      "midi": 69,
+      "name": "A4",
+      "on": 13.0,
+      "dur": 1.0,
+      "measure": 4,
+      "ioi": 1.0
+    },
+    {
+      "midi": 71,
+      "name": "B4",
+      "on": 14.0,
+      "dur": 1.0,
+      "measure": 4,
+      "ioi": 1.0
+    },
+    {
+      "midi": 69,
+      "name": "A4",
+      "on": 15.0,
+      "dur": 1.0,
+      "measure": 4,
+      "ioi": 1.0
+    },
+    {
+      "midi": 71,
+      "name": "B4",
+      "on": 16.0,
+      "dur": 1.0,
+      "measure": 5,
+      "ioi": 1.0
+    },
+    {
+      "midi": 69,
+      "name": "A4",
+      "on": 17.0,
+      "dur": 1.0,
+      "measure": 5,
+      "ioi": 1.0
+    },
+    {
+      "midi": 71,
+      "name": "B4",
+      "on": 18.0,
+      "dur": 1.0,
+      "measure": 5,
+      "ioi": 1.0
+    },
+    {
+      "midi": 69,
+      "name": "A4",
+      "on": 19.0,
+      "dur": 1.0,
+      "measure": 5,
+      "ioi": 1.0
+    },
+    {
+      "midi": 71,
+      "name": "B4",
+      "on": 20.0,
+      "dur": 1.0,
+      "measure": 6,
+      "ioi": 1.0
+    },
+    {
+      "midi": 69,
+      "name": "A4",
+      "on": 21.0,
+      "dur": 1.0,
+      "measure": 6,
+      "ioi": 1.0
+    },
+    {
+      "midi": 71,
+      "name": "B4",
+      "on": 22.0,
+      "dur": 0.5,
+      "measure": 6,
+      "ioi": 0.5
+    },
+    {
+      "midi": 72,
+      "name": "C5",
+      "on": 22.5,
+      "dur": 0.5,
+      "measure": 6,
+      "ioi": 0.5
+    },
+    {
+      "midi": 74,
+      "name": "D5",
+      "on": 23.0,
+      "dur": 1.0,
+      "measure": 6,
+      "ioi": 1.0
+    },
+    {
+      "midi": 76,
+      "name": "E5",
+      "on": 24.0,
+      "dur": 1.0,
+      "measure": 7,
+      "ioi": 1.0
+    },
+    {
+      "midi": 78,
+      "name": "F#5",
+      "on": 25.0,
+      "dur": 1.0,
+      "measure": 7,
+      "ioi": 1.0
+    },
+    {
+      "midi": 76,
+      "name": "E5",
+      "on": 26.0,
+      "dur": 2.0,
+      "measure": 7,
+      "ioi": 2.0
+    },
+    {
+      "midi": 67,
+      "name": "G4",
+      "on": 28.0,
+      "dur": 1.0,
+      "measure": 8,
+      "ioi": 1.0
+    },
+    {
+      "midi": 69,
+      "name": "A4",
+      "on": 29.0,
+      "dur": 1.0,
+      "measure": 8,
+      "ioi": 1.0
+    },
+    {
+      "midi": 71,
+      "name": "B4",
+      "on": 30.0,
+      "dur": 1.0,
+      "measure": 8,
+      "ioi": 1.0
+    },
+    {
+      "midi": 69,
+      "name": "A4",
+      "on": 31.0,
+      "dur": 1.0,
+      "measure": 8,
+      "ioi": 1.0
+    },
+    {
+      "midi": 71,
+      "name": "B4",
+      "on": 32.0,
+      "dur": 1.0,
+      "measure": 9,
+      "ioi": 1.0
+    },
+    {
+      "midi": 74,
+      "name": "D5",
+      "on": 33.0,
+      "dur": 1.0,
+      "measure": 9,
+      "ioi": 1.0
+    },
+    {
+      "midi": 76,
+      "name": "E5",
+      "on": 34.0,
+      "dur": 2.0,
+      "measure": 9,
+      "ioi": 2.0
+    },
+    {
+      "midi": 67,
+      "name": "G4",
+      "on": 36.0,
+      "dur": 1.0,
+      "measure": 10,
+      "ioi": 1.0
+    },
+    {
+      "midi": 69,
+      "name": "A4",
+      "on": 37.0,
+      "dur": 1.0,
+      "measure": 10,
+      "ioi": 1.0
+    },
+    {
+      "midi": 71,
+      "name": "B4",
+      "on": 38.0,
+      "dur": 1.0,
+      "measure": 10,
+      "ioi": 1.0
+    },
+    {
+      "midi": 69,
+      "name": "A4",
+      "on": 39.0,
+      "dur": 1.0,
+      "measure": 10,
+      "ioi": 1.0
+    },
+    {
+      "midi": 71,
+      "name": "B4",
+      "on": 40.0,
+      "dur": 1.0,
+      "measure": 11,
+      "ioi": 1.0
+    },
+    {
+      "midi": 75,
+      "name": "D#5",
+      "on": 41.0,
+      "dur": 1.0,
+      "measure": 11,
+      "ioi": 1.0
+    },
+    {
+      "midi": 76,
+      "name": "E5",
+      "on": 42.0,
+      "dur": 2.0,
+      "measure": 11,
+      "ioi": 2.0
+    },
+    {
+      "midi": 67,
+      "name": "G4",
+      "on": 44.0,
+      "dur": 1.0,
+      "measure": 12,
+      "ioi": 1.0
+    },
+    {
+      "midi": 69,
+      "name": "A4",
+      "on": 45.0,
+      "dur": 1.0,
+      "measure": 12,
+      "ioi": 1.0
+    },
+    {
+      "midi": 71,
+      "name": "B4",
+      "on": 46.0,
+      "dur": 1.0,
+      "measure": 12,
+      "ioi": 1.0
+    },
+    {
+      "midi": 69,
+      "name": "A4",
+      "on": 47.0,
+      "dur": 1.0,
+      "measure": 12,
+      "ioi": 1.0
+    },
+    {
+      "midi": 71,
+      "name": "B4",
+      "on": 48.0,
+      "dur": 1.0,
+      "measure": 13,
+      "ioi": 1.0
+    },
+    {
+      "midi": 71,
+      "name": "B4",
+      "on": 49.0,
+      "dur": 1.0,
+      "measure": 13,
+      "ioi": 1.0
+    },
+    {
+      "midi": 69,
+      "name": "A4",
+      "on": 50.0,
+      "dur": 2.0,
+      "measure": 13,
+      "ioi": 2.0
+    },
+    {
+      "midi": 67,
+      "name": "G4",
+      "on": 52.0,
+      "dur": 1.0,
+      "measure": 14,
+      "ioi": 1.0
+    },
+    {
+      "midi": 69,
+      "name": "A4",
+      "on": 53.0,
+      "dur": 1.0,
+      "measure": 14,
+      "ioi": 1.0
+    },
+    {
+      "midi": 71,
+      "name": "B4",
+      "on": 54.0,
+      "dur": 1.0,
+      "measure": 14,
+      "ioi": 1.0
+    },
+    {
+      "midi": 69,
+      "name": "A4",
+      "on": 55.0,
+      "dur": 1.0,
+      "measure": 14,
+      "ioi": 1.0
+    },
+    {
+      "midi": 71,
+      "name": "B4",
+      "on": 56.0,
+      "dur": 1.0,
+      "measure": 15,
+      "ioi": 1.0
+    },
+    {
+      "midi": 75,
+      "name": "D#5",
+      "on": 57.0,
+      "dur": 1.0,
+      "measure": 15,
+      "ioi": 1.0
+    },
+    {
+      "midi": 71,
+      "name": "B4",
+      "on": 58.0,
+      "dur": 1.0,
+      "measure": 15,
+      "ioi": 1.0
+    },
+    {
+      "midi": 69,
+      "name": "A4",
+      "on": 59.0,
+      "dur": 1.0,
+      "measure": 15,
+      "ioi": 1.0
+    },
+    {
+      "midi": 67,
+      "name": "G4",
+      "on": 60.0,
+      "dur": 1.0,
+      "measure": 16,
+      "ioi": 1.0
+    },
+    {
+      "midi": 66,
+      "name": "F#4",
+      "on": 61.0,
+      "dur": 1.0,
+      "measure": 16,
+      "ioi": 1.0
+    },
+    {
+      "midi": 67,
+      "name": "G4",
+      "on": 62.0,
+      "dur": 2.0,
+      "measure": 16,
+      "ioi": 2.0
+    }
+  ],
+  "bach_events": [
+    {
+      "midi": 67,
+      "name": "G4",
+      "on": 0.0,
+      "dur": 1.0,
+      "measure": 1,
+      "ioi": 1.0
+    },
+    {
+      "midi": 67,
+      "name": "G4",
+      "on": 1.0,
+      "dur": 0.5,
+      "measure": 1,
+      "ioi": 0.5
+    },
+    {
+      "midi": 69,
+      "name": "A4",
+      "on": 1.5,
+      "dur": 0.5,
+      "measure": 1,
+      "ioi": 0.5
+    },
+    {
+      "midi": 71,
+      "name": "B4",
+      "on": 2.0,
+      "dur": 1.0,
+      "measure": 1,
+      "ioi": 1.0
+    },
+    {
+      "midi": 72,
+      "name": "C5",
+      "on": 3.0,
+      "dur": 1.0,
+      "measure": 1,
+      "ioi": 1.0
+    },
+    {
+      "midi": 74,
+      "name": "D5",
+      "on": 4.0,
+      "dur": 1.0,
+      "measure": 2,
+      "ioi": 1.0
+    },
+    {
+      "midi": 76,
+      "name": "E5",
+      "on": 5.0,
+      "dur": 1.0,
+      "measure": 2,
+      "ioi": 1.0
+    },
+    {
+      "midi": 74,
+      "name": "D5",
+      "on": 6.0,
+      "dur": 2.0,
+      "measure": 2,
+      "ioi": 2.0
+    },
+    {
+      "midi": 76,
+      "name": "E5",
+      "on": 8.0,
+      "dur": 1.0,
+      "measure": 3,
+      "ioi": 1.0
+    },
+    {
+      "midi": 78,
+      "name": "F#5",
+      "on": 9.0,
+      "dur": 1.0,
+      "measure": 3,
+      "ioi": 1.0
+    },
+    {
+      "midi": 79,
+      "name": "G5",
+      "on": 10.0,
+      "dur": 1.0,
+      "measure": 3,
+      "ioi": 1.0
+    },
+    {
+      "midi": 74,
+      "name": "D5",
+      "on": 11.0,
+      "dur": 1.0,
+      "measure": 3,
+      "ioi": 1.0
+    },
+    {
+      "midi": 71,
+      "name": "B4",
+      "on": 12.0,
+      "dur": 1.0,
+      "measure": 4,
+      "ioi": 1.0
+    },
+    {
+      "midi": 73,
+      "name": "C#5",
+      "on": 13.0,
+      "dur": 1.0,
+      "measure": 4,
+      "ioi": 1.0
+    },
+    {
+      "midi": 74,
+      "name": "D5",
+      "on": 14.0,
+      "dur": 2.0,
+      "measure": 4,
+      "ioi": 2.0
+    },
+    {
+      "midi": 72,
+      "name": "C5",
+      "on": 16.0,
+      "dur": 1.0,
+      "measure": 5,
+      "ioi": 1.0
+    },
+    {
+      "midi": 69,
+      "name": "A4",
+      "on": 17.0,
+      "dur": 1.0,
+      "measure": 5,
+      "ioi": 1.0
+    },
+    {
+      "midi": 71,
+      "name": "B4",
+      "on": 18.0,
+      "dur": 1.0,
+      "measure": 5,
+      "ioi": 1.0
+    },
+    {
+      "midi": 72,
+      "name": "C5",
+      "on": 19.0,
+      "dur": 1.0,
+      "measure": 5,
+      "ioi": 1.0
+    },
+    {
+      "midi": 71,
+      "name": "B4",
+      "on": 20.0,
+      "dur": 1.0,
+      "measure": 6,
+      "ioi": 1.0
+    },
+    {
+      "midi": 69,
+      "name": "A4",
+      "on": 21.0,
+      "dur": 1.0,
+      "measure": 6,
+      "ioi": 1.0
+    },
+    {
+      "midi": 67,
+      "name": "G4",
+      "on": 22.0,
+      "dur": 2.0,
+      "measure": 6,
+      "ioi": 2.0
+    },
+    {
+      "midi": 66,
+      "name": "F#4",
+      "on": 24.0,
+      "dur": 1.0,
+      "measure": 7,
+      "ioi": 1.0
+    },
+    {
+      "midi": 67,
+      "name": "G4",
+      "on": 25.0,
+      "dur": 1.0,
+      "measure": 7,
+      "ioi": 1.0
+    },
+    {
+      "midi": 69,
+      "name": "A4",
+      "on": 26.0,
+      "dur": 1.0,
+      "measure": 7,
+      "ioi": 1.0
+    },
+    {
+      "midi": 71,
+      "name": "B4",
+      "on": 27.0,
+      "dur": 1.0,
+      "measure": 7,
+      "ioi": 1.0
+    },
+    {
+      "midi": 69,
+      "name": "A4",
+      "on": 28.0,
+      "dur": 1.5,
+      "measure": 8,
+      "ioi": 1.5
+    },
+    {
+      "midi": 67,
+      "name": "G4",
+      "on": 29.5,
+      "dur": 0.5,
+      "measure": 8,
+      "ioi": 0.5
+    },
+    {
+      "midi": 66,
+      "name": "F#4",
+      "on": 30.0,
+      "dur": 1.0,
+      "measure": 8,
+      "ioi": 1.0
+    },
+    {
+      "midi": 64,
+      "name": "E4",
+      "on": 31.0,
+      "dur": 1.0,
+      "measure": 8,
+      "ioi": 1.0
+    },
+    {
+      "midi": 62,
+      "name": "D4",
+      "on": 32.0,
+      "dur": 4.0,
+      "measure": 9,
+      "ioi": 4.0
+    },
+    {
+      "midi": 67,
+      "name": "G4",
+      "on": 36.0,
+      "dur": 1.0,
+      "measure": 10,
+      "ioi": 1.0
+    },
+    {
+      "midi": 67,
+      "name": "G4",
+      "on": 37.0,
+      "dur": 0.5,
+      "measure": 10,
+      "ioi": 0.5
+    },
+    {
+      "midi": 69,
+      "name": "A4",
+      "on": 37.5,
+      "dur": 0.5,
+      "measure": 10,
+      "ioi": 0.5
+    },
+    {
+      "midi": 71,
+      "name": "B4",
+      "on": 38.0,
+      "dur": 1.0,
+      "measure": 10,
+      "ioi": 1.0
+    },
+    {
+      "midi": 72,
+      "name": "C5",
+      "on": 39.0,
+      "dur": 1.0,
+      "measure": 10,
+      "ioi": 1.0
+    },
+    {
+      "midi": 74,
+      "name": "D5",
+      "on": 40.0,
+      "dur": 1.0,
+      "measure": 11,
+      "ioi": 1.0
+    },
+    {
+      "midi": 76,
+      "name": "E5",
+      "on": 41.0,
+      "dur": 1.0,
+      "measure": 11,
+      "ioi": 1.0
+    },
+    {
+      "midi": 74,
+      "name": "D5",
+      "on": 42.0,
+      "dur": 2.0,
+      "measure": 11,
+      "ioi": 2.0
+    },
+    {
+      "midi": 67,
+      "name": "G4",
+      "on": 44.0,
+      "dur": 1.0,
+      "measure": 12,
+      "ioi": 1.0
+    },
+    {
+      "midi": 69,
+      "name": "A4",
+      "on": 45.0,
+      "dur": 1.0,
+      "measure": 12,
+      "ioi": 1.0
+    },
+    {
+      "midi": 71,
+      "name": "B4",
+      "on": 46.0,
+      "dur": 1.0,
+      "measure": 12,
+      "ioi": 1.0
+    },
+    {
+      "midi": 72,
+      "name": "C5",
+      "on": 47.0,
+      "dur": 1.0,
+      "measure": 12,
+      "ioi": 1.0
+    },
+    {
+      "midi": 71,
+      "name": "B4",
+      "on": 48.0,
+      "dur": 1.0,
+      "measure": 13,
+      "ioi": 1.0
+    },
+    {
+      "midi": 69,
+      "name": "A4",
+      "on": 49.0,
+      "dur": 1.0,
+      "measure": 13,
+      "ioi": 1.0
+    },
+    {
+      "midi": 67,
+      "name": "G4",
+      "on": 50.0,
+      "dur": 2.0,
+      "measure": 13,
+      "ioi": 2.0
+    }
+  ],
+  "limitations": [
+    "No single overall plagiarism percentage is defined.",
+    "Main motif scan requires >=3 notes and >=3 different pitches; raw repeated-tone-inclusive maxima are also reported.",
+    "No approximation for inserted/deleted ornaments or expressive timing.",
+    "Attack duration/IOI must be exact; symbolic spelling is compared via sounding MIDI.",
+    "Background sample is descriptive, with unequal lengths and no significance test.",
+    "V1 heldout provenance is not a proof about all historical training pipelines."
+  ]
+}

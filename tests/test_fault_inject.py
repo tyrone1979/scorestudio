@@ -55,15 +55,16 @@ class TestInjectors(unittest.TestCase):
         self.assertGreater(hits, 0, 'R01 一次都没注入成功')
 
     def test_R03_detected(self):
-        """性质 2b：声部交叉注入必须被检出。"""
+        """性质 2b：声部超越注入必须在到达拍被报为 R03。"""
         hits = 0
         for d in self.drafts:
             r = FI.run_draft(d, 'R03', self.ranges)
             if r['placed']:
-                self.assertTrue(r['detected'], f'R03 注入未被检出：{r}')
+                self.assertTrue(r['confirmed'], f'R03 放置后复核未成立：{r}')
+                self.assertTrue(r['reported_at_site'], f'R03 未在到达拍报出：{r}')
+                self.assertNotIn('R03/R04', r['all_rules'])
                 hits += 1
-        self.assertEqual(hits, N_DRAFTS,
-                         '合法草稿必然存在可注入的交叉点')
+        self.assertGreater(hits, 0, 'R03 一次都没注入成功')
 
     def test_R06_when_placeable(self):
         """性质 2c：导音未解决注入必须被 R06 检出。"""

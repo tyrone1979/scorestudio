@@ -1,0 +1,5 @@
+按学到的古典弦乐四重奏语法作曲（快板乐章（4/4），作曲草图 + 语法实现，2 轮，结构指标未通过，交付最后一稿）· 快板乐章（4/4）（古典弦乐四重奏语法） · 强拍起 · 32 小节 · 曲式 ABCD（作曲草图（A(引入/original) → B(递进变体/fragment←A) → C(引用/original←A) → D(引用/original←A)））· seed=composer-llm-v3 · 硬规则违例 0
+第1段 A 第1–8小节 [C011 ii → V]：G Bm | Am G | Am | G | Am D | G G#dim | D G | Am D
+第2段 B（变形 fragment 自 A（已实现）） 第9–16小节 [C002 V7 → I]：G Am | Em | Am D | G C | G G7 | Em | D D7 | G
+第3段 C（变奏第 1 段（A）：前 4 小节沿用，后 4 小节重写） 第17–24小节 [C004 IV → I]：G Bm | Am G | Am | G | G Bm | Bm G | G C | C G
+第4段 D（变奏第 1 段（A）：前 4 小节沿用，后 4 小节重写） 第25–32小节 [C001 V7 → I]：G Bm | Am G | Am | G | C Bm | C D7 | D7 | G

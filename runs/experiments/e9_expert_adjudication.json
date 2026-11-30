@@ -109,8 +109,30 @@
      }
     },
     "precision_weighted": 0.7641,
+    "precision_weighted_note": "overlaps rule membership; not the reported figure",
     "miss_rate_unflagged": 0.06,
     "recall_estimated": 0.8005,
+    "beat_level": {
+     "flagged_agreed_error": 119,
+     "flagged_judged_clean": 26,
+     "unflagged_judged_error": 3,
+     "unflagged_judged_clean": 47,
+     "precision": 0.8207,
+     "precision_ci95": [
+      0.7502,
+      0.8746
+     ],
+     "sample_recall": 0.9754
+    },
+    "rule_level": {
+     "type_agrees_with_stratum": 95,
+     "flagged": 145,
+     "agreement": 0.6552,
+     "agreement_ci95": [
+      0.5747,
+      0.7276
+     ]
+    },
     "chord_label_correct": 0.9949,
     "chord_label_judged": 195
    },
@@ -217,8 +239,30 @@
      }
     },
     "precision_weighted": 0.541,
+    "precision_weighted_note": "overlaps rule membership; not the reported figure",
     "miss_rate_unflagged": 0.08,
     "recall_estimated": 0.6806,
+    "beat_level": {
+     "flagged_agreed_error": 83,
+     "flagged_judged_clean": 62,
+     "unflagged_judged_error": 4,
+     "unflagged_judged_clean": 46,
+     "precision": 0.5724,
+     "precision_ci95": [
+      0.491,
+      0.65
+     ],
+     "sample_recall": 0.954
+    },
+    "rule_level": {
+     "type_agrees_with_stratum": 64,
+     "flagged": 145,
+     "agreement": 0.4414,
+     "agreement_ci95": [
+      0.3631,
+      0.5227
+     ]
+    },
     "chord_label_correct": 0.9897,
     "chord_label_judged": 194
    }
@@ -230,7 +274,13 @@
    ],
    "three_way": 0.5906,
    "binary": 0.5906,
-   "n_both_binary": 195
+   "n_both_binary": 195,
+   "contingency": {
+    "无错|无错": 70,
+    "有错|有错": 84,
+    "有错|无错": 38,
+    "无错|有错": 3
+   }
   }
  },
  "checker_refined": {
@@ -406,13 +456,6 @@
     "new": []
    },
    {
-    "item": "E052",
-    "old": [
-     "R02"
-    ],
-    "new": []
-   },
-   {
     "item": "E053",
     "old": [
      "R01",
@@ -450,13 +493,6 @@
     "new": [
      "R02"
     ]
-   },
-   {
-    "item": "E059",
-    "old": [
-     "R02"
-    ],
-    "new": []
    },
    {
     "item": "E062",
@@ -637,13 +673,6 @@
     "new": []
    },
    {
-    "item": "E124",
-    "old": [
-     "R02"
-    ],
-    "new": []
-   },
-   {
     "item": "E132",
     "old": [
      "R09"
@@ -763,11 +792,11 @@
      "flagged_judged": 145
     },
     "refined": {
-     "precision": 0.9251,
-     "recall": 0.7291,
-     "flagged_judged": 110
+     "precision": 0.9269,
+     "recall": 0.7488,
+     "flagged_judged": 113
     },
-    "removed_flags": 36,
+    "removed_flags": 33,
     "removed_judged_no_error": 17,
     "added_flags": 1,
     "added_judged_error": 1
@@ -779,12 +808,12 @@
      "flagged_judged": 145
     },
     "refined": {
-     "precision": 0.7836,
+     "precision": 0.7645,
      "recall": 0.7379,
-     "flagged_judged": 110
+     "flagged_judged": 113
     },
-    "removed_flags": 36,
-    "removed_judged_no_error": 36,
+    "removed_flags": 33,
+    "removed_judged_no_error": 33,
     "added_flags": 1,
     "added_judged_error": 1
    }
@@ -894,20 +923,6 @@
   "verdict_hist": {
    "KEEP_OTHER": 6,
    "MODULATED": 6
-  },
-  "applied": [
-   "C108",
-   "C126",
-   "C141",
-   "C228",
-   "C230",
-   "C233",
-   "C261",
-   "C265",
-   "C268",
-   "C276",
-   "C282",
-   "C285"
-  ]
+  }
  }
 }

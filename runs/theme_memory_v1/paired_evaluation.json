@@ -1,0 +1,2386 @@
+{
+  "version": 1,
+  "seeds": 12,
+  "comparison": "v1 off/on; legacy memory stays enabled in both arms",
+  "warning": "symbolic structural proxies, not perceptual memorability or listener preference",
+  "rows": [
+    {
+      "style": "chorale",
+      "seed": 0,
+      "enabled": false,
+      "violations": 0,
+      "attempts": 1,
+      "planned": 0,
+      "realized": 0,
+      "motif_length": 4,
+      "threshold": 0.82,
+      "relations": [
+        {
+          "phrase": 2,
+          "similarity": 0.875,
+          "source_phrase": 1,
+          "source_offset": 11,
+          "target_offset": 0,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 3,
+          "similarity": 0.875,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 4,
+          "similarity": 0.9375,
+          "source_phrase": 3,
+          "source_offset": 0,
+          "target_offset": 1,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 5,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 11,
+          "target_offset": 1,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 6,
+          "similarity": 0.0,
+          "source_phrase": null,
+          "source_offset": null,
+          "target_offset": null,
+          "exact_opening_recall": false,
+          "recognized": false
+        },
+        {
+          "phrase": 7,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 11,
+          "target_offset": 1,
+          "exact_opening_recall": false,
+          "recognized": true
+        }
+      ],
+      "recall_rate": 0.8333333333333334,
+      "exact_opening_recall_rate": 0.0,
+      "whole_phrase_duplicate_rate": 0.0
+    },
+    {
+      "style": "chorale",
+      "seed": 0,
+      "enabled": true,
+      "violations": 0,
+      "attempts": 1,
+      "planned": 4,
+      "realized": 3,
+      "motif_length": 4,
+      "threshold": 0.82,
+      "relations": [
+        {
+          "phrase": 2,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 9,
+          "target_offset": 1,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 3,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 4,
+          "similarity": 1.0,
+          "source_phrase": 2,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 5,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 6,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 7,
+          "similarity": 0.875,
+          "source_phrase": 1,
+          "source_offset": 6,
+          "target_offset": 3,
+          "exact_opening_recall": false,
+          "recognized": true
+        }
+      ],
+      "recall_rate": 1.0,
+      "exact_opening_recall_rate": 0.6666666666666666,
+      "whole_phrase_duplicate_rate": 0.0
+    },
+    {
+      "style": "chorale",
+      "seed": 1,
+      "enabled": false,
+      "violations": 0,
+      "attempts": 1,
+      "planned": 0,
+      "realized": 0,
+      "motif_length": 4,
+      "threshold": 0.82,
+      "relations": [
+        {
+          "phrase": 2,
+          "similarity": 0.75,
+          "source_phrase": 1,
+          "source_offset": 3,
+          "target_offset": 0,
+          "exact_opening_recall": false,
+          "recognized": false
+        },
+        {
+          "phrase": 3,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 3,
+          "target_offset": 3,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 4,
+          "similarity": 0.875,
+          "source_phrase": 1,
+          "source_offset": 3,
+          "target_offset": 2,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 5,
+          "similarity": 0.9375,
+          "source_phrase": 1,
+          "source_offset": 4,
+          "target_offset": 2,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 6,
+          "similarity": 0.9375,
+          "source_phrase": 5,
+          "source_offset": 7,
+          "target_offset": 11,
+          "exact_opening_recall": false,
+          "recognized": true
+        }
+      ],
+      "recall_rate": 0.8,
+      "exact_opening_recall_rate": 0.0,
+      "whole_phrase_duplicate_rate": 0.0
+    },
+    {
+      "style": "chorale",
+      "seed": 1,
+      "enabled": true,
+      "violations": 0,
+      "attempts": 1,
+      "planned": 5,
+      "realized": 5,
+      "motif_length": 4,
+      "threshold": 0.82,
+      "relations": [
+        {
+          "phrase": 2,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 3,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 4,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 5,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 6,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        }
+      ],
+      "recall_rate": 1.0,
+      "exact_opening_recall_rate": 1.0,
+      "whole_phrase_duplicate_rate": 0.0
+    },
+    {
+      "style": "chorale",
+      "seed": 2,
+      "enabled": false,
+      "violations": 0,
+      "attempts": 1,
+      "planned": 0,
+      "realized": 0,
+      "motif_length": 4,
+      "threshold": 0.82,
+      "relations": [
+        {
+          "phrase": 2,
+          "similarity": 0.875,
+          "source_phrase": 1,
+          "source_offset": 1,
+          "target_offset": 1,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 3,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 4,
+          "similarity": 1.0,
+          "source_phrase": 2,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 5,
+          "similarity": 0.75,
+          "source_phrase": 2,
+          "source_offset": 3,
+          "target_offset": 6,
+          "exact_opening_recall": false,
+          "recognized": false
+        },
+        {
+          "phrase": 6,
+          "similarity": 0.9375,
+          "source_phrase": 2,
+          "source_offset": 0,
+          "target_offset": 4,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 7,
+          "similarity": 0.9375,
+          "source_phrase": 2,
+          "source_offset": 3,
+          "target_offset": 3,
+          "exact_opening_recall": false,
+          "recognized": true
+        }
+      ],
+      "recall_rate": 0.8333333333333334,
+      "exact_opening_recall_rate": 0.3333333333333333,
+      "whole_phrase_duplicate_rate": 0.3333333333333333
+    },
+    {
+      "style": "chorale",
+      "seed": 2,
+      "enabled": true,
+      "violations": 0,
+      "attempts": 1,
+      "planned": 5,
+      "realized": 5,
+      "motif_length": 4,
+      "threshold": 0.82,
+      "relations": [
+        {
+          "phrase": 2,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 3,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 4,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 5,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 6,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 7,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        }
+      ],
+      "recall_rate": 1.0,
+      "exact_opening_recall_rate": 1.0,
+      "whole_phrase_duplicate_rate": 0.3333333333333333
+    },
+    {
+      "style": "chorale",
+      "seed": 3,
+      "enabled": false,
+      "violations": 0,
+      "attempts": 1,
+      "planned": 0,
+      "realized": 0,
+      "motif_length": 4,
+      "threshold": 0.82,
+      "relations": [
+        {
+          "phrase": 2,
+          "similarity": 0.9375,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 5,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 3,
+          "similarity": 0.8125,
+          "source_phrase": 2,
+          "source_offset": 3,
+          "target_offset": 2,
+          "exact_opening_recall": false,
+          "recognized": false
+        },
+        {
+          "phrase": 4,
+          "similarity": 0.9375,
+          "source_phrase": 3,
+          "source_offset": 0,
+          "target_offset": 3,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 5,
+          "similarity": 0.9375,
+          "source_phrase": 4,
+          "source_offset": 0,
+          "target_offset": 1,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 6,
+          "similarity": 1.0,
+          "source_phrase": 5,
+          "source_offset": 1,
+          "target_offset": 3,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 7,
+          "similarity": 0.9375,
+          "source_phrase": 5,
+          "source_offset": 3,
+          "target_offset": 3,
+          "exact_opening_recall": false,
+          "recognized": true
+        }
+      ],
+      "recall_rate": 0.8333333333333334,
+      "exact_opening_recall_rate": 0.0,
+      "whole_phrase_duplicate_rate": 0.0
+    },
+    {
+      "style": "chorale",
+      "seed": 3,
+      "enabled": true,
+      "violations": 0,
+      "attempts": 1,
+      "planned": 5,
+      "realized": 3,
+      "motif_length": 4,
+      "threshold": 0.82,
+      "relations": [
+        {
+          "phrase": 2,
+          "similarity": 0.0,
+          "source_phrase": null,
+          "source_offset": null,
+          "target_offset": null,
+          "exact_opening_recall": false,
+          "recognized": false
+        },
+        {
+          "phrase": 3,
+          "similarity": 0.8125,
+          "source_phrase": 2,
+          "source_offset": 6,
+          "target_offset": 4,
+          "exact_opening_recall": false,
+          "recognized": false
+        },
+        {
+          "phrase": 4,
+          "similarity": 0.8125,
+          "source_phrase": 3,
+          "source_offset": 0,
+          "target_offset": 1,
+          "exact_opening_recall": false,
+          "recognized": false
+        },
+        {
+          "phrase": 5,
+          "similarity": 1.0,
+          "source_phrase": 2,
+          "source_offset": 6,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 6,
+          "similarity": 1.0,
+          "source_phrase": 2,
+          "source_offset": 6,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 7,
+          "similarity": 1.0,
+          "source_phrase": 2,
+          "source_offset": 6,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        }
+      ],
+      "recall_rate": 0.5,
+      "exact_opening_recall_rate": 0.5,
+      "whole_phrase_duplicate_rate": 0.0
+    },
+    {
+      "style": "chorale",
+      "seed": 4,
+      "enabled": false,
+      "violations": 0,
+      "attempts": 1,
+      "planned": 0,
+      "realized": 0,
+      "motif_length": 4,
+      "threshold": 0.82,
+      "relations": [
+        {
+          "phrase": 2,
+          "similarity": 0.8125,
+          "source_phrase": 1,
+          "source_offset": 3,
+          "target_offset": 2,
+          "exact_opening_recall": false,
+          "recognized": false
+        },
+        {
+          "phrase": 3,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 4,
+          "target_offset": 6,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 4,
+          "similarity": 0.9375,
+          "source_phrase": 3,
+          "source_offset": 0,
+          "target_offset": 5,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 5,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 4,
+          "target_offset": 8,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 6,
+          "similarity": 0.8125,
+          "source_phrase": 3,
+          "source_offset": 0,
+          "target_offset": 1,
+          "exact_opening_recall": false,
+          "recognized": false
+        }
+      ],
+      "recall_rate": 0.6,
+      "exact_opening_recall_rate": 0.0,
+      "whole_phrase_duplicate_rate": 0.0
+    },
+    {
+      "style": "chorale",
+      "seed": 4,
+      "enabled": true,
+      "violations": 0,
+      "attempts": 1,
+      "planned": 5,
+      "realized": 5,
+      "motif_length": 4,
+      "threshold": 0.82,
+      "relations": [
+        {
+          "phrase": 2,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 2,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 3,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 2,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 4,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 2,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 5,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 2,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 6,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 2,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        }
+      ],
+      "recall_rate": 1.0,
+      "exact_opening_recall_rate": 1.0,
+      "whole_phrase_duplicate_rate": 0.0
+    },
+    {
+      "style": "chorale",
+      "seed": 5,
+      "enabled": false,
+      "violations": 0,
+      "attempts": 1,
+      "planned": 0,
+      "realized": 0,
+      "motif_length": 4,
+      "threshold": 0.82,
+      "relations": [
+        {
+          "phrase": 2,
+          "similarity": 0.875,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 1,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 3,
+          "similarity": 1.0,
+          "source_phrase": 2,
+          "source_offset": 0,
+          "target_offset": 7,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 4,
+          "similarity": 0.8125,
+          "source_phrase": 1,
+          "source_offset": 2,
+          "target_offset": 1,
+          "exact_opening_recall": false,
+          "recognized": false
+        },
+        {
+          "phrase": 5,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 6,
+          "similarity": 1.0,
+          "source_phrase": 3,
+          "source_offset": 2,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 7,
+          "similarity": 1.0,
+          "source_phrase": 3,
+          "source_offset": 3,
+          "target_offset": 1,
+          "exact_opening_recall": false,
+          "recognized": true
+        }
+      ],
+      "recall_rate": 0.8333333333333334,
+      "exact_opening_recall_rate": 0.3333333333333333,
+      "whole_phrase_duplicate_rate": 0.0
+    },
+    {
+      "style": "chorale",
+      "seed": 5,
+      "enabled": true,
+      "violations": 0,
+      "attempts": 1,
+      "planned": 6,
+      "realized": 5,
+      "motif_length": 4,
+      "threshold": 0.82,
+      "relations": [
+        {
+          "phrase": 2,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 3,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 4,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 5,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 6,
+          "similarity": 0.9375,
+          "source_phrase": 3,
+          "source_offset": 8,
+          "target_offset": 3,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 7,
+          "similarity": 1.0,
+          "source_phrase": 6,
+          "source_offset": 3,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        }
+      ],
+      "recall_rate": 1.0,
+      "exact_opening_recall_rate": 0.8333333333333334,
+      "whole_phrase_duplicate_rate": 0.0
+    },
+    {
+      "style": "chorale",
+      "seed": 6,
+      "enabled": false,
+      "violations": 0,
+      "attempts": 1,
+      "planned": 0,
+      "realized": 0,
+      "motif_length": 4,
+      "threshold": 0.82,
+      "relations": [
+        {
+          "phrase": 2,
+          "similarity": 0.8125,
+          "source_phrase": 1,
+          "source_offset": 7,
+          "target_offset": 1,
+          "exact_opening_recall": false,
+          "recognized": false
+        },
+        {
+          "phrase": 3,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 9,
+          "target_offset": 1,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 4,
+          "similarity": 0.875,
+          "source_phrase": 2,
+          "source_offset": 1,
+          "target_offset": 3,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 5,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 5,
+          "target_offset": 3,
+          "exact_opening_recall": false,
+          "recognized": true
+        }
+      ],
+      "recall_rate": 0.75,
+      "exact_opening_recall_rate": 0.0,
+      "whole_phrase_duplicate_rate": 0.0
+    },
+    {
+      "style": "chorale",
+      "seed": 6,
+      "enabled": true,
+      "violations": 0,
+      "attempts": 1,
+      "planned": 4,
+      "realized": 4,
+      "motif_length": 4,
+      "threshold": 0.82,
+      "relations": [
+        {
+          "phrase": 2,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 3,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 4,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 5,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        }
+      ],
+      "recall_rate": 1.0,
+      "exact_opening_recall_rate": 1.0,
+      "whole_phrase_duplicate_rate": 0.0
+    },
+    {
+      "style": "chorale",
+      "seed": 7,
+      "enabled": false,
+      "violations": 0,
+      "attempts": 1,
+      "planned": 0,
+      "realized": 0,
+      "motif_length": 4,
+      "threshold": 0.82,
+      "relations": [
+        {
+          "phrase": 2,
+          "similarity": 0.6875,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 7,
+          "exact_opening_recall": false,
+          "recognized": false
+        },
+        {
+          "phrase": 3,
+          "similarity": 0.875,
+          "source_phrase": 2,
+          "source_offset": 10,
+          "target_offset": 11,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 4,
+          "similarity": 0.9375,
+          "source_phrase": 2,
+          "source_offset": 5,
+          "target_offset": 0,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 5,
+          "similarity": 1.0,
+          "source_phrase": 3,
+          "source_offset": 11,
+          "target_offset": 12,
+          "exact_opening_recall": false,
+          "recognized": true
+        }
+      ],
+      "recall_rate": 0.75,
+      "exact_opening_recall_rate": 0.0,
+      "whole_phrase_duplicate_rate": 0.0
+    },
+    {
+      "style": "chorale",
+      "seed": 7,
+      "enabled": true,
+      "violations": 0,
+      "attempts": 1,
+      "planned": 3,
+      "realized": 3,
+      "motif_length": 4,
+      "threshold": 0.82,
+      "relations": [
+        {
+          "phrase": 2,
+          "similarity": 0.9375,
+          "source_phrase": 1,
+          "source_offset": 2,
+          "target_offset": 7,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 3,
+          "similarity": 1.0,
+          "source_phrase": 2,
+          "source_offset": 6,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 4,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 5,
+          "similarity": 1.0,
+          "source_phrase": 2,
+          "source_offset": 6,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        }
+      ],
+      "recall_rate": 1.0,
+      "exact_opening_recall_rate": 0.75,
+      "whole_phrase_duplicate_rate": 0.0
+    },
+    {
+      "style": "chorale",
+      "seed": 8,
+      "enabled": false,
+      "violations": 0,
+      "attempts": 1,
+      "planned": 0,
+      "realized": 0,
+      "motif_length": 4,
+      "threshold": 0.82,
+      "relations": [
+        {
+          "phrase": 2,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 3,
+          "target_offset": 7,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 3,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 3,
+          "target_offset": 3,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 4,
+          "similarity": 0.9375,
+          "source_phrase": 1,
+          "source_offset": 3,
+          "target_offset": 3,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 5,
+          "similarity": 0.875,
+          "source_phrase": 2,
+          "source_offset": 10,
+          "target_offset": 2,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 6,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 3,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 7,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 3,
+          "target_offset": 3,
+          "exact_opening_recall": false,
+          "recognized": true
+        }
+      ],
+      "recall_rate": 1.0,
+      "exact_opening_recall_rate": 0.16666666666666666,
+      "whole_phrase_duplicate_rate": 0.0
+    },
+    {
+      "style": "chorale",
+      "seed": 8,
+      "enabled": true,
+      "violations": 0,
+      "attempts": 1,
+      "planned": 5,
+      "realized": 5,
+      "motif_length": 4,
+      "threshold": 0.82,
+      "relations": [
+        {
+          "phrase": 2,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 3,
+          "similarity": 1.0,
+          "source_phrase": 2,
+          "source_offset": 3,
+          "target_offset": 3,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 4,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 5,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 3,
+          "target_offset": 2,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 6,
+          "similarity": 1.0,
+          "source_phrase": 3,
+          "source_offset": 1,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 7,
+          "similarity": 1.0,
+          "source_phrase": 3,
+          "source_offset": 1,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        }
+      ],
+      "recall_rate": 1.0,
+      "exact_opening_recall_rate": 0.8333333333333334,
+      "whole_phrase_duplicate_rate": 0.0
+    },
+    {
+      "style": "chorale",
+      "seed": 9,
+      "enabled": false,
+      "violations": 0,
+      "attempts": 1,
+      "planned": 0,
+      "realized": 0,
+      "motif_length": 4,
+      "threshold": 0.82,
+      "relations": [
+        {
+          "phrase": 2,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 2,
+          "target_offset": 12,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 3,
+          "similarity": 0.9375,
+          "source_phrase": 1,
+          "source_offset": 8,
+          "target_offset": 1,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 4,
+          "similarity": 1.0,
+          "source_phrase": 2,
+          "source_offset": 8,
+          "target_offset": 4,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 5,
+          "similarity": 0.9375,
+          "source_phrase": 3,
+          "source_offset": 5,
+          "target_offset": 3,
+          "exact_opening_recall": false,
+          "recognized": true
+        }
+      ],
+      "recall_rate": 1.0,
+      "exact_opening_recall_rate": 0.0,
+      "whole_phrase_duplicate_rate": 0.0
+    },
+    {
+      "style": "chorale",
+      "seed": 9,
+      "enabled": true,
+      "violations": 0,
+      "attempts": 1,
+      "planned": 4,
+      "realized": 4,
+      "motif_length": 4,
+      "threshold": 0.82,
+      "relations": [
+        {
+          "phrase": 2,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 1,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 3,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 1,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 4,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 1,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 5,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 1,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        }
+      ],
+      "recall_rate": 1.0,
+      "exact_opening_recall_rate": 1.0,
+      "whole_phrase_duplicate_rate": 0.0
+    },
+    {
+      "style": "chorale",
+      "seed": 10,
+      "enabled": false,
+      "violations": 0,
+      "attempts": 1,
+      "planned": 0,
+      "realized": 0,
+      "motif_length": 4,
+      "threshold": 0.82,
+      "relations": [
+        {
+          "phrase": 2,
+          "similarity": 0.75,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 3,
+          "exact_opening_recall": false,
+          "recognized": false
+        },
+        {
+          "phrase": 3,
+          "similarity": 0.9375,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 3,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 4,
+          "similarity": 1.0,
+          "source_phrase": 3,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 5,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 6,
+          "similarity": 0.8125,
+          "source_phrase": 3,
+          "source_offset": 0,
+          "target_offset": 4,
+          "exact_opening_recall": false,
+          "recognized": false
+        }
+      ],
+      "recall_rate": 0.6,
+      "exact_opening_recall_rate": 0.4,
+      "whole_phrase_duplicate_rate": 0.0
+    },
+    {
+      "style": "chorale",
+      "seed": 10,
+      "enabled": true,
+      "violations": 0,
+      "attempts": 1,
+      "planned": 5,
+      "realized": 5,
+      "motif_length": 4,
+      "threshold": 0.82,
+      "relations": [
+        {
+          "phrase": 2,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 3,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 4,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 5,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 6,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        }
+      ],
+      "recall_rate": 1.0,
+      "exact_opening_recall_rate": 1.0,
+      "whole_phrase_duplicate_rate": 0.0
+    },
+    {
+      "style": "chorale",
+      "seed": 11,
+      "enabled": false,
+      "violations": 0,
+      "attempts": 1,
+      "planned": 0,
+      "realized": 0,
+      "motif_length": 4,
+      "threshold": 0.82,
+      "relations": [
+        {
+          "phrase": 2,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 1,
+          "target_offset": 5,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 3,
+          "similarity": 0.9375,
+          "source_phrase": 1,
+          "source_offset": 2,
+          "target_offset": 3,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 4,
+          "similarity": 1.0,
+          "source_phrase": 2,
+          "source_offset": 11,
+          "target_offset": 3,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 5,
+          "similarity": 1.0,
+          "source_phrase": 2,
+          "source_offset": 12,
+          "target_offset": 4,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 6,
+          "similarity": 1.0,
+          "source_phrase": 4,
+          "source_offset": 1,
+          "target_offset": 1,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 7,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 3,
+          "target_offset": 3,
+          "exact_opening_recall": false,
+          "recognized": true
+        }
+      ],
+      "recall_rate": 1.0,
+      "exact_opening_recall_rate": 0.0,
+      "whole_phrase_duplicate_rate": 0.0
+    },
+    {
+      "style": "chorale",
+      "seed": 11,
+      "enabled": true,
+      "violations": 0,
+      "attempts": 1,
+      "planned": 5,
+      "realized": 4,
+      "motif_length": 4,
+      "threshold": 0.82,
+      "relations": [
+        {
+          "phrase": 2,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 3,
+          "similarity": 0.875,
+          "source_phrase": 1,
+          "source_offset": 3,
+          "target_offset": 3,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 4,
+          "similarity": 1.0,
+          "source_phrase": 2,
+          "source_offset": 9,
+          "target_offset": 2,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 5,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 6,
+          "similarity": 1.0,
+          "source_phrase": 3,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 7,
+          "similarity": 1.0,
+          "source_phrase": 3,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        }
+      ],
+      "recall_rate": 1.0,
+      "exact_opening_recall_rate": 0.6666666666666666,
+      "whole_phrase_duplicate_rate": 0.0
+    },
+    {
+      "style": "folk",
+      "seed": 0,
+      "enabled": false,
+      "violations": 0,
+      "attempts": 1,
+      "planned": 0,
+      "realized": 0,
+      "motif_length": 4,
+      "threshold": 0.82,
+      "relations": [
+        {
+          "phrase": 2,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 1,
+          "target_offset": 1,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 3,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 12,
+          "target_offset": 15,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 4,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 12,
+          "target_offset": 15,
+          "exact_opening_recall": false,
+          "recognized": true
+        }
+      ],
+      "recall_rate": 1.0,
+      "exact_opening_recall_rate": 0.0,
+      "whole_phrase_duplicate_rate": 0.6666666666666666
+    },
+    {
+      "style": "folk",
+      "seed": 0,
+      "enabled": true,
+      "violations": 0,
+      "attempts": 1,
+      "planned": 1,
+      "realized": 1,
+      "motif_length": 4,
+      "threshold": 0.82,
+      "relations": [
+        {
+          "phrase": 2,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 3,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 4,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        }
+      ],
+      "recall_rate": 1.0,
+      "exact_opening_recall_rate": 1.0,
+      "whole_phrase_duplicate_rate": 0.6666666666666666
+    },
+    {
+      "style": "folk",
+      "seed": 1,
+      "enabled": false,
+      "violations": 0,
+      "attempts": 1,
+      "planned": 0,
+      "realized": 0,
+      "motif_length": 4,
+      "threshold": 0.82,
+      "relations": [
+        {
+          "phrase": 2,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 3,
+          "similarity": 0.9375,
+          "source_phrase": 1,
+          "source_offset": 20,
+          "target_offset": 28,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 4,
+          "similarity": 1.0,
+          "source_phrase": 3,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        }
+      ],
+      "recall_rate": 1.0,
+      "exact_opening_recall_rate": 0.6666666666666666,
+      "whole_phrase_duplicate_rate": 0.6666666666666666
+    },
+    {
+      "style": "folk",
+      "seed": 1,
+      "enabled": true,
+      "violations": 0,
+      "attempts": 1,
+      "planned": 0,
+      "realized": 0,
+      "motif_length": 4,
+      "threshold": 0.82,
+      "relations": [
+        {
+          "phrase": 2,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 3,
+          "similarity": 0.902506,
+          "source_phrase": 1,
+          "source_offset": 28,
+          "target_offset": 31,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 4,
+          "similarity": 1.0,
+          "source_phrase": 3,
+          "source_offset": 2,
+          "target_offset": 2,
+          "exact_opening_recall": false,
+          "recognized": true
+        }
+      ],
+      "recall_rate": 1.0,
+      "exact_opening_recall_rate": 0.3333333333333333,
+      "whole_phrase_duplicate_rate": 0.6666666666666666
+    },
+    {
+      "style": "folk",
+      "seed": 2,
+      "enabled": false,
+      "violations": 0,
+      "attempts": 1,
+      "planned": 0,
+      "realized": 0,
+      "motif_length": 4,
+      "threshold": 0.82,
+      "relations": [
+        {
+          "phrase": 2,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 3,
+          "similarity": 0.894747,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 13,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 4,
+          "similarity": 1.0,
+          "source_phrase": 3,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        }
+      ],
+      "recall_rate": 1.0,
+      "exact_opening_recall_rate": 0.6666666666666666,
+      "whole_phrase_duplicate_rate": 0.6666666666666666
+    },
+    {
+      "style": "folk",
+      "seed": 2,
+      "enabled": true,
+      "violations": 0,
+      "attempts": 1,
+      "planned": 1,
+      "realized": 1,
+      "motif_length": 4,
+      "threshold": 0.82,
+      "relations": [
+        {
+          "phrase": 2,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 1,
+          "target_offset": 1,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 3,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 1,
+          "target_offset": 1,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 4,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 1,
+          "target_offset": 1,
+          "exact_opening_recall": false,
+          "recognized": true
+        }
+      ],
+      "recall_rate": 1.0,
+      "exact_opening_recall_rate": 0.0,
+      "whole_phrase_duplicate_rate": 0.6666666666666666
+    },
+    {
+      "style": "sonata",
+      "seed": 0,
+      "enabled": false,
+      "violations": 0,
+      "attempts": 1,
+      "planned": 0,
+      "realized": 0,
+      "motif_length": 4,
+      "threshold": 0.82,
+      "relations": [
+        {
+          "phrase": 2,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 3,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 3,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 3,
+          "target_offset": 4,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 4,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 17,
+          "target_offset": 6,
+          "exact_opening_recall": false,
+          "recognized": true
+        }
+      ],
+      "recall_rate": 1.0,
+      "exact_opening_recall_rate": 0.3333333333333333,
+      "whole_phrase_duplicate_rate": 0.0
+    },
+    {
+      "style": "sonata",
+      "seed": 0,
+      "enabled": true,
+      "violations": 0,
+      "attempts": 1,
+      "planned": 3,
+      "realized": 3,
+      "motif_length": 4,
+      "threshold": 0.82,
+      "relations": [
+        {
+          "phrase": 2,
+          "similarity": 0.8415,
+          "source_phrase": 1,
+          "source_offset": 4,
+          "target_offset": 25,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 3,
+          "similarity": 0.875,
+          "source_phrase": 2,
+          "source_offset": 18,
+          "target_offset": 10,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 4,
+          "similarity": 1.0,
+          "source_phrase": 2,
+          "source_offset": 31,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        }
+      ],
+      "recall_rate": 1.0,
+      "exact_opening_recall_rate": 0.3333333333333333,
+      "whole_phrase_duplicate_rate": 0.0
+    },
+    {
+      "style": "sonata",
+      "seed": 1,
+      "enabled": false,
+      "violations": 0,
+      "attempts": 1,
+      "planned": 0,
+      "realized": 0,
+      "motif_length": 4,
+      "threshold": 0.82,
+      "relations": [
+        {
+          "phrase": 2,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 3,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 3,
+          "target_offset": 31,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 4,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 16,
+          "target_offset": 4,
+          "exact_opening_recall": false,
+          "recognized": true
+        }
+      ],
+      "recall_rate": 1.0,
+      "exact_opening_recall_rate": 0.3333333333333333,
+      "whole_phrase_duplicate_rate": 0.3333333333333333
+    },
+    {
+      "style": "sonata",
+      "seed": 1,
+      "enabled": true,
+      "violations": 0,
+      "attempts": 1,
+      "planned": 2,
+      "realized": 2,
+      "motif_length": 4,
+      "threshold": 0.82,
+      "relations": [
+        {
+          "phrase": 2,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 3,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 4,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        }
+      ],
+      "recall_rate": 1.0,
+      "exact_opening_recall_rate": 1.0,
+      "whole_phrase_duplicate_rate": 0.3333333333333333
+    },
+    {
+      "style": "sonata",
+      "seed": 2,
+      "enabled": false,
+      "violations": 0,
+      "attempts": 1,
+      "planned": 0,
+      "realized": 0,
+      "motif_length": 4,
+      "threshold": 0.82,
+      "relations": [
+        {
+          "phrase": 2,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 10,
+          "target_offset": 10,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 3,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 24,
+          "target_offset": 27,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 4,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 10,
+          "target_offset": 6,
+          "exact_opening_recall": false,
+          "recognized": true
+        }
+      ],
+      "recall_rate": 1.0,
+      "exact_opening_recall_rate": 0.0,
+      "whole_phrase_duplicate_rate": 0.0
+    },
+    {
+      "style": "sonata",
+      "seed": 2,
+      "enabled": true,
+      "violations": 0,
+      "attempts": 1,
+      "planned": 2,
+      "realized": 2,
+      "motif_length": 4,
+      "threshold": 0.82,
+      "relations": [
+        {
+          "phrase": 2,
+          "similarity": 0.9375,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 9,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 3,
+          "similarity": 0.9375,
+          "source_phrase": 2,
+          "source_offset": 15,
+          "target_offset": 27,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 4,
+          "similarity": 1.0,
+          "source_phrase": 2,
+          "source_offset": 31,
+          "target_offset": 1,
+          "exact_opening_recall": false,
+          "recognized": true
+        }
+      ],
+      "recall_rate": 1.0,
+      "exact_opening_recall_rate": 0.0,
+      "whole_phrase_duplicate_rate": 0.0
+    },
+    {
+      "style": "jazz",
+      "seed": 0,
+      "enabled": false,
+      "violations": 0,
+      "attempts": 1,
+      "planned": 0,
+      "realized": 0,
+      "motif_length": 4,
+      "threshold": 0.82,
+      "relations": [
+        {
+          "phrase": 2,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 3,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 9,
+          "target_offset": 20,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 4,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        }
+      ],
+      "recall_rate": 1.0,
+      "exact_opening_recall_rate": 0.6666666666666666,
+      "whole_phrase_duplicate_rate": 0.0
+    },
+    {
+      "style": "jazz",
+      "seed": 0,
+      "enabled": true,
+      "violations": 0,
+      "attempts": 1,
+      "planned": 0,
+      "realized": 0,
+      "motif_length": 4,
+      "threshold": 0.82,
+      "relations": [
+        {
+          "phrase": 2,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 3,
+          "similarity": 0.9375,
+          "source_phrase": 1,
+          "source_offset": 12,
+          "target_offset": 0,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 4,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        }
+      ],
+      "recall_rate": 1.0,
+      "exact_opening_recall_rate": 0.6666666666666666,
+      "whole_phrase_duplicate_rate": 0.0
+    },
+    {
+      "style": "jazz",
+      "seed": 1,
+      "enabled": false,
+      "violations": 0,
+      "attempts": 1,
+      "planned": 0,
+      "realized": 0,
+      "motif_length": 4,
+      "threshold": 0.82,
+      "relations": [
+        {
+          "phrase": 2,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 3,
+          "similarity": 0.86792,
+          "source_phrase": 1,
+          "source_offset": 1,
+          "target_offset": 9,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 4,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        }
+      ],
+      "recall_rate": 1.0,
+      "exact_opening_recall_rate": 0.6666666666666666,
+      "whole_phrase_duplicate_rate": 0.0
+    },
+    {
+      "style": "jazz",
+      "seed": 1,
+      "enabled": true,
+      "violations": 0,
+      "attempts": 1,
+      "planned": 1,
+      "realized": 1,
+      "motif_length": 4,
+      "threshold": 0.82,
+      "relations": [
+        {
+          "phrase": 2,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 3,
+          "similarity": 0.948031,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 4,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        }
+      ],
+      "recall_rate": 1.0,
+      "exact_opening_recall_rate": 0.6666666666666666,
+      "whole_phrase_duplicate_rate": 0.0
+    },
+    {
+      "style": "jazz",
+      "seed": 2,
+      "enabled": false,
+      "violations": 0,
+      "attempts": 1,
+      "planned": 0,
+      "realized": 0,
+      "motif_length": 4,
+      "threshold": 0.82,
+      "relations": [
+        {
+          "phrase": 2,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 3,
+          "similarity": 0.900613,
+          "source_phrase": 1,
+          "source_offset": 13,
+          "target_offset": 25,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 4,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        }
+      ],
+      "recall_rate": 1.0,
+      "exact_opening_recall_rate": 0.6666666666666666,
+      "whole_phrase_duplicate_rate": 0.0
+    },
+    {
+      "style": "jazz",
+      "seed": 2,
+      "enabled": true,
+      "violations": 0,
+      "attempts": 1,
+      "planned": 0,
+      "realized": 0,
+      "motif_length": 4,
+      "threshold": 0.82,
+      "relations": [
+        {
+          "phrase": 2,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 3,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 25,
+          "target_offset": 20,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 4,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        }
+      ],
+      "recall_rate": 1.0,
+      "exact_opening_recall_rate": 0.6666666666666666,
+      "whole_phrase_duplicate_rate": 0.0
+    }
+  ],
+  "summary": [
+    {
+      "style": "chorale",
+      "false": {
+        "n": 12,
+        "hard_violations": 0,
+        "recall_rate": 0.8194444444444445,
+        "exact_opening_recall_rate": 0.10277777777777779,
+        "whole_phrase_duplicate_rate": 0.027777777777777776,
+        "planned": 0,
+        "realized": 0
+      },
+      "true": {
+        "n": 12,
+        "hard_violations": 0,
+        "recall_rate": 0.9583333333333334,
+        "exact_opening_recall_rate": 0.8541666666666665,
+        "whole_phrase_duplicate_rate": 0.027777777777777776,
+        "planned": 56,
+        "realized": 51
+      }
+    },
+    {
+      "style": "folk",
+      "false": {
+        "n": 3,
+        "hard_violations": 0,
+        "recall_rate": 1.0,
+        "exact_opening_recall_rate": 0.4444444444444444,
+        "whole_phrase_duplicate_rate": 0.6666666666666666,
+        "planned": 0,
+        "realized": 0
+      },
+      "true": {
+        "n": 3,
+        "hard_violations": 0,
+        "recall_rate": 1.0,
+        "exact_opening_recall_rate": 0.4444444444444444,
+        "whole_phrase_duplicate_rate": 0.6666666666666666,
+        "planned": 2,
+        "realized": 2
+      }
+    },
+    {
+      "style": "jazz",
+      "false": {
+        "n": 3,
+        "hard_violations": 0,
+        "recall_rate": 1.0,
+        "exact_opening_recall_rate": 0.6666666666666666,
+        "whole_phrase_duplicate_rate": 0.0,
+        "planned": 0,
+        "realized": 0
+      },
+      "true": {
+        "n": 3,
+        "hard_violations": 0,
+        "recall_rate": 1.0,
+        "exact_opening_recall_rate": 0.6666666666666666,
+        "whole_phrase_duplicate_rate": 0.0,
+        "planned": 1,
+        "realized": 1
+      }
+    },
+    {
+      "style": "sonata",
+      "false": {
+        "n": 3,
+        "hard_violations": 0,
+        "recall_rate": 1.0,
+        "exact_opening_recall_rate": 0.2222222222222222,
+        "whole_phrase_duplicate_rate": 0.1111111111111111,
+        "planned": 0,
+        "realized": 0
+      },
+      "true": {
+        "n": 3,
+        "hard_violations": 0,
+        "recall_rate": 1.0,
+        "exact_opening_recall_rate": 0.4444444444444444,
+        "whole_phrase_duplicate_rate": 0.1111111111111111,
+        "planned": 7,
+        "realized": 7
+      }
+    }
+  ]
+}

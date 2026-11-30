@@ -1,0 +1,7 @@
+/tempo 72 /compose-grammar G 16 downbeat seed=theme-v1-demo memory=on
+按学到的巴赫众赞歌语法作曲（确定性，不调 LLM）· 众赞歌（巴赫语法） · 强拍起 · 16 小节 · seed=theme-v1-demo · 硬规则违例 0
+第1句（4小节）终止于 V [F003 / C066 / M002 下行，幅度 4 半音]：I V6 I V6 I V6 I V6 I I6 V I6 V6/V V V
+第2句（4小节）终止于 I [F002 / C007 / M003 下行，幅度 7 半音]：iii I6 IV IVM65 I IV6 I V65 I I6 V I6 ii7 V7 I
+第3句（3小节）终止于 V [F001 / C081 / M004 上行，幅度 3 半音]：IV6 iii vi vi6 vi V6 I I IVM65 I V
+第4句（3小节）终止于 IV [F005 / C120 / M003 下行，幅度 7 半音]：I I6 V I6 V V V6 vi7 bVII vii°6/IV IV
+第5句（2小节）终止于 I [F016 / C037 / M001 拱形（高点在中段，幅度 4 半音）]：ii6 I6 IV I64 IVM7 V I

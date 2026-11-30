@@ -1,0 +1,6 @@
+/tempo 72 /compose-grammar 四重奏 downbeat seed=composer-llm-v2 composer=on
+按学到的古典弦乐四重奏语法作曲（快板乐章（4/4），作曲草图 + 语法实现，1 轮）· 快板乐章（4/4）（古典弦乐四重奏语法） · 强拍起 · 32 小节 · 曲式 ABCD（作曲草图（A(引入/original) → B(递进变体/transpose←A) → C(引用/original←A) → D(尾声/fragment←C)））· seed=composer-llm-v2 · 硬规则违例 0
+第1段 A 第1–8小节 [C011 ii → V]：D | D | Am | G | Am | G | G | Am D
+第2段 B（变形 transpose 自 A（已实现）） 第9–16小节 [C004 IV → I]：D Em | Em G | C F#dim | Bm | Am G | D | D | C G
+第3段 C（引用第 1 段（A）） 第17–24小节 [C011 ii → V]：D | D | Am | G | Am | G | G | Am D
+第4段 D（变形 fragment 自 C（已实现）） 第25–32小节 [C001 V7 → I]：G Am | D Am | D | G | G C | C D7 | G D7 | G

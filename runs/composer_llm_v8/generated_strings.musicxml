@@ -1,0 +1,912 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE score-partwise  PUBLIC "-//Recordare//DTD MusicXML 4.0 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
+<score-partwise version="4.0">
+  <work>
+    <work-title>快板乐章（4/4）（古典弦乐四重奏语法）</work-title>
+  </work>
+  <movement-title>快板乐章（4/4）（古典弦乐四重奏语法）</movement-title>
+  <identification>
+    <creator type="composer">{'enabled': True, 'ok': False, 'rounds': [{'round': 1, 'sketch': {'key_sharps': 1, 'mode': 'major', 'bars': 32, 'theme': {'bars': 4, 'contour': 'M007', 'rhythm_template': 'R011', 'cadence': 'HC'}, 'phrase': {'bars': 8, 'degree': 5, 'notes': [{'dur': 'quarter', 'step': 0, 'rest': False}, {'dur': 'quarter', 'step': 1, 'rest': False}, {'dur': 'eighth', 'step': -1, 'rest': False}, {'dur': 'eighth', 'step': 2, 'rest': False}, {'dur': 'quarter', 'step': -2, 'rest': False}, {'dur': 'quarter', 'step': 1, 'rest': False}, {'dur': 'half', 'step': 0, 'rest': False}, {'dur': 'quarter', 'step': 2, 'rest': False}, {'dur': 'quarter', 'step': -1, 'rest': False}, {'dur': 'quarter', 'step': -2, 'rest': False}, {'dur': 'quarter', 'step': 1, 'rest': False}, {'dur': 'quarter', 'step': -3, 'rest': False}, {'dur': 'dotted_half', 'step': 0, 'rest': False}, {'dur': 'quarter', 'step': 1, 'rest': False}, {'dur': 'half', 'step': 0, 'rest': False}, {'dur': 'quarter', 'step': -1, 'rest': False}, {'dur': 'eighth', 'step': 2, 'rest': False}, {'dur': 'eighth', 'step': -2, 'rest': False}, {'dur': 'half', 'step': 0, 'rest': False}, {'dur': 'quarter', 'step': 1, 'rest': False}, {'dur': 'quarter', 'step': -1, 'rest': False}, {'dur': 'quarter', 'step': 2, 'rest': False}, {'dur': 'quarter', 'step': -2, 'rest': False}, {'dur': 'half', 'step': 1, 'rest': False}, {'dur': 'half', 'step': -1, 'rest': False}, {'dur': 'half', 'step': 0, 'rest': False}]}, 'sections': [{'label': 'A', 'role': 'introduce', 'bars': 8, 'ref': None, 'transform': 'original'}, {'label': 'B', 'role': 'sequence', 'bars': 8, 'ref': 'A', 'transform': 'sequence'}, {'label': 'C', 'role': 'quote', 'bars': 8, 'ref': 'A', 'transform': 'original'}, {'label': 'D', 'role': 'coda', 'bars': 8, 'ref': 'C', 'transform': 'fragment'}], 'voices': {'violin1': 'melody', 'violin2': 'answer', 'viola': 'sustain', 'cello': 'bass'}}, 'report': {'has_return': False, 'return_similarity': None, 'onset_jaccard': 0.0625, 'vn2_repeat': 0.5714, 'cello_repeat': 0.0, 'transform_relaxed': False, 'violations': 0, 'jury': {'standard': 'pairwise-listening', 'pass': False, 'prefer': 'reference', 'comment': '甲的旋律线条更连贯，起伏有致，而乙有较多重复音型且结尾略显生硬。', 'source': 'llm', 'veto': ['phrase'], 'facts': {'reference': '1: F#5 | 2: F#5 B5 F#5 E5 D5 C#5 D5 C#5 B4 A4 | 3: A5 F#5 C5 B4 E5 E-5 A5 G5 | 4: G5 E5 B4 A4 D5 C#5 G5 F#5 | 5: F#5 G#5 A5 D5 E5 F#5 E5 E5 D5 | 6: C#5 B4 C#5 D5 C#5 B4 A4 | 7: C#5 B4 C#5 D5 C#5 B4 A4 | 8: C#5 C#5 C#5 A4 A5 C5', 'candidate': '1: D5 D5 E5 G5 E5 | 2: G5 G5 B5 | 3: B5 A5 B5 G5 | 4: F#5 | 5: G5 G5 B5 G5 | 6: A5 C6 B5 | 7: D6 B5 C6 | 8: B5 G5'}}, 'ok': False}}, {'round': 2, 'sketch': {'key_sharps': 1, 'mode': 'major', 'bars': 32, 'theme': {'bars': 4, 'contour': 'M007', 'rhythm_template': 'R011', 'cadence': 'HC'}, 'phrase': {'bars': 8, 'degree': 5, 'notes': [{'dur': 'quarter', 'step': -1, 'rest': False}, {'dur': 'quarter', 'step': 1, 'rest': False}, {'dur': 'eighth', 'step': -1, 'rest': False}, {'dur': 'eighth', 'step': 2, 'rest': False}, {'dur': 'quarter', 'step': -2, 'rest': False}, {'dur': 'quarter', 'step': 1, 'rest': False}, {'dur': 'half', 'step': 0, 'rest': False}, {'dur': 'quarter', 'step': 2, 'rest': False}, {'dur': 'quarter', 'step': -1, 'rest': False}, {'dur': 'quarter', 'step': -2, 'rest': False}, {'dur': 'quarter', 'step': 1, 'rest': False}, {'dur': 'quarter', 'step': -3, 'rest': False}, {'dur': 'dotted_half', 'step': 0, 'rest': False}, {'dur': 'quarter', 'step': 1, 'rest': False}, {'dur': 'half', 'step': 0, 'rest': False}, {'dur': 'quarter', 'step': -1, 'rest': False}, {'dur': 'eighth', 'step': 2, 'rest': False}, {'dur': 'eighth', 'step': -2, 'rest': False}, {'dur': 'half', 'step': 0, 'rest': False}, {'dur': 'quarter', 'step': 1, 'rest': False}, {'dur': 'quarter', 'step': -1, 'rest': False}, {'dur': 'quarter', 'step': 2, 'rest': False}, {'dur': 'quarter', 'step': -2, 'rest': False}, {'dur': 'half', 'step': 1, 'rest': False}, {'dur': 'half', 'step': -1, 'rest': False}, {'dur': 'half', 'step': 0, 'rest': False}]}, 'sections': [{'label': 'A', 'role': 'introduce', 'bars': 8, 'ref': None, 'transform': 'original'}, {'label': 'B', 'role': 'sequence', 'bars': 8, 'ref': 'A', 'transform': 'sequence'}, {'label': 'C', 'role': 'quote', 'bars': 8, 'ref': 'A', 'transform': 'original'}, {'label': 'D', 'role': 'quote', 'bars': 8, 'ref': 'A', 'transform': 'original'}], 'voices': {'violin1': 'melody', 'violin2': 'answer', 'viola': 'sustain', 'cello': 'bass'}}, 'report': {'has_return': False, 'return_similarity': None, 'onset_jaccard': 0.05, 'vn2_repeat': 0.4286, 'cello_repeat': 0.0, 'transform_relaxed': False, 'violations': 0, 'jury': {'standard': 'pairwise-listening', 'pass': False, 'prefer': 'reference', 'comment': '甲的旋律有起伏和落点，乙在第2、4小节反复戳同音、绕着一个音打转，听着想停。', 'source': 'llm', 'veto': ['phrase'], 'facts': {'reference': '1: F#5 | 2: F#5 B5 F#5 E5 D5 C#5 D5 C#5 B4 A4 | 3: A5 F#5 C5 B4 E5 E-5 A5 G5 | 4: G5 E5 B4 A4 D5 C#5 G5 F#5 | 5: F#5 G#5 A5 D5 E5 F#5 E5 E5 D5 | 6: C#5 B4 C#5 D5 C#5 B4 A4 | 7: C#5 B4 C#5 D5 C#5 B4 A4 | 8: C#5 C#5 C#5 A4 A5 C5', 'candidate': '1: D5 E5 D5 F#5 E5 | 2: D5 D5 E5 | 3: D5 B4 D5 B-4 | 4: A4 | 5: A4 B-4 B4 A4 | 6: B4 D5 C5 | 7: E5 C5 D5 | 8: D5 G5'}}, 'ok': False}}, {'round': 3, 'sketch': {'key_sharps': 1, 'mode': 'major', 'bars': 32, 'theme': {'bars': 4, 'contour': 'M007', 'rhythm_template': 'R011', 'cadence': 'HC'}, 'phrase': {'bars': 8, 'degree': 5, 'notes': [{'dur': 'quarter', 'step': 0, 'rest': False}, {'dur': 'quarter', 'step': 1, 'rest': False}, {'dur': 'eighth', 'step': -1, 'rest': False}, {'dur': 'eighth', 'step': 2, 'rest': False}, {'dur': 'quarter', 'step': -2, 'rest': False}, {'dur': 'quarter', 'step': 1, 'rest': False}, {'dur': 'half', 'step': 0, 'rest': False}, {'dur': 'quarter', 'step': 2, 'rest': False}, {'dur': 'quarter', 'step': -1, 'rest': False}, {'dur': 'quarter', 'step': -2, 'rest': False}, {'dur': 'quarter', 'step': 1, 'rest': False}, {'dur': 'quarter', 'step': -3, 'rest': False}, {'dur': 'dotted_half', 'step': 0, 'rest': False}, {'dur': 'quarter', 'step': 1, 'rest': False}, {'dur': 'half', 'step': 0, 'rest': False}, {'dur': 'quarter', 'step': -1, 'rest': False}, {'dur': 'eighth', 'step': 2, 'rest': False}, {'dur': 'eighth', 'step': -2, 'rest': False}, {'dur': 'half', 'step': 0, 'rest': False}, {'dur': 'quarter', 'step': 1, 'rest': False}, {'dur': 'quarter', 'step': -1, 'rest': False}, {'dur': 'quarter', 'step': 2, 'rest': False}, {'dur': 'quarter', 'step': -2, 'rest': False}, {'dur': 'half', 'step': 1, 'rest': False}, {'dur': 'half', 'step': -1, 'rest': False}, {'dur': 'half', 'step': 0, 'rest': False}]}, 'sections': [{'label': 'A', 'role': 'introduce', 'bars': 8, 'ref': None, 'transform': 'original'}, {'label': 'B', 'role': 'sequence', 'bars': 8, 'ref': 'A', 'transform': 'sequence'}, {'label': 'C', 'role': 'quote', 'bars': 8, 'ref': 'A', 'transform': 'original'}, {'label': 'D', 'role': 'quote', 'bars': 8, 'ref': 'A', 'transform': 'original'}], 'voices': {'violin1': 'melody', 'violin2': 'answer', 'viola': 'sustain', 'cello': 'bass'}}, 'report': {'has_return': False, 'return_similarity': None, 'onset_jaccard': 0.0556, 'vn2_repeat': 0.1429, 'cello_repeat': 0.0, 'transform_relaxed': False, 'violations': 0, 'jury': {'standard': 'pairwise-listening', 'pass': False, 'prefer': 'reference', 'comment': '甲的旋律线有起伏和落点，乙反复戳同一个音、绕着一个音打转，听完不想继续。', 'source': 'llm', 'veto': ['phrase'], 'facts': {'reference': '1: F#5 | 2: F#5 B5 F#5 E5 D5 C#5 D5 C#5 B4 A4 | 3: A5 F#5 C5 B4 E5 E-5 A5 G5 | 4: G5 E5 B4 A4 D5 C#5 G5 F#5 | 5: F#5 G#5 A5 D5 E5 F#5 E5 E5 D5 | 6: C#5 B4 C#5 D5 C#5 B4 A4 | 7: C#5 B4 C#5 D5 C#5 B4 A4 | 8: C#5 C#5 C#5 A4 A5 C5', 'candidate': '1: D5 E5 D5 F#5 D5 | 2: D5 D5 F#5 | 3: E5 C5 C5 G4 | 4: A4 | 5: B4 B4 D5 C5 | 6: C5 E5 D5 | 7: G5 F5 F#5 | 8: D5 G5'}}, 'ok': False}}, {'round': 4, 'sketch': {'key_sharps': 1, 'mode': 'major', 'bars': 32, 'theme': {'bars': 4, 'contour': 'M007', 'rhythm_template': 'R011', 'cadence': 'HC'}, 'phrase': {'bars': 8, 'degree': 5, 'notes': [{'dur': 'quarter', 'step': 0, 'rest': False}, {'dur': 'quarter', 'step': 2, 'rest': False}, {'dur': 'eighth', 'step': -1, 'rest': False}, {'dur': 'eighth', 'step': 3, 'rest': False}, {'dur': 'quarter', 'step': -2, 'rest': False}, {'dur': 'quarter', 'step': 1, 'rest': False}, {'dur': 'half', 'step': -1, 'rest': False}, {'dur': 'quarter', 'step': 2, 'rest': False}, {'dur': 'quarter', 'step': -1, 'rest': False}, {'dur': 'quarter', 'step': -2, 'rest': False}, {'dur': 'quarter', 'step': 3, 'rest': False}, {'dur': 'quarter', 'step': -3, 'rest': False}, {'dur': 'dotted_half', 'step': 0, 'rest': False}, {'dur': 'quarter', 'step': 1, 'rest': False}, {'dur': 'half', 'step': -1, 'rest': False}, {'dur': 'quarter', 'step': 2, 'rest': False}, {'dur': 'eighth', 'step': -2, 'rest': False}, {'dur': 'eighth', 'step': 1, 'rest': False}, {'dur': 'half', 'step': 0, 'rest': False}, {'dur': 'quarter', 'step': -1, 'rest': False}, {'dur': 'quarter', 'step': 2, 'rest': False}, {'dur': 'quarter', 'step': -2, 'rest': False}, {'dur': 'quarter', 'step': 1, 'rest': False}, {'dur': 'half', 'step': 0, 'rest': False}, {'dur': 'half', 'step': -1, 'rest': False}, {'dur': 'half', 'step': 0, 'rest': False}]}, 'sections': [{'label': 'A', 'role': 'introduce', 'bars': 8, 'ref': None, 'transform': 'original'}, {'label': 'B', 'role': 'sequence', 'bars': 8, 'ref': 'A', 'transform': 'sequence'}, {'label': 'C', 'role': 'quote', 'bars': 8, 'ref': 'A', 'transform': 'original'}, {'label': 'D', 'role': 'contrast', 'bars': 8, 'ref': 'A', 'transform': 'fragment'}], 'voices': {'violin1': 'melody', 'violin2': 'answer', 'viola': 'sustain', 'cello': 'bass'}}, 'report': {'has_return': False, 'return_similarity': None, 'onset_jaccard': 0.0556, 'vn2_repeat': 0.2857, 'cello_repeat': 0.0, 'transform_relaxed': False, 'violations': 0, 'jury': {'standard': 'pairwise-listening', 'pass': False, 'prefer': 'reference', 'comment': '甲的旋律有起伏和呼吸感，乙在高音区反复戳同音、绕着一个音打转，听几句就不想继续了。', 'source': 'llm', 'veto': ['phrase'], 'facts': {'reference': '1: F#5 | 2: F#5 B5 F#5 E5 D5 C#5 D5 C#5 B4 A4 | 3: A5 F#5 C5 B4 E5 E-5 A5 G5 | 4: G5 E5 B4 A4 D5 C#5 G5 F#5 | 5: F#5 G#5 A5 D5 E5 F#5 E5 E5 D5 | 6: C#5 B4 C#5 D5 C#5 B4 A4 | 7: C#5 B4 C#5 D5 C#5 B4 A4 | 8: C#5 C#5 C#5 A4 A5 C5', 'candidate': '1: D5 G5 F#5 B5 G5 | 2: A5 G5 C6 | 3: B5 A5 D6 A5 | 4: B5 | 5: B5 E6 C6 E-6 | 6: D6 D6 F#6 | 7: D6 E6 F#6 | 8: D6 G6'}}, 'ok': False}}], 'fallback': None, 'stopped': '第一句没有胜过参照，只留下这八小节。甲的旋律有起伏和呼吸感，乙在高音区反复戳同音、绕着一个音打转，听几句就不想继续了。'}</creator>
+    <encoding>
+      <encoding-date>2026-10-17</encoding-date>
+      <software>music21 v.10.5.0</software>
+      <supports element="beam" type="yes" />
+      <supports element="stem" type="yes" />
+      <supports element="accidental" type="yes" />
+    </encoding>
+  </identification>
+  <defaults>
+    <scaling>
+      <millimeters>7</millimeters>
+      <tenths>40</tenths>
+    </scaling>
+  </defaults>
+  <part-list>
+    <score-part id="P7d1bcc0d00167a61fc53de54754cb39c">
+      <part-name>Violin I</part-name>
+      <part-abbreviation>Vln</part-abbreviation>
+      <score-instrument id="I2ef19db0698180162f87d9591bb06caf">
+        <instrument-name>Violin I</instrument-name>
+        <instrument-abbreviation>Vln</instrument-abbreviation>
+      </score-instrument>
+      <midi-instrument id="I2ef19db0698180162f87d9591bb06caf">
+        <midi-channel>1</midi-channel>
+        <midi-program>41</midi-program>
+      </midi-instrument>
+    </score-part>
+    <score-part id="P3665bfa88282b82f34ea306a2eda3f0e">
+      <part-name>Violin II</part-name>
+      <part-abbreviation>Vln</part-abbreviation>
+      <score-instrument id="Iecd1bf7153852c4adc262bb88cfa54a9">
+        <instrument-name>Violin II</instrument-name>
+        <instrument-abbreviation>Vln</instrument-abbreviation>
+      </score-instrument>
+      <midi-instrument id="Iecd1bf7153852c4adc262bb88cfa54a9">
+        <midi-channel>2</midi-channel>
+        <midi-program>41</midi-program>
+      </midi-instrument>
+    </score-part>
+    <score-part id="P54550935d0778388d54a8c2ddab14fd4">
+      <part-name>Viola</part-name>
+      <part-abbreviation>Vla</part-abbreviation>
+      <score-instrument id="I272be72c92579e0b649bb9745e6afbf2">
+        <instrument-name>Viola</instrument-name>
+        <instrument-abbreviation>Vla</instrument-abbreviation>
+      </score-instrument>
+      <midi-instrument id="I272be72c92579e0b649bb9745e6afbf2">
+        <midi-channel>3</midi-channel>
+        <midi-program>42</midi-program>
+      </midi-instrument>
+    </score-part>
+    <score-part id="P6efe2e6fafaadf50fd869140520ef2cb">
+      <part-name>Violoncello</part-name>
+      <part-abbreviation>Vc</part-abbreviation>
+      <score-instrument id="I0cfce1d932add7cabf870a037570de10">
+        <instrument-name>Violoncello</instrument-name>
+        <instrument-abbreviation>Vc</instrument-abbreviation>
+      </score-instrument>
+      <midi-instrument id="I0cfce1d932add7cabf870a037570de10">
+        <midi-channel>4</midi-channel>
+        <midi-program>43</midi-program>
+      </midi-instrument>
+    </score-part>
+  </part-list>
+  <!--=========================== Part 1 ===========================-->
+  <part id="P7d1bcc0d00167a61fc53de54754cb39c">
+    <!--========================= Measure 1 ==========================-->
+    <measure implicit="no" number="1">
+      <print new-system="yes" />
+      <attributes>
+        <divisions>10080</divisions>
+        <key>
+          <fifths>1</fifths>
+        </key>
+        <time>
+          <beats>4</beats>
+          <beat-type>4</beat-type>
+        </time>
+        <clef>
+          <sign>G</sign>
+          <line>2</line>
+        </clef>
+      </attributes>
+      <direction>
+        <direction-type>
+          <words>♩=72</words>
+        </direction-type>
+      </direction>
+      <direction>
+        <direction-type>
+          <words>A</words>
+        </direction-type>
+      </direction>
+      <direction>
+        <direction-type>
+          <metronome parentheses="no">
+            <beat-unit>quarter</beat-unit>
+            <per-minute>72</per-minute>
+          </metronome>
+        </direction-type>
+        <sound tempo="72" />
+      </direction>
+      <direction>
+        <direction-type>
+          <dynamics default-x="-36" default-y="-80">
+            <mf />
+          </dynamics>
+        </direction-type>
+        <sound dynamics="69" />
+      </direction>
+      <note dynamics="95.56">
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>10080</duration>
+        <type>quarter</type>
+        <stem>up</stem>
+      </note>
+      <note dynamics="95.56">
+        <pitch>
+          <step>G</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>10080</duration>
+        <type>quarter</type>
+        <stem>up</stem>
+      </note>
+      <note dynamics="95.56">
+        <pitch>
+          <step>F</step>
+          <alter>1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>5040</duration>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">begin</beam>
+      </note>
+      <note dynamics="95.56">
+        <pitch>
+          <step>B</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>5040</duration>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">end</beam>
+      </note>
+      <note dynamics="95.56">
+        <pitch>
+          <step>G</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>10080</duration>
+        <type>quarter</type>
+        <stem>up</stem>
+      </note>
+    </measure>
+    <!--========================= Measure 2 ==========================-->
+    <measure implicit="no" number="2">
+      <note dynamics="95.56">
+        <pitch>
+          <step>A</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>10080</duration>
+        <type>quarter</type>
+        <stem>up</stem>
+      </note>
+      <note dynamics="95.56">
+        <pitch>
+          <step>G</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>20160</duration>
+        <type>half</type>
+        <stem>up</stem>
+      </note>
+      <note dynamics="95.56">
+        <pitch>
+          <step>C</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>10080</duration>
+        <type>quarter</type>
+        <stem>up</stem>
+      </note>
+    </measure>
+    <!--========================= Measure 3 ==========================-->
+    <measure implicit="no" number="3">
+      <note dynamics="95.56">
+        <pitch>
+          <step>B</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>10080</duration>
+        <type>quarter</type>
+        <stem>up</stem>
+      </note>
+      <note dynamics="95.56">
+        <pitch>
+          <step>A</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>10080</duration>
+        <type>quarter</type>
+        <stem>up</stem>
+      </note>
+      <note dynamics="95.56">
+        <pitch>
+          <step>D</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>10080</duration>
+        <type>quarter</type>
+        <stem>up</stem>
+      </note>
+      <note dynamics="95.56">
+        <pitch>
+          <step>A</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>10080</duration>
+        <type>quarter</type>
+        <stem>up</stem>
+      </note>
+    </measure>
+    <!--========================= Measure 4 ==========================-->
+    <measure implicit="no" number="4">
+      <note dynamics="95.56">
+        <pitch>
+          <step>B</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>30240</duration>
+        <type>half</type>
+        <dot />
+        <stem>up</stem>
+      </note>
+      <note>
+        <rest />
+        <duration>10080</duration>
+        <type>quarter</type>
+      </note>
+    </measure>
+    <!--========================= Measure 5 ==========================-->
+    <measure implicit="no" number="5">
+      <print new-system="yes" />
+      <note dynamics="95.56">
+        <pitch>
+          <step>B</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>20160</duration>
+        <type>half</type>
+        <stem>up</stem>
+      </note>
+      <note dynamics="95.56">
+        <pitch>
+          <step>E</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>10080</duration>
+        <type>quarter</type>
+        <stem>up</stem>
+      </note>
+      <note dynamics="95.56">
+        <pitch>
+          <step>C</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>5040</duration>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">begin</beam>
+      </note>
+      <note dynamics="95.56">
+        <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>6</octave>
+        </pitch>
+        <duration>5040</duration>
+        <type>eighth</type>
+        <accidental>flat</accidental>
+        <stem>up</stem>
+        <beam number="1">end</beam>
+      </note>
+    </measure>
+    <!--========================= Measure 6 ==========================-->
+    <measure implicit="no" number="6">
+      <note dynamics="95.56">
+        <pitch>
+          <step>D</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>20160</duration>
+        <type>half</type>
+        <stem>up</stem>
+      </note>
+      <note dynamics="95.56">
+        <pitch>
+          <step>D</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>10080</duration>
+        <type>quarter</type>
+        <stem>up</stem>
+      </note>
+      <note dynamics="95.56">
+        <pitch>
+          <step>F</step>
+          <alter>1</alter>
+          <octave>6</octave>
+        </pitch>
+        <duration>10080</duration>
+        <type>quarter</type>
+        <stem>up</stem>
+      </note>
+    </measure>
+    <!--========================= Measure 7 ==========================-->
+    <measure implicit="no" number="7">
+      <note dynamics="95.56">
+        <pitch>
+          <step>D</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>10080</duration>
+        <type>quarter</type>
+        <stem>up</stem>
+      </note>
+      <note dynamics="95.56">
+        <pitch>
+          <step>E</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>10080</duration>
+        <type>quarter</type>
+        <stem>up</stem>
+      </note>
+      <note dynamics="95.56">
+        <pitch>
+          <step>F</step>
+          <alter>1</alter>
+          <octave>6</octave>
+        </pitch>
+        <duration>20160</duration>
+        <type>half</type>
+        <stem>up</stem>
+      </note>
+    </measure>
+    <!--========================= Measure 8 ==========================-->
+    <measure implicit="no" number="8">
+      <note dynamics="95.56">
+        <pitch>
+          <step>D</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>20160</duration>
+        <type>half</type>
+        <stem>up</stem>
+      </note>
+      <note dynamics="95.56">
+        <pitch>
+          <step>G</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>20160</duration>
+        <type>half</type>
+        <stem>up</stem>
+      </note>
+      <barline location="right">
+        <bar-style>light-heavy</bar-style>
+      </barline>
+    </measure>
+  </part>
+  <!--=========================== Part 2 ===========================-->
+  <part id="P3665bfa88282b82f34ea306a2eda3f0e">
+    <!--========================= Measure 1 ==========================-->
+    <measure implicit="no" number="1">
+      <attributes>
+        <divisions>10080</divisions>
+        <key>
+          <fifths>1</fifths>
+        </key>
+        <time>
+          <beats>4</beats>
+          <beat-type>4</beat-type>
+        </time>
+        <clef>
+          <sign>G</sign>
+          <line>2</line>
+        </clef>
+      </attributes>
+      <direction>
+        <direction-type>
+          <dynamics default-x="-36" default-y="-80">
+            <pp />
+          </dynamics>
+        </direction-type>
+        <sound dynamics="31" />
+      </direction>
+      <note>
+        <rest />
+        <duration>10080</duration>
+        <type>quarter</type>
+      </note>
+      <note dynamics="68.89">
+        <pitch>
+          <step>F</step>
+          <alter>1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>30240</duration>
+        <type>half</type>
+        <dot />
+        <stem>down</stem>
+      </note>
+    </measure>
+    <!--========================= Measure 2 ==========================-->
+    <measure implicit="no" number="2">
+      <note>
+        <rest />
+        <duration>10080</duration>
+        <type>quarter</type>
+      </note>
+      <note dynamics="68.89">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>30240</duration>
+        <type>half</type>
+        <dot />
+        <stem>down</stem>
+      </note>
+    </measure>
+    <!--========================= Measure 3 ==========================-->
+    <measure implicit="no" number="3">
+      <note>
+        <rest />
+        <duration>10080</duration>
+        <type>quarter</type>
+      </note>
+      <note dynamics="68.89">
+        <pitch>
+          <step>F</step>
+          <alter>1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>30240</duration>
+        <type>half</type>
+        <dot />
+        <stem>down</stem>
+      </note>
+    </measure>
+    <!--========================= Measure 4 ==========================-->
+    <measure implicit="no" number="4">
+      <note>
+        <rest />
+        <duration>10080</duration>
+        <type>quarter</type>
+      </note>
+      <note dynamics="68.89">
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>20160</duration>
+        <type>half</type>
+        <stem>down</stem>
+      </note>
+      <note>
+        <rest />
+        <duration>10080</duration>
+        <type>quarter</type>
+      </note>
+    </measure>
+    <!--========================= Measure 5 ==========================-->
+    <measure implicit="no" number="5">
+      <note>
+        <rest />
+        <duration>10080</duration>
+        <type>quarter</type>
+      </note>
+      <note dynamics="68.89">
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>30240</duration>
+        <type>half</type>
+        <dot />
+        <stem>down</stem>
+      </note>
+    </measure>
+    <!--========================= Measure 6 ==========================-->
+    <measure implicit="no" number="6">
+      <note>
+        <rest />
+        <duration>10080</duration>
+        <type>quarter</type>
+      </note>
+      <note dynamics="68.89">
+        <pitch>
+          <step>F</step>
+          <alter>1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>30240</duration>
+        <type>half</type>
+        <dot />
+        <stem>down</stem>
+      </note>
+    </measure>
+    <!--========================= Measure 7 ==========================-->
+    <measure implicit="no" number="7">
+      <note>
+        <rest />
+        <duration>10080</duration>
+        <type>quarter</type>
+      </note>
+      <note dynamics="68.89">
+        <pitch>
+          <step>F</step>
+          <alter>1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>30240</duration>
+        <type>half</type>
+        <dot />
+        <stem>down</stem>
+      </note>
+    </measure>
+    <!--========================= Measure 8 ==========================-->
+    <measure implicit="no" number="8">
+      <note dynamics="68.89">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>40320</duration>
+        <type>whole</type>
+        <stem>down</stem>
+      </note>
+      <barline location="right">
+        <bar-style>light-heavy</bar-style>
+      </barline>
+    </measure>
+  </part>
+  <!--=========================== Part 3 ===========================-->
+  <part id="P54550935d0778388d54a8c2ddab14fd4">
+    <!--========================= Measure 1 ==========================-->
+    <measure implicit="no" number="1">
+      <attributes>
+        <divisions>10080</divisions>
+        <key>
+          <fifths>1</fifths>
+        </key>
+        <time>
+          <beats>4</beats>
+          <beat-type>4</beat-type>
+        </time>
+        <clef>
+          <sign>C</sign>
+          <line>3</line>
+        </clef>
+      </attributes>
+      <direction>
+        <direction-type>
+          <dynamics default-x="-36" default-y="-80">
+            <pp />
+          </dynamics>
+        </direction-type>
+        <sound dynamics="31" />
+      </direction>
+      <note dynamics="68.89">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>20160</duration>
+        <type>half</type>
+        <stem>down</stem>
+      </note>
+      <note dynamics="68.89">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>20160</duration>
+        <type>half</type>
+        <stem>down</stem>
+      </note>
+    </measure>
+    <!--========================= Measure 2 ==========================-->
+    <measure implicit="no" number="2">
+      <note dynamics="68.89">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>40320</duration>
+        <type>whole</type>
+        <stem>down</stem>
+      </note>
+    </measure>
+    <!--========================= Measure 3 ==========================-->
+    <measure implicit="no" number="3">
+      <note dynamics="68.89">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>40320</duration>
+        <type>whole</type>
+        <stem>down</stem>
+      </note>
+    </measure>
+    <!--========================= Measure 4 ==========================-->
+    <measure implicit="no" number="4">
+      <note dynamics="68.89">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>20160</duration>
+        <type>half</type>
+        <stem>down</stem>
+      </note>
+      <note dynamics="68.89">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>10080</duration>
+        <type>quarter</type>
+        <stem>down</stem>
+      </note>
+      <note>
+        <rest />
+        <duration>10080</duration>
+        <type>quarter</type>
+      </note>
+    </measure>
+    <!--========================= Measure 5 ==========================-->
+    <measure implicit="no" number="5">
+      <note dynamics="68.89">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>20160</duration>
+        <type>half</type>
+        <stem>down</stem>
+      </note>
+      <note dynamics="68.89">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>20160</duration>
+        <type>half</type>
+        <stem>down</stem>
+      </note>
+    </measure>
+    <!--========================= Measure 6 ==========================-->
+    <measure implicit="no" number="6">
+      <note dynamics="68.89">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>40320</duration>
+        <type>whole</type>
+        <stem>down</stem>
+      </note>
+    </measure>
+    <!--========================= Measure 7 ==========================-->
+    <measure implicit="no" number="7">
+      <note dynamics="68.89">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>40320</duration>
+        <type>whole</type>
+        <stem>down</stem>
+      </note>
+    </measure>
+    <!--========================= Measure 8 ==========================-->
+    <measure implicit="no" number="8">
+      <note dynamics="68.89">
+        <pitch>
+          <step>B</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>40320</duration>
+        <type>whole</type>
+        <stem>down</stem>
+      </note>
+      <barline location="right">
+        <bar-style>light-heavy</bar-style>
+      </barline>
+    </measure>
+  </part>
+  <!--=========================== Part 4 ===========================-->
+  <part id="P6efe2e6fafaadf50fd869140520ef2cb">
+    <!--========================= Measure 1 ==========================-->
+    <measure implicit="no" number="1">
+      <attributes>
+        <divisions>10080</divisions>
+        <key>
+          <fifths>1</fifths>
+        </key>
+        <time>
+          <beats>4</beats>
+          <beat-type>4</beat-type>
+        </time>
+        <clef>
+          <sign>F</sign>
+          <line>4</line>
+        </clef>
+      </attributes>
+      <direction>
+        <direction-type>
+          <dynamics default-x="-36" default-y="-80">
+            <pp />
+          </dynamics>
+        </direction-type>
+        <sound dynamics="31" />
+      </direction>
+      <note dynamics="68.89">
+        <pitch>
+          <step>D</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>20160</duration>
+        <type>half</type>
+        <stem>down</stem>
+      </note>
+      <note dynamics="68.89">
+        <pitch>
+          <step>F</step>
+          <alter>1</alter>
+          <octave>3</octave>
+        </pitch>
+        <duration>20160</duration>
+        <type>half</type>
+        <stem>down</stem>
+      </note>
+    </measure>
+    <!--========================= Measure 2 ==========================-->
+    <measure implicit="no" number="2">
+      <note dynamics="68.89">
+        <pitch>
+          <step>A</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>20160</duration>
+        <type>half</type>
+        <stem>down</stem>
+      </note>
+      <note dynamics="68.89">
+        <pitch>
+          <step>E</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>20160</duration>
+        <type>half</type>
+        <stem>down</stem>
+      </note>
+    </measure>
+    <!--========================= Measure 3 ==========================-->
+    <measure implicit="no" number="3">
+      <note dynamics="68.89">
+        <pitch>
+          <step>B</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>20160</duration>
+        <type>half</type>
+        <stem>down</stem>
+      </note>
+      <note dynamics="68.89">
+        <pitch>
+          <step>F</step>
+          <alter>1</alter>
+          <octave>3</octave>
+        </pitch>
+        <duration>20160</duration>
+        <type>half</type>
+        <stem>down</stem>
+      </note>
+    </measure>
+    <!--========================= Measure 4 ==========================-->
+    <measure implicit="no" number="4">
+      <note dynamics="68.89">
+        <pitch>
+          <step>G</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>20160</duration>
+        <type>half</type>
+        <stem>down</stem>
+      </note>
+      <note dynamics="68.89">
+        <pitch>
+          <step>F</step>
+          <alter>1</alter>
+          <octave>1</octave>
+        </pitch>
+        <duration>10080</duration>
+        <type>quarter</type>
+        <stem>down</stem>
+      </note>
+      <note>
+        <rest />
+        <duration>10080</duration>
+        <type>quarter</type>
+      </note>
+    </measure>
+    <!--========================= Measure 5 ==========================-->
+    <measure implicit="no" number="5">
+      <note dynamics="68.89">
+        <pitch>
+          <step>G</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>20160</duration>
+        <type>half</type>
+        <stem>down</stem>
+      </note>
+      <note dynamics="68.89">
+        <pitch>
+          <step>E</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>20160</duration>
+        <type>half</type>
+        <stem>down</stem>
+      </note>
+    </measure>
+    <!--========================= Measure 6 ==========================-->
+    <measure implicit="no" number="6">
+      <note dynamics="68.89">
+        <pitch>
+          <step>D</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>20160</duration>
+        <type>half</type>
+        <stem>down</stem>
+      </note>
+      <note dynamics="68.89">
+        <pitch>
+          <step>A</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>20160</duration>
+        <type>half</type>
+        <stem>down</stem>
+      </note>
+    </measure>
+    <!--========================= Measure 7 ==========================-->
+    <measure implicit="no" number="7">
+      <note dynamics="68.89">
+        <pitch>
+          <step>D</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>20160</duration>
+        <type>half</type>
+        <stem>down</stem>
+      </note>
+      <note dynamics="68.89">
+        <pitch>
+          <step>A</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>20160</duration>
+        <type>half</type>
+        <stem>down</stem>
+      </note>
+    </measure>
+    <!--========================= Measure 8 ==========================-->
+    <measure implicit="no" number="8">
+      <note dynamics="68.89">
+        <pitch>
+          <step>D</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>40320</duration>
+        <type>whole</type>
+        <stem>down</stem>
+      </note>
+      <barline location="right">
+        <bar-style>light-heavy</bar-style>
+      </barline>
+    </measure>
+  </part>
+</score-partwise>

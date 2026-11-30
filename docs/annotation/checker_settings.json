@@ -1,0 +1,21 @@
+{
+ "annotation": {
+  "checker": "score_learning.grammar.check.check_satb",
+  "refined": false,
+  "ranges": "0-127 for every voice (R05 not applied)",
+  "tenor_bass_max": 24,
+  "except_lines_applied": false,
+  "sample": "expert_pack.collect(seed=0, refined=False), then sample(per_rule=19, n_clean=50, seed=0)",
+  "sources": "held-out Bach chorales and music21 figured-bass realisations of the same pieces"
+ },
+ "reassessment": {
+  "checker": "the same excerpts, check_satb refined=True, learned chorale ranges, tenor-bass limit 19",
+  "role": "reassessment of material that was used to revise the rules, not an evaluation on new material"
+ },
+ "key": "docs/annotation/annotation_key.json",
+ "verdicts": [
+  "docs/annotation/检查器独立标注表_标注人A.xlsx",
+  "docs/annotation/检查器独立标注表_标注人B.xlsx"
+ ],
+ "excerpts": "docs/annotation/musicxml/E001.musicxml through E195.musicxml"
+}

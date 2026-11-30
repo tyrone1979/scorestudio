@@ -1,0 +1,15 @@
+{
+  "command": "/tempo 72 /compose-grammar 四重奏 downbeat seed=composer-llm-v2 composer=on",
+  "wav": "runs/composer_llm_v2/llm_composer.wav",
+  "tempo": 72,
+  "seconds": 107.67,
+  "score_end_seconds": 106.67,
+  "enabled": true,
+  "ok": true,
+  "rounds": 1,
+  "fallback": null,
+  "return_similarity": 1.0,
+  "onset_jaccard": 0.006,
+  "form_rule": "作曲草图（A(引入/original) → B(递进变体/transpose←A) → C(引用/original←A) → D(尾声/fragment←C)）",
+  "seed": "composer-llm-v2"
+}

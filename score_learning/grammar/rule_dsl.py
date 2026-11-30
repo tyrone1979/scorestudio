@@ -155,6 +155,33 @@ def hidden_perfect_outer(s1: int, b1: int, s2: int, b2: int,
     return _match(spec, ctx)
 
 
+def outer_voices_exchange(s1: int, b1: int, s2: int, b2: int) -> bool:
+    """The soprano arrives on the bass's previous pitch class and the bass on the soprano's.
+
+    A move that stays inside one chord without this swap is not an exchange.
+    """
+    return ((s2 - b1) % 12 == 0 and (b2 - s1) % 12 == 0
+            and (s1 - b1) % 12 != 0)
+
+
+def r02_exception_applies(s1: int, b1: int, s2: int, b2: int, same_chord: bool,
+                          book: Optional[Dict[str, dict]] = None) -> bool:
+    """True when a configured R02 licence covers this outer-voice motion.
+
+    ``same chord, voices exchange`` requires both the same root and quality and
+    a pitch-class swap. The same chord alone does not licence the motion.
+    ``bass moves by an octave`` requires the bass pitch class to be unchanged
+    and the bass pitch itself to move.
+    """
+    if (has_exception('R02', 'same chord, voices exchange', book)
+            and same_chord and outer_voices_exchange(s1, b1, s2, b2)):
+        return True
+    if (has_exception('R02', 'bass moves by an octave', book)
+            and b1 != b2 and (b1 - b2) % 12 == 0):
+        return True
+    return False
+
+
 def bad_melodic(a: int, b: int, book: Optional[Dict[str, dict]] = None) -> bool:
     """R08。"""
     spec = get('R08', book)

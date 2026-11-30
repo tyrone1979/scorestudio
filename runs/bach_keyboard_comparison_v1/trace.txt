@@ -1,0 +1,5 @@
+/key C /tempo 76 /compose-grammar bach_keyboard prelude 24 downbeat seed=bach-keyboard-v1 memory=on
+按学到的巴赫键盘作品语法作曲（平均律前奏曲，确定性，不调 LLM）· 平均律前奏曲（巴赫键盘作品语法） · 强拍起 · 24 小节 · 曲式 ABC（学到的曲式 ABC）· seed=bach-keyboard-v1 · 硬规则违例 0
+第1段 A 第1–8小节 [C002 vii° → I]：C | F | Dm C | C | C Dm G | Am C | C G | Bdim C
+第2段 B 第9–16小节 [C008 ii → V]：Am Em | Em | C Dm Am | C | F | C | C Dm | G
+第3段 C 第17–24小节 [C001 V7 → I]：G | C G | C G | C | C | C Dm G | G G7 | C

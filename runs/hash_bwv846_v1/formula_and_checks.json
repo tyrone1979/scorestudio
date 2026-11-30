@@ -1,0 +1,482 @@
+{
+  "formula": {
+    "sha256": "0ace38ff449036e405a8fd25c2804a6ceec39f3046e234eb86a29bca64e27dc5",
+    "nonce": "trial-1",
+    "chord_path": [
+      0,
+      2,
+      0,
+      5,
+      3,
+      3,
+      0,
+      2,
+      0,
+      0,
+      2,
+      6,
+      0,
+      4,
+      2,
+      2,
+      0,
+      2,
+      0,
+      2,
+      0,
+      6,
+      2,
+      0,
+      2,
+      0,
+      6,
+      0,
+      0,
+      2,
+      4,
+      2,
+      4,
+      0
+    ],
+    "coarse_tension_target": [
+      0.0,
+      0.12,
+      0.12,
+      0.0,
+      0.0,
+      0.62,
+      0.0,
+      0.12,
+      0.12,
+      0.62,
+      0.0,
+      1.0,
+      0.0,
+      0.62,
+      0.0,
+      0.12,
+      0.12,
+      0.12,
+      0.0,
+      0.62,
+      0.12,
+      1.0,
+      0.74,
+      0.12,
+      0.0,
+      0.12,
+      1.0,
+      0.0,
+      0.12,
+      0.12,
+      0.62,
+      0.12,
+      0.36,
+      0.0
+    ],
+    "pitch_maps": [
+      {
+        "60": 60,
+        "64": 64,
+        "67": 67,
+        "72": 72,
+        "76": 76
+      },
+      {
+        "60": 59,
+        "62": 64,
+        "69": 67,
+        "74": 76,
+        "77": 79
+      },
+      {
+        "59": 60,
+        "62": 64,
+        "67": 67,
+        "74": 72,
+        "77": 76
+      },
+      {
+        "60": 60,
+        "64": 64,
+        "67": 69,
+        "72": 72,
+        "76": 76
+      },
+      {
+        "60": 60,
+        "64": 65,
+        "69": 69,
+        "76": 77,
+        "81": 81
+      },
+      {
+        "60": 60,
+        "62": 65,
+        "66": 69,
+        "69": 72,
+        "74": 77
+      },
+      {
+        "59": 60,
+        "62": 64,
+        "67": 67,
+        "74": 72,
+        "79": 79
+      },
+      {
+        "59": 59,
+        "60": 64,
+        "64": 67,
+        "67": 71,
+        "72": 76
+      },
+      {
+        "57": 55,
+        "60": 60,
+        "64": 64,
+        "67": 67,
+        "72": 72
+      },
+      {
+        "50": 48,
+        "57": 55,
+        "62": 60,
+        "66": 67,
+        "72": 72
+      },
+      {
+        "55": 55,
+        "59": 59,
+        "62": 64,
+        "67": 67,
+        "71": 71
+      },
+      {
+        "55": 55,
+        "58": 59,
+        "64": 65,
+        "67": 67,
+        "73": 74
+      },
+      {
+        "53": 52,
+        "57": 55,
+        "62": 60,
+        "69": 67,
+        "74": 72
+      },
+      {
+        "53": 55,
+        "56": 59,
+        "62": 62,
+        "65": 67,
+        "71": 71
+      },
+      {
+        "52": 52,
+        "55": 55,
+        "60": 59,
+        "67": 67,
+        "72": 71
+      },
+      {
+        "52": 52,
+        "53": 55,
+        "57": 59,
+        "60": 64,
+        "65": 67
+      },
+      {
+        "50": 48,
+        "53": 52,
+        "57": 55,
+        "60": 60,
+        "65": 64
+      },
+      {
+        "43": 43,
+        "50": 52,
+        "55": 55,
+        "59": 59,
+        "65": 64
+      },
+      {
+        "48": 48,
+        "52": 52,
+        "55": 55,
+        "60": 60,
+        "64": 64
+      },
+      {
+        "48": 47,
+        "55": 55,
+        "58": 59,
+        "60": 64,
+        "64": 67
+      },
+      {
+        "41": 40,
+        "53": 52,
+        "57": 55,
+        "60": 60,
+        "64": 64
+      },
+      {
+        "42": 41,
+        "48": 47,
+        "57": 55,
+        "60": 59,
+        "63": 62
+      },
+      {
+        "44": 43,
+        "53": 52,
+        "59": 59,
+        "60": 64,
+        "62": 67
+      },
+      {
+        "43": 43,
+        "53": 52,
+        "55": 55,
+        "59": 60,
+        "62": 64
+      },
+      {
+        "43": 43,
+        "52": 52,
+        "55": 55,
+        "60": 59,
+        "64": 64
+      },
+      {
+        "43": 43,
+        "50": 48,
+        "55": 55,
+        "59": 60,
+        "65": 64
+      },
+      {
+        "43": 43,
+        "51": 50,
+        "57": 55,
+        "60": 59,
+        "66": 65
+      },
+      {
+        "43": 43,
+        "52": 52,
+        "55": 55,
+        "60": 60,
+        "67": 67
+      },
+      {
+        "43": 43,
+        "50": 48,
+        "55": 55,
+        "60": 60,
+        "65": 64
+      },
+      {
+        "43": 43,
+        "50": 52,
+        "55": 55,
+        "59": 59,
+        "65": 64
+      },
+      {
+        "36": 35,
+        "48": 47,
+        "55": 55,
+        "58": 59,
+        "64": 62
+      },
+      {
+        "36": 35,
+        "48": 47,
+        "50": 52,
+        "53": 55,
+        "57": 59,
+        "60": 64,
+        "65": 67
+      },
+      {
+        "36": 35,
+        "47": 47,
+        "62": 62,
+        "64": 67,
+        "65": 71,
+        "67": 74,
+        "71": 79,
+        "74": 83,
+        "77": 86
+      },
+      {
+        "36": 36,
+        "48": 48,
+        "64": 64,
+        "67": 67,
+        "72": 72
+      }
+    ]
+  },
+  "event_structure_preserved": true,
+  "notes_before": 601,
+  "notes_after": 601,
+  "changed_pitches": 355,
+  "deterministic_replay_verified": true,
+  "claim": "Hash-seeded attributed variation; full pipeline is not proven one-way or original.",
+  "rules": "Ordered chord-tone mapping and tonic endpoints; not all contrapuntal rules verified.",
+  "overlap": {
+    "longest_notes": 24,
+    "matches": [
+      {
+        "notes": 24,
+        "generated_index": 300,
+        "bach_index": 288,
+        "transpose_semitones": 0,
+        "generated_measure": 26,
+        "bach_measure": 25,
+        "generated_on": 100.5,
+        "bach_on": 96.5,
+        "duration_ql": 7.5
+      },
+      {
+        "notes": 15,
+        "generated_index": 34,
+        "bach_index": 238,
+        "transpose_semitones": 12,
+        "generated_measure": 3,
+        "bach_measure": 20,
+        "generated_on": 11.5,
+        "bach_on": 79.5,
+        "duration_ql": 5.25
+      },
+      {
+        "notes": 14,
+        "generated_index": 24,
+        "bach_index": 120,
+        "transpose_semitones": 5,
+        "generated_measure": 3,
+        "bach_measure": 11,
+        "generated_on": 8.5,
+        "bach_on": 40.5,
+        "duration_ql": 4.5
+      },
+      {
+        "notes": 14,
+        "generated_index": 192,
+        "bach_index": 288,
+        "transpose_semitones": 0,
+        "generated_measure": 17,
+        "bach_measure": 25,
+        "generated_on": 64.5,
+        "bach_on": 96.5,
+        "duration_ql": 4.5
+      },
+      {
+        "notes": 14,
+        "generated_index": 240,
+        "bach_index": 288,
+        "transpose_semitones": 0,
+        "generated_measure": 21,
+        "bach_measure": 25,
+        "generated_on": 80.5,
+        "bach_on": 96.5,
+        "duration_ql": 4.5
+      },
+      {
+        "notes": 14,
+        "generated_index": 276,
+        "bach_index": 288,
+        "transpose_semitones": 0,
+        "generated_measure": 24,
+        "bach_measure": 25,
+        "generated_on": 92.5,
+        "bach_on": 96.5,
+        "duration_ql": 4.5
+      },
+      {
+        "notes": 14,
+        "generated_index": 312,
+        "bach_index": 108,
+        "transpose_semitones": -7,
+        "generated_measure": 27,
+        "bach_measure": 10,
+        "generated_on": 104.5,
+        "bach_on": 36.5,
+        "duration_ql": 4.5
+      },
+      {
+        "notes": 14,
+        "generated_index": 312,
+        "bach_index": 204,
+        "transpose_semitones": 0,
+        "generated_measure": 27,
+        "bach_measure": 18,
+        "generated_on": 104.5,
+        "bach_on": 68.5,
+        "duration_ql": 4.5
+      },
+      {
+        "notes": 14,
+        "generated_index": 324,
+        "bach_index": 324,
+        "transpose_semitones": 0,
+        "generated_measure": 28,
+        "bach_measure": 28,
+        "generated_on": 108.5,
+        "bach_on": 108.5,
+        "duration_ql": 4.5
+      },
+      {
+        "notes": 14,
+        "generated_index": 336,
+        "bach_index": 288,
+        "transpose_semitones": 0,
+        "generated_measure": 29,
+        "bach_measure": 25,
+        "generated_on": 112.5,
+        "bach_on": 96.5,
+        "duration_ql": 4.5
+      },
+      {
+        "notes": 13,
+        "generated_index": 0,
+        "bach_index": 288,
+        "transpose_semitones": 12,
+        "generated_measure": 1,
+        "bach_measure": 25,
+        "generated_on": 0.5,
+        "bach_on": 96.5,
+        "duration_ql": 4.25
+      },
+      {
+        "notes": 13,
+        "generated_index": 24,
+        "bach_index": 0,
+        "transpose_semitones": 0,
+        "generated_measure": 3,
+        "bach_measure": 1,
+        "generated_on": 8.5,
+        "bach_on": 0.5,
+        "duration_ql": 4.25
+      }
+    ]
+  },
+  "audio": {
+    "bach_bwv846": {
+      "seconds": 108.368,
+      "sample_rate": 44100,
+      "peak": 0.89996,
+      "rms": 0.1434
+    },
+    "hash_transformed": {
+      "seconds": 108.368,
+      "sample_rate": 44100,
+      "peak": 0.89005,
+      "rms": 0.14636
+    }
+  }
+}

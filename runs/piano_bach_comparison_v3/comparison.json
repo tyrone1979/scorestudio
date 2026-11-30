@@ -1,0 +1,362 @@
+{
+  "generated_by_command": "/key C /tempo 84 /compose-grammar sonata allegro 32 downbeat seed=piano-memory-v3-0 memory=on",
+  "reference": "J. S. Bach, BWV 846 Prelude in C major",
+  "comparison_scope": "right-hand/top-line symbolic attacks; same piano, BPM and gain rule",
+  "generated": {
+    "attacks": 365,
+    "duration_quarter_notes": 125.0,
+    "attacks_per_quarter": 2.92,
+    "interval_entropy_bits": 3.4306,
+    "rhythm_entropy_bits": 1.0273,
+    "motif_repetition": {
+      "4": {
+        "windows": 362,
+        "repeated_windows": 215,
+        "coverage": 0.5939,
+        "most_frequent": 6
+      },
+      "6": {
+        "windows": 360,
+        "repeated_windows": 191,
+        "coverage": 0.5306,
+        "most_frequent": 6
+      },
+      "8": {
+        "windows": 358,
+        "repeated_windows": 189,
+        "coverage": 0.5279,
+        "most_frequent": 4
+      }
+    }
+  },
+  "bach": {
+    "attacks": 401,
+    "duration_quarter_notes": 136.0,
+    "attacks_per_quarter": 2.949,
+    "interval_entropy_bits": 3.6226,
+    "rhythm_entropy_bits": 0.6283,
+    "motif_repetition": {
+      "4": {
+        "windows": 398,
+        "repeated_windows": 333,
+        "coverage": 0.8367,
+        "most_frequent": 10
+      },
+      "6": {
+        "windows": 396,
+        "repeated_windows": 270,
+        "coverage": 0.6818,
+        "most_frequent": 10
+      },
+      "8": {
+        "windows": 394,
+        "repeated_windows": 214,
+        "coverage": 0.5431,
+        "most_frequent": 7
+      }
+    }
+  },
+  "generated_learned_theme": {
+    "version": 3,
+    "enabled": true,
+    "relations": [
+      {
+        "section": 1,
+        "source_section": null,
+        "inherited_source_label": null,
+        "status": "new",
+        "bars": 0,
+        "transpose": null,
+        "reason": null
+      },
+      {
+        "section": 2,
+        "source_section": null,
+        "inherited_source_label": "A",
+        "status": "section_memory",
+        "bars": 0,
+        "transpose": null,
+        "reason": null
+      },
+      {
+        "section": 3,
+        "source_section": 2,
+        "inherited_source_label": null,
+        "status": "realized",
+        "bars": 1,
+        "transpose": 0,
+        "reason": null
+      },
+      {
+        "section": 4,
+        "source_section": null,
+        "inherited_source_label": null,
+        "status": "new",
+        "bars": 0,
+        "transpose": null,
+        "reason": null
+      }
+    ],
+    "intra_phrase": {
+      "span_bars": 1,
+      "source_bar": 2,
+      "target_bar": 4,
+      "target_bars": [
+        4,
+        7
+      ],
+      "source_note_counts": [
+        8
+      ],
+      "harmony_shift": 0,
+      "harmony_shifts": [
+        0,
+        2
+      ],
+      "learned_occurrences": 3,
+      "realized_similarity": 0.973214,
+      "realized_similarities": [
+        1.0,
+        0.973214
+      ],
+      "pitch_relations": {
+        "4": [
+          2,
+          -5
+        ],
+        "7": [
+          2,
+          2
+        ]
+      }
+    },
+    "evaluation": {
+      "motif_length": 4,
+      "threshold": 0.82,
+      "relations": [
+        {
+          "phrase": 2,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 3,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 4,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 3,
+          "target_offset": 15,
+          "exact_opening_recall": false,
+          "recognized": true
+        }
+      ],
+      "recall_rate": 1.0,
+      "exact_opening_recall_rate": 0.6666666666666666,
+      "whole_phrase_duplicate_rate": 0.3333333333333333
+    }
+  },
+  "cross_piece_overlap": {
+    "longest_exact_pitch_and_rhythm": {
+      "longest_notes": 0,
+      "matches": []
+    },
+    "longest_transposed_pitch_and_rhythm": {
+      "longest_notes": 4,
+      "matches": [
+        {
+          "notes": 4,
+          "generated_index": 68,
+          "bach_index": 396,
+          "transpose_semitones": 12,
+          "generated_measure": 7,
+          "bach_measure": 33,
+          "generated_on": 24.5,
+          "bach_on": 131.0,
+          "duration_ql": 1.0
+        },
+        {
+          "notes": 4,
+          "generated_index": 158,
+          "bach_index": 396,
+          "transpose_semitones": 12,
+          "generated_measure": 15,
+          "bach_measure": 33,
+          "generated_on": 56.5,
+          "bach_on": 131.0,
+          "duration_ql": 1.0
+        },
+        {
+          "notes": 4,
+          "generated_index": 232,
+          "bach_index": 241,
+          "transpose_semitones": 12,
+          "generated_measure": 22,
+          "bach_measure": 21,
+          "generated_on": 84.5,
+          "bach_on": 80.75,
+          "duration_ql": 1.0
+        },
+        {
+          "notes": 4,
+          "generated_index": 232,
+          "bach_index": 247,
+          "transpose_semitones": 12,
+          "generated_measure": 22,
+          "bach_measure": 21,
+          "generated_on": 84.5,
+          "bach_on": 82.75,
+          "duration_ql": 1.0
+        },
+        {
+          "notes": 3,
+          "generated_index": 4,
+          "bach_index": 397,
+          "transpose_semitones": 12,
+          "generated_measure": 1,
+          "bach_measure": 33,
+          "generated_on": 1.0,
+          "bach_on": 131.25,
+          "duration_ql": 0.75
+        },
+        {
+          "notes": 3,
+          "generated_index": 6,
+          "bach_index": 264,
+          "transpose_semitones": 15,
+          "generated_measure": 1,
+          "bach_measure": 23,
+          "generated_on": 1.5,
+          "bach_on": 88.5,
+          "duration_ql": 0.75
+        },
+        {
+          "notes": 3,
+          "generated_index": 6,
+          "bach_index": 267,
+          "transpose_semitones": 15,
+          "generated_measure": 1,
+          "bach_measure": 23,
+          "generated_on": 1.5,
+          "bach_on": 89.25,
+          "duration_ql": 0.75
+        },
+        {
+          "notes": 3,
+          "generated_index": 6,
+          "bach_index": 270,
+          "transpose_semitones": 15,
+          "generated_measure": 1,
+          "bach_measure": 23,
+          "generated_on": 1.5,
+          "bach_on": 90.5,
+          "duration_ql": 0.75
+        },
+        {
+          "notes": 3,
+          "generated_index": 6,
+          "bach_index": 273,
+          "transpose_semitones": 15,
+          "generated_measure": 1,
+          "bach_measure": 23,
+          "generated_on": 1.5,
+          "bach_on": 91.25,
+          "duration_ql": 0.75
+        },
+        {
+          "notes": 3,
+          "generated_index": 11,
+          "bach_index": 266,
+          "transpose_semitones": 17,
+          "generated_measure": 1,
+          "bach_measure": 23,
+          "generated_on": 2.75,
+          "bach_on": 89.0,
+          "duration_ql": 0.75
+        },
+        {
+          "notes": 3,
+          "generated_index": 11,
+          "bach_index": 272,
+          "transpose_semitones": 17,
+          "generated_measure": 1,
+          "bach_measure": 23,
+          "generated_on": 2.75,
+          "bach_on": 91.0,
+          "duration_ql": 0.75
+        },
+        {
+          "notes": 3,
+          "generated_index": 13,
+          "bach_index": 397,
+          "transpose_semitones": 12,
+          "generated_measure": 1,
+          "bach_measure": 33,
+          "generated_on": 3.25,
+          "bach_on": 131.25,
+          "duration_ql": 0.75
+        }
+      ]
+    },
+    "matching_windows": [
+      {
+        "n": 4,
+        "eligible_generated_windows": 326,
+        "exact": 0,
+        "transposed": 3
+      },
+      {
+        "n": 6,
+        "eligible_generated_windows": 357,
+        "exact": 0,
+        "transposed": 0
+      },
+      {
+        "n": 8,
+        "eligible_generated_windows": 358,
+        "exact": 0,
+        "transposed": 0
+      },
+      {
+        "n": 12,
+        "eligible_generated_windows": 354,
+        "exact": 0,
+        "transposed": 0
+      }
+    ]
+  },
+  "hard_rule_violations": [],
+  "audio": {
+    "generated": {
+      "seconds": 92.429,
+      "sample_rate": 44100,
+      "peak": 0.89383,
+      "rms": 0.17524
+    },
+    "bach": {
+      "seconds": 98.143,
+      "sample_rate": 44100,
+      "peak": 0.89996,
+      "rms": 0.16028
+    }
+  },
+  "sha256": {
+    "generated_piano.wav": "6b4952d1c1ffc7de1a1d22a6e792f706cd649852b677d9d8a4524758662b2864",
+    "bach_bwv846.wav": "5d6b35ba37367f9bec29c9095afa5c894f30a0e21168459344cfd44136c52940",
+    "generated_piano.mid": "c250a3332a16227a62b9d091eb2ee15336425701acb002973fafdff623809e54",
+    "bach_bwv846.mid": "f5ae0a5a3dda09e60ed60c8c7b786d7f1a678680a8825848ca3a33d03b3d224b",
+    "generated_piano.musicxml": "2d8f33cef2489d45bd3cf8958cac4017f7a08c624d1d9ff5705ccd265cf2e4a9",
+    "bach_bwv846.musicxml": "8605fbdaee6af37cb2462a89d7c72438ef4ae5c005c104174fbda85957039ef4"
+  }
+}

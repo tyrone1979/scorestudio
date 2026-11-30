@@ -1,0 +1,40 @@
+{
+  "method": "D-major to D-minor pitch-class projection, exact MIDI time lock",
+  "all_message_delta_ticks_preserved": true,
+  "tempo_and_controllers_preserved": true,
+  "midi_roundtrip_verified": true,
+  "source_seconds": 144.00454545454545,
+  "transformed_seconds": 144.00454545454545,
+  "note_attacks_before": 980,
+  "note_attacks_after": 980,
+  "changed_pitches": 367,
+  "pitch_class_map": [
+    0,
+    0,
+    2,
+    3,
+    4,
+    5,
+    5,
+    7,
+    8,
+    9,
+    10,
+    10
+  ],
+  "audio": {
+    "bach_bwv1068_air": {
+      "seconds": 145.0,
+      "sample_rate": 44100,
+      "peak": 0.89285,
+      "rms": 0.16083
+    },
+    "time_locked_air": {
+      "seconds": 145.0,
+      "sample_rate": 44100,
+      "peak": 0.89996,
+      "rms": 0.16685
+    }
+  },
+  "scope": "Attributed modal variation; timings preserved exactly, harmony/counterpoint not guaranteed and originality not established."
+}

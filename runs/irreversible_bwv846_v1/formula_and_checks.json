@@ -1,0 +1,182 @@
+{
+  "method": "whole-score non-injective pitch-class projection",
+  "classification": "attributed BWV 846 variation, not independent originality proof",
+  "pitch_class_map": [
+    0,
+    0,
+    2,
+    3,
+    3,
+    5,
+    5,
+    7,
+    8,
+    8,
+    10,
+    11
+  ],
+  "collision_witness": {
+    "inputs": [
+      63,
+      64
+    ],
+    "output": 63
+  },
+  "event_structure_preserved": true,
+  "pitch_events_before": 601,
+  "pitch_events_after": 601,
+  "changed_pitch_events": 146,
+  "all_musical_rules_preserved": false,
+  "limitations": "Original rhythm and form retained; altered harmony may introduce dissonance. No perceptual equivalence guarantee.",
+  "overlap": {
+    "longest_notes": 38,
+    "matches": [
+      {
+        "notes": 38,
+        "generated_index": 324,
+        "bach_index": 324,
+        "transpose_semitones": 0,
+        "generated_measure": 28,
+        "bach_measure": 28,
+        "generated_on": 108.5,
+        "bach_on": 108.5,
+        "duration_ql": 12.5
+      },
+      {
+        "notes": 28,
+        "generated_index": 262,
+        "bach_index": 262,
+        "transpose_semitones": 0,
+        "generated_measure": 22,
+        "bach_measure": 22,
+        "generated_on": 87.5,
+        "bach_on": 87.5,
+        "duration_ql": 9.5
+      },
+      {
+        "notes": 25,
+        "generated_index": 155,
+        "bach_index": 155,
+        "transpose_semitones": 0,
+        "generated_measure": 13,
+        "bach_measure": 13,
+        "generated_on": 51.75,
+        "bach_on": 51.75,
+        "duration_ql": 8.25
+      },
+      {
+        "notes": 24,
+        "generated_index": 156,
+        "bach_index": 132,
+        "transpose_semitones": -2,
+        "generated_measure": 14,
+        "bach_measure": 12,
+        "generated_on": 52.5,
+        "bach_on": 44.5,
+        "duration_ql": 7.5
+      },
+      {
+        "notes": 16,
+        "generated_index": 22,
+        "bach_index": 22,
+        "transpose_semitones": 0,
+        "generated_measure": 2,
+        "bach_measure": 2,
+        "generated_on": 7.5,
+        "bach_on": 7.5,
+        "duration_ql": 5.5
+      },
+      {
+        "notes": 16,
+        "generated_index": 202,
+        "bach_index": 106,
+        "transpose_semitones": -7,
+        "generated_measure": 17,
+        "bach_measure": 9,
+        "generated_on": 67.5,
+        "bach_on": 35.5,
+        "duration_ql": 5.5
+      },
+      {
+        "notes": 16,
+        "generated_index": 202,
+        "bach_index": 202,
+        "transpose_semitones": 0,
+        "generated_measure": 17,
+        "bach_measure": 17,
+        "generated_on": 67.5,
+        "bach_on": 67.5,
+        "duration_ql": 5.5
+      },
+      {
+        "notes": 16,
+        "generated_index": 382,
+        "bach_index": 382,
+        "transpose_semitones": 0,
+        "generated_measure": 32,
+        "bach_measure": 32,
+        "generated_on": 127.0,
+        "bach_on": 127.0,
+        "duration_ql": 4.5
+      },
+      {
+        "notes": 15,
+        "generated_index": 47,
+        "bach_index": 47,
+        "transpose_semitones": -1,
+        "generated_measure": 4,
+        "bach_measure": 4,
+        "generated_on": 15.75,
+        "bach_on": 15.75,
+        "duration_ql": 5.25
+      },
+      {
+        "notes": 15,
+        "generated_index": 47,
+        "bach_index": 71,
+        "transpose_semitones": 1,
+        "generated_measure": 4,
+        "bach_measure": 6,
+        "generated_on": 15.75,
+        "bach_on": 23.75,
+        "duration_ql": 5.25
+      },
+      {
+        "notes": 15,
+        "generated_index": 202,
+        "bach_index": 346,
+        "transpose_semitones": 0,
+        "generated_measure": 17,
+        "bach_measure": 29,
+        "generated_on": 67.5,
+        "bach_on": 115.5,
+        "duration_ql": 5.25
+      },
+      {
+        "notes": 15,
+        "generated_index": 346,
+        "bach_index": 106,
+        "transpose_semitones": -7,
+        "generated_measure": 29,
+        "bach_measure": 9,
+        "generated_on": 115.5,
+        "bach_on": 35.5,
+        "duration_ql": 5.25
+      }
+    ]
+  },
+  "audio": {
+    "bach_bwv846": {
+      "seconds": 108.368,
+      "sample_rate": 44100,
+      "peak": 0.89996,
+      "rms": 0.1434
+    },
+    "transformed_bwv846": {
+      "seconds": 108.368,
+      "sample_rate": 44100,
+      "peak": 0.89261,
+      "rms": 0.12594
+    }
+  }
+}

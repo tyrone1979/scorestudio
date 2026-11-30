@@ -194,6 +194,10 @@ class Grammar:
         self.idx = {c: i for i, c in enumerate(self.vocab)}
         self.chords = [parse_chord_key(c) for c in self.vocab]
         self.roman = script['vocab'][mode]
+        # 和声概率不读 then 里的相对频率，也不读 meta.smoother。
+        # 计数装进 Witten–Bell 回退（L3→L2→L1→L0）后重新计算。
+        # 动态规划的转移矩阵只用 (前一和弦, 位置)，因为调用时 prev2 为空；
+        # 候选重排用 harmony_logp，那一步才带上前两个和弦。
         self.model = BackoffModel(self.vocab)
         self.rule_of: Dict[Tuple[str, Tuple], str] = {}
         keys = {'L3': ('prev2', 'prev', 'pos'), 'L2': ('prev', 'pos'), 'L1': ('prev',),

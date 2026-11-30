@@ -1,0 +1,18 @@
+{
+  "wav": "runs/composer_llm_v6/llm_composer.wav",
+  "seconds": 107.667,
+  "rounds": 1,
+  "vn2_eighths_in_first_4_bars": 0,
+  "jury": {
+    "scores": {
+      "theme": 4,
+      "breath": 3,
+      "arc": 3,
+      "contrast": 4,
+      "layers": 3,
+      "ending": 4
+    },
+    "mean": 3.5,
+    "comment": "开头动机清楚、能哼住，中段音区与和声确实走开，回来认得出；但句法有几处一口气拖得偏长，整体起伏偏平，伴奏与旋律密度接近，收尾有落地但稍显仓促。"
+  }
+}

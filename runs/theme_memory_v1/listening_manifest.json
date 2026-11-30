@@ -1,0 +1,74 @@
+{
+  "reference": "J. S. Bach, BWV 318",
+  "reference_source": "music21 bundled corpus: bach/bwv318",
+  "reference_heldout": true,
+  "generated_command": "/tempo 72 /compose-grammar G 16 downbeat seed=theme-v1-demo memory=on",
+  "comparison": "same piano SoundFont, tempo=72, MIDI velocity=80, sample rate=44100; full pieces differ in length",
+  "rendering": [
+    {
+      "midi": "/Users/leizhao/Documents/prj/composerchat/runs/theme_memory_v1/bach_bwv318_piano.mid",
+      "wav": "/Users/leizhao/Documents/prj/composerchat/runs/theme_memory_v1/bach_bwv318_piano.wav",
+      "backend": "python",
+      "soundfont": "/Users/leizhao/Documents/prj/composerchat/soundfonts/GeneralUser-GS.sf2",
+      "preset": {
+        "soundfont": "generaluser",
+        "piano": true,
+        "sample_rate": 44100,
+        "reverb_on": true,
+        "reverb_wet": 0.12,
+        "reverb_tail": 1.6,
+        "reverb_seed": 42,
+        "velocity_scale": 1.0,
+        "velocity_curve": 1.0,
+        "velocity_accent": 0.0,
+        "velocity_preset": "natural"
+      },
+      "ok": true,
+      "samples": 1955100,
+      "duration": 44.333,
+      "error": null,
+      "sample_rate": 44100,
+      "wav_sha256": "3daa612838ec4961e7682f18367336b758e510d5ae0223857c4960151e863eb3"
+    },
+    {
+      "midi": "/Users/leizhao/Documents/prj/composerchat/runs/theme_memory_v1/generated_theme_memory_piano.mid",
+      "wav": "/Users/leizhao/Documents/prj/composerchat/runs/theme_memory_v1/generated_theme_memory_piano.wav",
+      "backend": "python",
+      "soundfont": "/Users/leizhao/Documents/prj/composerchat/soundfonts/GeneralUser-GS.sf2",
+      "preset": {
+        "soundfont": "generaluser",
+        "piano": true,
+        "sample_rate": 44100,
+        "reverb_on": true,
+        "reverb_wet": 0.12,
+        "reverb_tail": 1.6,
+        "reverb_seed": 42,
+        "velocity_scale": 1.0,
+        "velocity_curve": 1.0,
+        "velocity_accent": 0.0,
+        "velocity_preset": "natural"
+      },
+      "ok": true,
+      "samples": 2396100,
+      "duration": 54.333,
+      "error": null,
+      "sample_rate": 44100,
+      "wav_sha256": "54b96fcf6d938379e4709460ec8cb77679f253a9b2a075c4494ecf96e62edad1"
+    }
+  ],
+  "implementation_sha256": {
+    "score_learning/theme_memory.py": "0f3a651b056dc634d78914173139666b83f4d779c3666fe9e55984ad06f3f1c2",
+    "score_learning/grammar/compose.py": "0140ad40ee85c4a8dafd9f72f3edc3e61659942552cfab7137c69716d4988b30",
+    "score_learning/leadsheet/compose.py": "dfb6a42cad9dbfc4c30ec2e71813051309398d4d2648721737f0ae57f2751de0",
+    "compose_kernel.py": "ce4ac6c00a3e2e1c18ac2e478e5aeacef8d80512f20bbac41731e4c009229d99",
+    "llm_compose.py": "3db05bb04764bd2fe2ac5f650154a4e96a5a351abf6ad21bfef229710c03f538",
+    "skills/composition/genre/packs/sacred/chorale/theme_memory.yaml": "484c175b1308df4e2fdab9d9e05bdd78ed440b5c766b2854868dc13e70a081a3"
+  },
+  "artifacts_sha256": {
+    "generated_spec.json": "3067292971d6f3a4c9b054beac44be2a8da8fccec5e6aa944623bff70730c55b",
+    "bach_bwv318_piano.musicxml": "8c7ea0ee70f2984a41eddf006dbdafe067d44a000ec34c8a1f4e470e29acfd15",
+    "bach_bwv318_piano.mid": "44e4afeaec0201d79da66e573af674ff1b10319c49fe20ff4bf232d0b44d8ae4",
+    "generated_theme_memory_piano.musicxml": "d0b586a918755f768e0c58f0ac4ca19c5afacbc77498742f20529fe2509e330d",
+    "generated_theme_memory_piano.mid": "e9ea25ef37342f7c544ca60d5150fb22a7aa200ddf2aff95b158aa52a4ddb6bb"
+  }
+}

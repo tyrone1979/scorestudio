@@ -1,0 +1,5 @@
+/key C /tempo 88 /compose-grammar bach_keyboard fugue 24 downbeat seed=bach-fugue-v1 memory=on
+按学到的巴赫键盘作品语法作曲（平均律前奏曲，确定性，不调 LLM）· 平均律前奏曲（巴赫键盘作品语法） · 强拍起 · 24 小节 · 曲式 ABC（学到的曲式 ABC）· seed=bach-fugue-v1 · 硬规则违例 0
+第1段 A 第1–8小节 [C003 IV → I]：G C G | C | D G D | C Dm | Em | Dm | Am F | F C
+第2段 B 第9–16小节 [C004 ii → vi]：Dm | C | Dm Em | Dm Am G7 | Dm Em | Dm | G7 | C Dm Am
+第3段 C 第17–24小节 [C001 V7 → I]：Dm Em Dm | F Dm | F C | C | C | F | Dm G7 | C

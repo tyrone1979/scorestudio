@@ -1,0 +1,6 @@
+/key D /tempo 60 /compose-grammar strings allegro 32 downbeat seed=four-voice-audition-v2-20261017
+按学到的古典弦乐四重奏语法作曲（快板乐章（4/4），确定性，不调 LLM）· 快板乐章（4/4）（古典弦乐四重奏语法） · 强拍起 · 32 小节 · 曲式 ABAC（主题记忆 v2 形式先验 ABAC（完整 A 段离开后回归））· seed=four-voice-audition-v2-20261017 · 硬规则违例 0
+第1段 A 第1–8小节 [C006 ii → I]：D | D | A D | D A | D | D | D Em | D
+第2段 B 第9–16小节 [C004 IV → I]：D F#m | D Bm | Em | D G | A7 Em | A | D G | D
+第3段 A（再现第 1 段） 第17–24小节 [C006 ii → I]：D | D | A D | D A | D | D | D Em | D
+第4段 C 第25–32小节 [C001 V7 → I]：D#dim A7 | D | D | D A | D | A7 | A7 | D

@@ -1,0 +1,18 @@
+{
+  "wav": "runs/composer_llm_v1/llm_composer.wav",
+  "seconds": 81.0,
+  "peak_after_gain": 0.9,
+  "enabled": true,
+  "ok": true,
+  "rounds": 1,
+  "fallback": null,
+  "return_similarity": 1.0,
+  "onset_jaccard": 0.0057,
+  "form_rule": "作曲草图（A(引入/original) → B(递进变体/transpose←A) → C(引用/original←A) → D(尾声/diminish←A)）",
+  "model": "deepseek-chat",
+  "score_end_seconds": 80.0,
+  "slower_wav": "runs/composer_llm_v1/llm_composer_72.wav",
+  "slower_tempo": 72,
+  "slower_seconds": 107.67,
+  "slower_score_end_seconds": 106.67
+}

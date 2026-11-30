@@ -1,0 +1,6 @@
+/key D /tempo 60 /compose-grammar strings allegro 32 downbeat seed=orchestral-four-voice-1 memory=on
+按学到的古典弦乐四重奏语法作曲（快板乐章（4/4），确定性，不调 LLM）· 快板乐章（4/4）（古典弦乐四重奏语法） · 强拍起 · 32 小节 · 曲式 ABCD（学到的长曲前 4 段曲式 ABCD）· seed=orchestral-four-voice-1 · 硬规则违例 0
+第1段 A 第1–8小节 [C008 I → ii]：D Bm | A D | Em | Em G | D | D | G Em | D Em
+第2段 B 第9–16小节 [C002 V7 → I]：C#dim D | Em | A D | C A | D | A D | A D | A7 D
+第3段 C 第17–24小节 [C009 V → vi]：A7 G | D A7 | D F#m | Em | D | G | F#m A | Bm
+第4段 D 第25–32小节 [C001 V7 → I]：D | D C#dim | D | D | Bm A | D D#dim | A7 | D

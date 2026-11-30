@@ -1,0 +1,20 @@
+{
+  "time_events_exact": true,
+  "changed": 674,
+  "notes": 980,
+  "audio": {
+    "bach_bwv1068_air": {
+      "seconds": 145.0,
+      "sample_rate": 44100,
+      "peak": 0.89996,
+      "rms": 0.16211
+    },
+    "transformer_air": {
+      "seconds": 145.0,
+      "sample_rate": 44100,
+      "peak": 0.82538,
+      "rms": 0.14
+    }
+  },
+  "limitations": "No counterpoint solver at inference; voice crossing and dissonance possible. Experimental preview."
+}

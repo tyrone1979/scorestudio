@@ -1,0 +1,6 @@
+/key C /tempo 84 /compose-grammar sonata allegro 32 downbeat seed=piano-hierarchy-v5 memory=on
+按学到的古典钢琴奏鸣曲语法作曲（快板乐章（4/4），确定性，不调 LLM）· 快板乐章（4/4）（古典钢琴奏鸣曲语法） · 强拍起 · 32 小节 · 曲式 ABCC（学到的长曲前 4 段曲式 ABCC）· seed=piano-hierarchy-v5 · 硬规则违例 0
+第1段 A 第1–8小节 [C016 vi → V]：C | G C | Am C | C | F Dm | G C | C Am | G
+第2段 B 第9–16小节 [C012 I → ii]：G | C G | G C | C | C Dm | C Dm | Am C | Dm
+第3段 C 第17–24小节 [C003 ii → I]：C | Dm | C F | Em Dm | Em Dm | Dm Bdim | G Dm | C
+第4段 C（再现第 3 段） 第25–32小节 [C003 ii → I]：C | Dm | C F | Em Dm | Em Dm | Dm Bdim | G Dm | C

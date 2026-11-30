@@ -1,0 +1,9 @@
+{
+  "command": "/tempo 72 /compose-grammar 四重奏 downbeat seed=composer-llm-v9 composer=on",
+  "wav": "runs/composer_llm_v9/llm_composer.wav",
+  "tempo": 72,
+  "bars": 8,
+  "seconds": 27.67,
+  "ok": false,
+  "stopped": "第一句没有胜过参照，只留下这八小节。乙的短句反复落在同一音区，几小节后就开始打转，听感容易疲；甲虽然也有回环，但音高起伏更连贯，更想听完。"
+}

@@ -15,15 +15,18 @@ code"）而没有执行，这里补上。
 ======  ===================================  ==========================
 规则    变异方式                              论文原文示例
 ======  ===================================  ==========================
-R01     把次中音锁到女高音下方纯五/纯八        alto locked a perfect fifth below soprano
-R03     交换中音与次中音造成声部交叉            inner-voice crossing
+R01     把次中音锁到女高音下方纯五/纯八，且两声部都移动
+R03     下方声部升到上方声部前一音之上，但本拍仍保持声部序（声部超越，不是交叉）
 R06     外声部导音不解决（改为下行/保持）unresolved outer leading tone on V→I
 ======  ===================================  ==========================
 
 指标
 ----
-* **precision** = 检出数 / 应检数
-* **recall**    = 报出目标规则的比例（同一 draft 被别的规则报出不��）
+* **placed**            注入器接受了这次改写
+* **confirmed**         改写后的那个过渡，按规则定义独立复核，确实构成目标违例
+* **reported_at_site**  检查器在该过渡的到达拍报出了目标规则号
+* **target_report_rate** = reported_at_site / placed（放置后的目标报告率，不是灵敏度）
+* **sensitivity**       = reported_at_site / confirmed（分母只含复核过的目标违例）
 * **specificity**：未注入的合法草稿被误报为该规则的比例（应为 0）
 * 合法草稿的**基线误报率**（draft 未经注入时是否本就干净）
 
@@ -144,6 +147,9 @@ def inject_R01(info: List[Dict[str, Any]], tpc: int, ctx=None) -> Optional[Dict[
                 continue
             if (cv[0] - cv[2]) % 12 not in (0, 7):
                 continue
+            # 斜向或静止不是平行：两个声部在这两拍之间都必须移动。
+            if pv[0] == cv[0] or pv[2] == cv[2]:
+                continue
             _put(info, k - 1, pv, tpc)
             _put(info, k, cv, tpc)
             kind = '五' if (pv[0] - pv[2]) % 12 == 7 else '八'
@@ -154,24 +160,47 @@ def inject_R01(info: List[Dict[str, Any]], tpc: int, ctx=None) -> Optional[Dict[
 
 
 def inject_R03(info: List[Dict[str, Any]], tpc: int, ctx=None) -> Optional[Dict[str, Any]]:
-    """把某一拍的中音（A）降到次中音（T）之下，造成声部交叉。
+    """声部超越，不是交叉。
 
-    判据（R03+R04 的spacing 谓词）要求 ``S>=A>=T>=B``，因此只需让 A<T
-    即可触发。做法：把 A 换成 ``T - 1``（同时保持 A 低于 S、T 不低于 B）。
-    合法草稿本身满足 A>=T，所以注入必然成功。
+    把相邻两声部里的下方声部抬到上方声部前一拍的音之上，同时保持本拍
+    ``S >= A >= T >= B``。交叉（同一时刻声部颠倒）由 R04 的声部序谓词报为
+    ``R03/R04``，不在这里构造。
     """
+    from . import rule_dsl
     for k in range(1, len(info)):
-        cur = info[k]
-        s, a, t, b = cur['midi']
+        if info[k].get('phrase_start'):
+            continue
+        prev, cur = info[k - 1]['midi'], info[k]['midi']
+        for i in range(3):
+            new_lower = prev[i] + 1
+            if new_lower >= cur[i] or new_lower <= cur[i + 1]:
+                continue
+            new = list(cur)
+            new[i + 1] = new_lower
+            if not (new[0] >= new[1] >= new[2] >= new[3]):
+                continue
+            if rule_dsl.spacing_violation(new, TB_MAX):
+                continue
+            if not rule_dsl.overlap_refined(prev, new, None):
+                continue
+            _put(info, k, new, tpc)
+            return {'rule': 'R03', 'index': k, 't': info[k]['t'],
+                    'msg': f'注入：声部超越，声部 {i + 1} {cur[i + 1]}→{new_lower}，'
+                           f'高于前一拍声部 {i} 的 {prev[i]}，本拍仍保持声部序 {new}'}
+    return None
+
+
+def inject_crossing(info: List[Dict[str, Any]], tpc: int, ctx=None) -> Optional[Dict[str, Any]]:
+    """把中音降到次中音之下。这是交叉，检查器报 ``R03/R04``，不是 R03。"""
+    for k in range(1, len(info)):
+        s, a, t, b = info[k]['midi']
         if a < t:
-            continue                      # 已经是交叉（合法草稿不应出现）
+            continue
         new_a = t - 1
-        if new_a < b:                    # 会连带破坏 S>=A>=T>=B 的另一侧
-            new_a = min(t - 1, max(b + 1, s - 1))
-        if new_a >= t or new_a > s or new_a < b:
+        if not (s >= new_a and new_a < t and new_a >= b):
             continue
         _put(info, k, [s, new_a, t, b], tpc)
-        return {'rule': 'R03', 'index': k, 't': cur['t'],
+        return {'rule': 'crossing', 'index': k, 't': info[k]['t'],
                 'msg': f'注入：声部交叉 A={new_a} < T={t}（原 A={a}）'}
     return None
 
@@ -370,8 +399,73 @@ INJECTORS = {
     'R09': inject_R09,
 }
 ALL_RULES = tuple(INJECTORS)
-#: R03 交叉与 R04 间距由同一个 spacing 谓词报出，标签为 'R03/R04'
-ACCEPT = {'R03': {'R03', 'R03/R04'}, 'R04': {'R03/R04'}}
+#: R04 的交叉和间距由同一个声部序谓词报出，标签为 'R03/R04'。
+#: R03 是超越，只接受 'R03'。交叉不再算作 R03 命中。
+ACCEPT = {'R04': {'R03/R04'}, 'crossing': {'R03/R04'}}
+
+
+def _accept(rule: str) -> set:
+    return set(ACCEPT.get(rule, {rule}))
+
+
+def _site_hit(violations: Sequence[Dict[str, Any]], rule: str, t: float) -> bool:
+    accept = _accept(rule)
+    return any(v['rule'] in accept and abs(float(v['t']) - float(t)) < 1e-6
+               for v in violations)
+
+
+def confirm_at_site(rule: str, before: Sequence[Dict[str, Any]],
+                    after: Sequence[Dict[str, Any]], site: Dict[str, Any],
+                    ranges: Optional[Dict[str, Dict[str, int]]] = None) -> bool:
+    """按定义复核被改的那个过渡，不看检查器的报告列表。"""
+    from . import rule_dsl
+    k = int(site['index'])
+    if k <= 0 or k >= len(after):
+        return False
+    prev, cur = after[k - 1], after[k]
+    pv, cv = prev['midi'], cur['midi']
+    if rule == 'R01':
+        return (pv[0] != cv[0] and pv[2] != cv[2]
+                and rule_dsl.parallel_perfect(pv[0], pv[2], cv[0], cv[2]))
+    if rule == 'R02':
+        s1, b1, s2, b2 = pv[0], pv[3], cv[0], cv[3]
+        if not rule_dsl.hidden_perfect_outer(s1, b1, s2, b2):
+            return False
+        same = (prev.get('root') is not None and prev.get('root') == cur.get('root')
+                and prev.get('quality') == cur.get('quality'))
+        return not rule_dsl.r02_exception_applies(s1, b1, s2, b2, bool(same))
+    if rule == 'R03':
+        ordered = cv[0] >= cv[1] >= cv[2] >= cv[3]
+        return ordered and rule_dsl.overlap_refined(pv, cv, None)
+    if rule == 'R04':
+        return rule_dsl.spacing_violation(cv, TB_MAX)
+    if rule == 'crossing':
+        return not (cv[0] >= cv[1] >= cv[2] >= cv[3])
+    if rule == 'R05' and ranges:
+        old = before[k]['midi']
+        return any(
+            cv[i] != old[i] and rule_dsl.out_of_range(
+                cv[i], ranges[nm]['low'], ranges[nm]['high'])
+            for i, nm in enumerate('SATB'))
+    if rule == 'R06':
+        step = int(rule_dsl.get('R06')['params']['rises by semitones'])
+        if prev.get('lt_pc') is None or not cur.get('tonic_chord'):
+            return False
+        return any(prev['rel'][vi] == prev['lt_pc'] and cv[vi] - pv[vi] != step
+                   for vi in rule_dsl.voices_of('R06'))
+    if rule == 'R07':
+        if prev.get('seventh_pc') is None:
+            return False
+        downs = set(rule_dsl.seventh_steps())
+        return any(prev['rel'][vi] == prev['seventh_pc']
+                   and (cv[vi] - pv[vi]) not in downs
+                   for vi in range(4))
+    if rule == 'R08':
+        return any(rule_dsl.bad_melodic(a, b) for a, b in zip(pv, cv))
+    if rule == 'R09':
+        roles = [cur['members'].get(r) for r in cur['rel']]
+        return roles.count('3') == 0
+    return False
 
 
 # --------------------------------------------------------------- 单次实验
@@ -383,22 +477,35 @@ def run_draft(draft: Dict[str, Any], rule: str, ranges: Dict[str, Dict[str, int]
     base = check_satb(grid, info, ranges, tb_max=tb_max, refined=refined)
     base_rules = {v['rule'] for v in base}
 
+    before = [dict(x, midi=list(x['midi'])) for x in info]
     work = [dict(x) for x in info]
-    placed = INJECTORS[rule](work, draft['tpc'], {'ranges': ranges})
+    fn = inject_crossing if rule == 'crossing' else INJECTORS[rule]
+    placed = fn(work, draft['tpc'], {'ranges': ranges})
     if placed is None:
-        return {'placed': False, 'rule': rule,
+        return {'placed': False, 'confirmed': False, 'rule': rule,
                 'base_clean': not base, 'base_rules': sorted(base_rules),
-                'detected': False, 'hit_rule': None,
+                'detected': False, 'reported_at_site': False, 'hit_rule': None,
                 'extra_rules': []}
     after = check_satb(_to_grid(work), work, ranges, tb_max=tb_max, refined=refined)
     hit = {v['rule'] for v in after}
-    accept = ACCEPT.get(rule, {rule})
-    found = hit & accept
+    accept = _accept(rule)
+    at_site = _site_hit(after, rule, placed['t'])
+    confirmed = confirm_at_site(rule, before, work, placed, ranges)
+    k = int(placed['index'])
+    outer = None
+    if rule == 'R02' and k > 0:
+        outer = {
+            'before': [before[k - 1]['midi'][0], before[k - 1]['midi'][3]],
+            'after': [work[k]['midi'][0], work[k]['midi'][3]],
+            'chords': [before[k - 1].get('chord'), before[k].get('chord')],
+        }
     return {
-        'placed': True, 'rule': rule, 'site': placed,
+        'placed': True, 'confirmed': confirmed, 'rule': rule, 'site': placed,
+        'outer': outer,
         'base_clean': not base, 'base_rules': sorted(base_rules),
-        'detected': bool(found),
-        'hit_rule': sorted(found)[0] if found else None,
+        'detected': at_site,
+        'reported_at_site': at_site,
+        'hit_rule': sorted(hit & accept)[0] if at_site else None,
         'all_rules': sorted(hit),
         'extra_rules': sorted(hit - accept),
         'n_viol_before': len(base), 'n_viol_after': len(after),
@@ -418,7 +525,7 @@ def _learned_order_loo(det: Sequence[Dict[str, Any]]) -> Optional[int]:
         for r in det:
             if r.get('draft') == d:
                 continue
-            accept = ACCEPT.get(r['rule'], {r['rule']})
+            accept = _accept(r['rule'])
             for lab in {v['rule'] for v in r['violations']}:
                 app[lab] += 1
                 good[lab] += lab in accept
@@ -428,7 +535,7 @@ def _learned_order_loo(det: Sequence[Dict[str, Any]]) -> Optional[int]:
                 continue
             vs = r['violations']
             top = min(range(len(vs)), key=lambda i: (-score.get(vs[i]['rule'], 0.5), i))
-            hit += vs[top]['rule'] in ACCEPT.get(r['rule'], {r['rule']})
+            hit += vs[top]['rule'] in _accept(r['rule'])
     return hit
 
 
@@ -444,7 +551,7 @@ def attribution(rows: Sequence[Dict[str, Any]]) -> Dict[str, Any]:
     out: Dict[str, Any] = {'n': len(det), 'per_rule': {}}
     tot = Counter()
     for r in det:
-        accept = ACCEPT.get(r['rule'], {r['rule']})
+        accept = _accept(r['rule'])
         vs = r['violations']
         ranked = rank_violations(vs)
         labels = []
@@ -491,22 +598,30 @@ def run(n_drafts: int = 20, rules: Sequence[str] = ALL_RULES,
     for rule in rules:
         rs = [r for r in rows if r['rule'] == rule]
         placed = [r for r in rs if r['placed']]
-        det = [r for r in placed if r['detected']]
-        accept = ACCEPT.get(rule, {rule})
+        confirmed = [r for r in placed if r.get('confirmed')]
+        det = [r for r in confirmed if r.get('reported_at_site')]
+        accept = _accept(rule)
         # 注入前本就干净的草稿里，误报该规则的个数（构造上应为 0）
         clean = [r for r in placed if r['base_clean']]
         fp = [r for r in placed if set(r['base_rules']) & accept]
-        rec = len(det) / len(placed) if placed else float('nan')
+        report_rate = len(det) / len(placed) if placed else float('nan')
+        sens = len(det) / len(confirmed) if confirmed else float('nan')
         per_rule[rule] = {
             'n_drafts': len(rs), 'n_placed': len(placed),
+            'n_confirmed': len(confirmed),
             'n_detected': len(det),
-            'recall': round(rec, 4),
+            'reported_at_site': len(det),
+            'target_report_rate': round(report_rate, 4) if placed else None,
+            'sensitivity': round(sens, 4) if confirmed else None,
+            # 旧字段名保留，数值改为灵敏度，避免再把放置次数当成分母。
+            'recall': round(sens, 4) if confirmed else None,
             'isolated': sum(1 for r in det if not r['extra_rules']),
             'base_clean': len(clean),
             'false_positive_on_clean': len(fp),
             'extra_rules': dict(Counter(x for r in placed
                                         for x in r['extra_rules'])),
-            'misses': [r['site'] for r in placed if not r['detected']],
+            'misses': [r.get('site') for r in placed if not r.get('reported_at_site')],
+            'unconfirmed': [r.get('site') for r in placed if not r.get('confirmed')],
         }
     # 总基线：未注入的合法草稿是否本就干净
     base_clean = sum(1 for r in rows if r['base_clean'])
@@ -520,8 +635,28 @@ def run(n_drafts: int = 20, rules: Sequence[str] = ALL_RULES,
             'detected': sum(v['n_detected'] for v in per_rule.values()),
         },
     }
-    summary['overall']['recall'] = round(
+    summary['overall']['confirmed'] = sum(v['n_confirmed'] for v in per_rule.values())
+    summary['overall']['target_report_rate'] = round(
         summary['overall']['detected'] / max(summary['overall']['placed'], 1), 4)
+    summary['overall']['sensitivity'] = round(
+        summary['overall']['detected'] / max(summary['overall']['confirmed'], 1), 4)
+    summary['overall']['recall'] = summary['overall']['sensitivity']
+    cross = []
+    for i, d in enumerate(drafts):
+        r = run_draft(d, 'crossing', ranges, refined=refined)
+        r['draft'] = i
+        cross.append(r)
+    placed_cross = [r for r in cross if r['placed']]
+    summary['crossing'] = {
+        'n_attempted': len(cross),
+        'n_placed': len(placed_cross),
+        'n_confirmed': sum(1 for r in placed_cross if r.get('confirmed')),
+        'reported_R03_R04_at_site': sum(1 for r in placed_cross if r.get('reported_at_site')),
+        'also_R03_at_site': sum(
+            1 for r in placed_cross
+            if any(v['rule'] == 'R03' and abs(float(v['t']) - float(r['site']['t'])) < 1e-6
+                   for v in r.get('violations') or [])),
+    }
     summary['attribution'] = attribution(rows)
     # 混淆矩阵：检出 vs 附带
     summary['confusion'] = {
@@ -552,12 +687,14 @@ def main(argv=None) -> int:
           % (s['n_drafts'], s['overall']['placed'], s['overall']['detected']))
     print('  合法草稿基线干净率 %.3f' % s['baseline_clean_rate'])
     print()
-    print('| 规则 | 注入成功 | 检出 | recall | 仅目标规则 | 干净草稿误报 |')
-    print('|---|---|---|---|---|---|')
+    print('| 规则 | 放置 | 复核成立 | 到达拍报出 | 灵敏度 |')
+    print('|---|---|---|---|---|')
     for rule, v in s['per_rule'].items():
-        print('| %s | %d | %d | %.3f | %d | %d |'
-              % (rule, v['n_placed'], v['n_detected'], v['recall'],
-                 v['isolated'], v['false_positive_on_clean']))
+        sens = v['sensitivity']
+        print('| %s | %d | %d | %d | %s |'
+              % (rule, v['n_placed'], v['n_confirmed'], v['n_detected'],
+                 '—' if sens is None else '%.3f' % sens))
+    print('  交叉（不计入 R03）:', s.get('crossing'))
     print()
     print('  混淆：TP=%d  FN=%d  无法注入=%d' % (
         s['confusion']['true_positive'], s['confusion']['false_negative'],

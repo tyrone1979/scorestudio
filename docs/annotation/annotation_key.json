@@ -1,0 +1,2697 @@
+{
+ "seed": 0,
+ "per_rule": 19,
+ "n_clean": 50,
+ "sampled_rules": [
+  "R01",
+  "R02",
+  "R03",
+  "R03/R04",
+  "R06",
+  "R07",
+  "R08",
+  "R09"
+ ],
+ "population": {
+  "bach": {
+   "beats": 1795,
+   "flagged": 423,
+   "clean": 1372,
+   "by_rule": {
+    "R01": 54,
+    "R02": 15,
+    "R03": 126,
+    "R03/R04": 68,
+    "R06": 5,
+    "R07": 96,
+    "R08": 40,
+    "R09": 153
+   }
+  },
+  "fb": {
+   "beats": 1784,
+   "flagged": 316,
+   "clean": 1468,
+   "by_rule": {
+    "R01": 1,
+    "R02": 0,
+    "R03": 0,
+    "R03/R04": 34,
+    "R06": 41,
+    "R07": 105,
+    "R08": 64,
+    "R09": 93
+   }
+  }
+ },
+ "items": [
+  {
+   "item": "E001",
+   "source": "bach",
+   "piece": "bwv259",
+   "k": 29,
+   "t": 29.0,
+   "rules": [
+    "R07",
+    "R09"
+   ],
+   "msgs": [
+    "R07 t=29.0 次中音七音未级进下行解决",
+    "R09 t=29.0 和弦不完整（缺 ['3']）"
+   ],
+   "stratum": "R09"
+  },
+  {
+   "item": "E002",
+   "source": "bach",
+   "piece": "bwv277",
+   "k": 43,
+   "t": 44.0,
+   "rules": [
+    "R09"
+   ],
+   "msgs": [
+    "R09 t=44.0 和弦不完整（缺 ['3']）"
+   ],
+   "stratum": "R09"
+  },
+  {
+   "item": "E003",
+   "source": "bach",
+   "piece": "bwv245.37",
+   "k": 19,
+   "t": 19.0,
+   "rules": [],
+   "msgs": [],
+   "stratum": "clean"
+  },
+  {
+   "item": "E004",
+   "source": "fb",
+   "piece": "bwv328",
+   "k": 46,
+   "t": 47.0,
+   "rules": [
+    "R01",
+    "R09"
+   ],
+   "msgs": [
+    "R01 t=47.0 中音与低音连续纯五度",
+    "R09 t=47.0 和弦不完整（缺 ['3']）"
+   ],
+   "stratum": "R01"
+  },
+  {
+   "item": "E005",
+   "source": "bach",
+   "piece": "bwv245.37",
+   "k": 21,
+   "t": 21.0,
+   "rules": [
+    "R03"
+   ],
+   "msgs": [
+    "R03 t=21.0 声部超越"
+   ],
+   "stratum": "R03"
+  },
+  {
+   "item": "E006",
+   "source": "bach",
+   "piece": "bwv245.3",
+   "k": 38,
+   "t": 38.0,
+   "rules": [
+    "R06",
+    "R08"
+   ],
+   "msgs": [
+    "R08 t=38.0 低音不良旋律音程 +13",
+    "R06 t=38.0 低音导音未上行解决"
+   ],
+   "stratum": "R06"
+  },
+  {
+   "item": "E007",
+   "source": "bach",
+   "piece": "bwv42.7",
+   "k": 52,
+   "t": 52.0,
+   "rules": [
+    "R03/R04"
+   ],
+   "msgs": [
+    "R03/R04 t=52.0 交叉或间距过大 [74, 71, 56, 47]"
+   ],
+   "stratum": "R03/R04"
+  },
+  {
+   "item": "E008",
+   "source": "bach",
+   "piece": "bwv407",
+   "k": 52,
+   "t": 52.0,
+   "rules": [
+    "R09"
+   ],
+   "msgs": [
+    "R09 t=52.0 和弦不完整（缺 ['3']）"
+   ],
+   "stratum": "R09"
+  },
+  {
+   "item": "E009",
+   "source": "fb",
+   "piece": "bwv322",
+   "k": 37,
+   "t": 37.0,
+   "rules": [
+    "R03/R04"
+   ],
+   "msgs": [
+    "R03/R04 t=37.0 交叉或间距过大 [79, 76, 72, 45]"
+   ],
+   "stratum": "R03/R04"
+  },
+  {
+   "item": "E010",
+   "source": "bach",
+   "piece": "bwv62.6",
+   "k": 7,
+   "t": 7.0,
+   "rules": [
+    "R01",
+    "R03",
+    "R07"
+   ],
+   "msgs": [
+    "R01 t=7.0 中音与低音连续纯五度",
+    "R03 t=7.0 声部超越",
+    "R07 t=7.0 中音七音未级进下行解决"
+   ],
+   "stratum": "R01"
+  },
+  {
+   "item": "E011",
+   "source": "bach",
+   "piece": "bwv267",
+   "k": 58,
+   "t": 58.0,
+   "rules": [
+    "R03",
+    "R03/R04",
+    "R09"
+   ],
+   "msgs": [
+    "R03/R04 t=58.0 交叉或间距过大 [69, 55, 62, 50]",
+    "R03 t=58.0 声部超越",
+    "R09 t=58.0 和弦不完整（缺 ['3']）"
+   ],
+   "stratum": "R03"
+  },
+  {
+   "item": "E012",
+   "source": "bach",
+   "piece": "bwv304",
+   "k": 37,
+   "t": 37.0,
+   "rules": [
+    "R03",
+    "R03/R04"
+   ],
+   "msgs": [
+    "R03/R04 t=37.0 交叉或间距过大 [64, 61, 64, 45]",
+    "R03 t=37.0 声部超越"
+   ],
+   "stratum": "R03/R04"
+  },
+  {
+   "item": "E013",
+   "source": "fb",
+   "piece": "bwv318",
+   "k": 50,
+   "t": 50.0,
+   "rules": [
+    "R06"
+   ],
+   "msgs": [
+    "R06 t=50.0 女高音导音未上行解决"
+   ],
+   "stratum": "R06"
+  },
+  {
+   "item": "E014",
+   "source": "fb",
+   "piece": "bwv285",
+   "k": 15,
+   "t": 15.0,
+   "rules": [
+    "R07"
+   ],
+   "msgs": [
+    "R07 t=15.0 次中音七音未级进下行解决"
+   ],
+   "stratum": "R07"
+  },
+  {
+   "item": "E015",
+   "source": "bach",
+   "piece": "bwv277",
+   "k": 32,
+   "t": 33.0,
+   "rules": [
+    "R09"
+   ],
+   "msgs": [
+    "R09 t=33.0 和弦不完整（缺 ['3']）"
+   ],
+   "stratum": "R09"
+  },
+  {
+   "item": "E016",
+   "source": "bach",
+   "piece": "bwv81.7",
+   "k": 28,
+   "t": 28.0,
+   "rules": [
+    "R03",
+    "R08"
+   ],
+   "msgs": [
+    "R03 t=28.0 声部超越",
+    "R08 t=28.0 低音不良旋律音程 -6"
+   ],
+   "stratum": "R03"
+  },
+  {
+   "item": "E017",
+   "source": "bach",
+   "piece": "bwv104.6",
+   "k": 13,
+   "t": 13.0,
+   "rules": [
+    "R06",
+    "R07"
+   ],
+   "msgs": [
+    "R06 t=13.0 低音导音未上行解决",
+    "R07 t=13.0 次中音七音未级进下行解决"
+   ],
+   "stratum": "R06"
+  },
+  {
+   "item": "E018",
+   "source": "bach",
+   "piece": "bwv304",
+   "k": 29,
+   "t": 29.0,
+   "rules": [
+    "R02",
+    "R07",
+    "R09"
+   ],
+   "msgs": [
+    "R02 t=29.0 外声部隐伏五/八度",
+    "R07 t=29.0 低音七音未级进下行解决",
+    "R09 t=29.0 和弦不完整（缺 ['3']）"
+   ],
+   "stratum": "R02"
+  },
+  {
+   "item": "E019",
+   "source": "bach",
+   "piece": "bwv42.7",
+   "k": 9,
+   "t": 9.0,
+   "rules": [],
+   "msgs": [],
+   "stratum": "clean"
+  },
+  {
+   "item": "E020",
+   "source": "fb",
+   "piece": "bwv285",
+   "k": 10,
+   "t": 10.0,
+   "rules": [],
+   "msgs": [],
+   "stratum": "clean"
+  },
+  {
+   "item": "E021",
+   "source": "fb",
+   "piece": "bwv259",
+   "k": 22,
+   "t": 22.0,
+   "rules": [
+    "R06"
+   ],
+   "msgs": [
+    "R06 t=22.0 女高音导音未上行解决"
+   ],
+   "stratum": "R06"
+  },
+  {
+   "item": "E022",
+   "source": "fb",
+   "piece": "bwv45.7",
+   "k": 14,
+   "t": 15.0,
+   "rules": [
+    "R06"
+   ],
+   "msgs": [
+    "R06 t=15.0 女高音导音未上行解决"
+   ],
+   "stratum": "R06"
+  },
+  {
+   "item": "E023",
+   "source": "fb",
+   "piece": "bwv64.2",
+   "k": 18,
+   "t": 18.0,
+   "rules": [
+    "R03/R04"
+   ],
+   "msgs": [
+    "R03/R04 t=18.0 交叉或间距过大 [74, 71, 71, 43]"
+   ],
+   "stratum": "R03/R04"
+  },
+  {
+   "item": "E024",
+   "source": "fb",
+   "piece": "bwv322",
+   "k": 5,
+   "t": 5.0,
+   "rules": [],
+   "msgs": [],
+   "stratum": "clean"
+  },
+  {
+   "item": "E025",
+   "source": "fb",
+   "piece": "bwv42.7",
+   "k": 83,
+   "t": 83.0,
+   "rules": [],
+   "msgs": [],
+   "stratum": "clean"
+  },
+  {
+   "item": "E026",
+   "source": "bach",
+   "piece": "bwv62.6",
+   "k": 4,
+   "t": 4.0,
+   "rules": [],
+   "msgs": [],
+   "stratum": "clean"
+  },
+  {
+   "item": "E027",
+   "source": "fb",
+   "piece": "bwv127.5",
+   "k": 9,
+   "t": 9.0,
+   "rules": [],
+   "msgs": [],
+   "stratum": "clean"
+  },
+  {
+   "item": "E028",
+   "source": "bach",
+   "piece": "bwv20.11",
+   "k": 4,
+   "t": 4.0,
+   "rules": [
+    "R01"
+   ],
+   "msgs": [
+    "R01 t=4.0 次中音与低音连续纯八度"
+   ],
+   "stratum": "R01"
+  },
+  {
+   "item": "E029",
+   "source": "bach",
+   "piece": "bwv104.6",
+   "k": 30,
+   "t": 30.0,
+   "rules": [
+    "R03",
+    "R03/R04"
+   ],
+   "msgs": [
+    "R03/R04 t=30.0 交叉或间距过大 [71, 62, 54, 59]",
+    "R03 t=30.0 声部超越"
+   ],
+   "stratum": "R03/R04"
+  },
+  {
+   "item": "E030",
+   "source": "bach",
+   "piece": "bwv407",
+   "k": 70,
+   "t": 70.0,
+   "rules": [
+    "R03/R04"
+   ],
+   "msgs": [
+    "R03/R04 t=70.0 交叉或间距过大 [72, 69, 53, 45]"
+   ],
+   "stratum": "R03/R04"
+  },
+  {
+   "item": "E031",
+   "source": "bach",
+   "piece": "bwv226.2",
+   "k": 34,
+   "t": 36.0,
+   "rules": [
+    "R02"
+   ],
+   "msgs": [
+    "R02 t=36.0 外声部隐伏五/八度"
+   ],
+   "stratum": "R02"
+  },
+  {
+   "item": "E032",
+   "source": "fb",
+   "piece": "bwv407",
+   "k": 99,
+   "t": 99.0,
+   "rules": [],
+   "msgs": [],
+   "stratum": "clean"
+  },
+  {
+   "item": "E033",
+   "source": "bach",
+   "piece": "bwv227.11",
+   "k": 45,
+   "t": 45.0,
+   "rules": [
+    "R03",
+    "R08"
+   ],
+   "msgs": [
+    "R03 t=45.0 声部超越",
+    "R08 t=45.0 次中音不良旋律音程 -10"
+   ],
+   "stratum": "R08"
+  },
+  {
+   "item": "E034",
+   "source": "bach",
+   "piece": "bwv299",
+   "k": 29,
+   "t": 29.0,
+   "rules": [
+    "R03/R04"
+   ],
+   "msgs": [
+    "R03/R04 t=29.0 交叉或间距过大 [79, 63, 58, 51]"
+   ],
+   "stratum": "R03/R04"
+  },
+  {
+   "item": "E035",
+   "source": "bach",
+   "piece": "bwv64.2",
+   "k": 30,
+   "t": 30.0,
+   "rules": [
+    "R02"
+   ],
+   "msgs": [
+    "R02 t=30.0 外声部隐伏五/八度"
+   ],
+   "stratum": "R02"
+  },
+  {
+   "item": "E036",
+   "source": "bach",
+   "piece": "bwv64.2",
+   "k": 37,
+   "t": 37.0,
+   "rules": [
+    "R07"
+   ],
+   "msgs": [
+    "R07 t=37.0 低音七音未级进下行解决"
+   ],
+   "stratum": "R07"
+  },
+  {
+   "item": "E037",
+   "source": "bach",
+   "piece": "bwv385",
+   "k": 21,
+   "t": 21.0,
+   "rules": [
+    "R01",
+    "R07"
+   ],
+   "msgs": [
+    "R01 t=21.0 次中音与低音连续纯五度",
+    "R07 t=21.0 次中音七音未级进下行解决"
+   ],
+   "stratum": "R01"
+  },
+  {
+   "item": "E038",
+   "source": "bach",
+   "piece": "bwv104.6",
+   "k": 31,
+   "t": 31.0,
+   "rules": [
+    "R03"
+   ],
+   "msgs": [
+    "R03 t=31.0 声部超越"
+   ],
+   "stratum": "R03"
+  },
+  {
+   "item": "E039",
+   "source": "bach",
+   "piece": "bwv226.2",
+   "k": 15,
+   "t": 16.0,
+   "rules": [
+    "R03/R04",
+    "R07",
+    "R08"
+   ],
+   "msgs": [
+    "R03/R04 t=16.0 交叉或间距过大 [75, 67, 51, 48]",
+    "R08 t=16.0 次中音不良旋律音程 -6",
+    "R07 t=16.0 低音七音未级进下行解决"
+   ],
+   "stratum": "R08"
+  },
+  {
+   "item": "E040",
+   "source": "bach",
+   "piece": "bwv187.7",
+   "k": 49,
+   "t": 49.0,
+   "rules": [],
+   "msgs": [],
+   "stratum": "clean"
+  },
+  {
+   "item": "E041",
+   "source": "bach",
+   "piece": "bwv299",
+   "k": 19,
+   "t": 19.0,
+   "rules": [
+    "R03"
+   ],
+   "msgs": [
+    "R03 t=19.0 声部超越"
+   ],
+   "stratum": "R03"
+  },
+  {
+   "item": "E042",
+   "source": "fb",
+   "piece": "bwv322",
+   "k": 26,
+   "t": 26.0,
+   "rules": [
+    "R03/R04"
+   ],
+   "msgs": [
+    "R03/R04 t=26.0 交叉或间距过大 [79, 74, 71, 43]"
+   ],
+   "stratum": "R03/R04"
+  },
+  {
+   "item": "E043",
+   "source": "fb",
+   "piece": "bwv407",
+   "k": 49,
+   "t": 49.0,
+   "rules": [],
+   "msgs": [],
+   "stratum": "clean"
+  },
+  {
+   "item": "E044",
+   "source": "bach",
+   "piece": "bwv187.7",
+   "k": 6,
+   "t": 6.0,
+   "rules": [
+    "R03",
+    "R08"
+   ],
+   "msgs": [
+    "R03 t=6.0 声部超越",
+    "R08 t=6.0 低音不良旋律音程 -6"
+   ],
+   "stratum": "R03"
+  },
+  {
+   "item": "E045",
+   "source": "bach",
+   "piece": "bwv226.2",
+   "k": 16,
+   "t": 17.0,
+   "rules": [
+    "R03/R04"
+   ],
+   "msgs": [
+    "R03/R04 t=17.0 交叉或间距过大 [74, 70, 53, 50]"
+   ],
+   "stratum": "R03/R04"
+  },
+  {
+   "item": "E046",
+   "source": "bach",
+   "piece": "bwv226.2",
+   "k": 27,
+   "t": 28.0,
+   "rules": [
+    "R02",
+    "R03"
+   ],
+   "msgs": [
+    "R02 t=28.0 外声部隐伏五/八度",
+    "R03 t=28.0 声部超越"
+   ],
+   "stratum": "R02"
+  },
+  {
+   "item": "E047",
+   "source": "fb",
+   "piece": "bwv45.7",
+   "k": 28,
+   "t": 30.0,
+   "rules": [
+    "R03/R04"
+   ],
+   "msgs": [
+    "R03/R04 t=30.0 交叉或间距过大 [78, 73, 70, 42]"
+   ],
+   "stratum": "R03/R04"
+  },
+  {
+   "item": "E048",
+   "source": "bach",
+   "piece": "bwv385",
+   "k": 14,
+   "t": 14.0,
+   "rules": [
+    "R03/R04"
+   ],
+   "msgs": [
+    "R03/R04 t=14.0 交叉或间距过大 [78, 74, 57, 54]"
+   ],
+   "stratum": "R03/R04"
+  },
+  {
+   "item": "E049",
+   "source": "bach",
+   "piece": "bwv127.5",
+   "k": 31,
+   "t": 31.0,
+   "rules": [
+    "R07"
+   ],
+   "msgs": [
+    "R07 t=31.0 次中音七音未级进下行解决"
+   ],
+   "stratum": "R07"
+  },
+  {
+   "item": "E050",
+   "source": "bach",
+   "piece": "bwv42.7",
+   "k": 31,
+   "t": 31.0,
+   "rules": [
+    "R07"
+   ],
+   "msgs": [
+    "R07 t=31.0 低音七音未级进下行解决"
+   ],
+   "stratum": "R07"
+  },
+  {
+   "item": "E051",
+   "source": "fb",
+   "piece": "bwv304",
+   "k": 53,
+   "t": 53.0,
+   "rules": [
+    "R09"
+   ],
+   "msgs": [
+    "R09 t=53.0 导音重复"
+   ],
+   "stratum": "R09"
+  },
+  {
+   "item": "E052",
+   "source": "bach",
+   "piece": "bwv226.2",
+   "k": 25,
+   "t": 26.0,
+   "rules": [
+    "R02"
+   ],
+   "msgs": [
+    "R02 t=26.0 外声部隐伏五/八度"
+   ],
+   "stratum": "R02"
+  },
+  {
+   "item": "E053",
+   "source": "bach",
+   "piece": "bwv267",
+   "k": 54,
+   "t": 54.0,
+   "rules": [
+    "R01",
+    "R09"
+   ],
+   "msgs": [
+    "R01 t=54.0 中音与次中音连续纯五度",
+    "R09 t=54.0 和弦不完整（缺 ['3']）"
+   ],
+   "stratum": "R09"
+  },
+  {
+   "item": "E054",
+   "source": "fb",
+   "piece": "bwv20.11",
+   "k": 34,
+   "t": 34.0,
+   "rules": [
+    "R09"
+   ],
+   "msgs": [
+    "R09 t=34.0 导音重复"
+   ],
+   "stratum": "R09"
+  },
+  {
+   "item": "E055",
+   "source": "bach",
+   "piece": "bwv244.46",
+   "k": 29,
+   "t": 29.0,
+   "rules": [
+    "R02",
+    "R03"
+   ],
+   "msgs": [
+    "R02 t=29.0 外声部隐伏五/八度",
+    "R03 t=29.0 声部超越"
+   ],
+   "stratum": "R02"
+  },
+  {
+   "item": "E056",
+   "source": "bach",
+   "piece": "bwv407",
+   "k": 94,
+   "t": 94.0,
+   "rules": [],
+   "msgs": [],
+   "stratum": "clean"
+  },
+  {
+   "item": "E057",
+   "source": "bach",
+   "piece": "bwv127.5",
+   "k": 30,
+   "t": 30.0,
+   "rules": [
+    "R03",
+    "R09"
+   ],
+   "msgs": [
+    "R03 t=30.0 声部超越",
+    "R09 t=30.0 和弦不完整（缺 ['R']）"
+   ],
+   "stratum": "R09"
+  },
+  {
+   "item": "E058",
+   "source": "bach",
+   "piece": "bwv226.2",
+   "k": 65,
+   "t": 68.0,
+   "rules": [
+    "R02",
+    "R03",
+    "R09"
+   ],
+   "msgs": [
+    "R02 t=68.0 外声部隐伏五/八度",
+    "R03 t=68.0 声部超越",
+    "R09 t=68.0 和弦不完整（缺 ['3']）"
+   ],
+   "stratum": "R02"
+  },
+  {
+   "item": "E059",
+   "source": "bach",
+   "piece": "bwv277",
+   "k": 19,
+   "t": 20.0,
+   "rules": [
+    "R02"
+   ],
+   "msgs": [
+    "R02 t=20.0 外声部隐伏五/八度"
+   ],
+   "stratum": "R02"
+  },
+  {
+   "item": "E060",
+   "source": "fb",
+   "piece": "bwv407",
+   "k": 75,
+   "t": 75.0,
+   "rules": [
+    "R07"
+   ],
+   "msgs": [
+    "R07 t=75.0 女高音七音未级进下行解决"
+   ],
+   "stratum": "R07"
+  },
+  {
+   "item": "E061",
+   "source": "bach",
+   "piece": "bwv267",
+   "k": 44,
+   "t": 44.0,
+   "rules": [],
+   "msgs": [],
+   "stratum": "clean"
+  },
+  {
+   "item": "E062",
+   "source": "bach",
+   "piece": "bwv407",
+   "k": 28,
+   "t": 28.0,
+   "rules": [
+    "R01",
+    "R03",
+    "R07"
+   ],
+   "msgs": [
+    "R01 t=28.0 中音与低音连续纯五度",
+    "R03 t=28.0 声部超越",
+    "R07 t=28.0 中音七音未级进下行解决"
+   ],
+   "stratum": "R03"
+  },
+  {
+   "item": "E063",
+   "source": "bach",
+   "piece": "bwv328",
+   "k": 88,
+   "t": 89.0,
+   "rules": [
+    "R01",
+    "R09"
+   ],
+   "msgs": [
+    "R01 t=89.0 女高音与次中音连续纯五度",
+    "R09 t=89.0 和弦不完整（缺 ['3']）"
+   ],
+   "stratum": "R01"
+  },
+  {
+   "item": "E064",
+   "source": "bach",
+   "piece": "bwv77.6",
+   "k": 20,
+   "t": 21.0,
+   "rules": [
+    "R08"
+   ],
+   "msgs": [
+    "R08 t=21.0 低音不良旋律音程 -6"
+   ],
+   "stratum": "R08"
+  },
+  {
+   "item": "E065",
+   "source": "bach",
+   "piece": "bwv328",
+   "k": 153,
+   "t": 154.0,
+   "rules": [],
+   "msgs": [],
+   "stratum": "clean"
+  },
+  {
+   "item": "E066",
+   "source": "bach",
+   "piece": "bwv304",
+   "k": 26,
+   "t": 26.0,
+   "rules": [],
+   "msgs": [],
+   "stratum": "clean"
+  },
+  {
+   "item": "E067",
+   "source": "bach",
+   "piece": "bwv127.5",
+   "k": 15,
+   "t": 15.0,
+   "rules": [
+    "R08"
+   ],
+   "msgs": [
+    "R08 t=15.0 次中音不良旋律音程 -6"
+   ],
+   "stratum": "R08"
+  },
+  {
+   "item": "E068",
+   "source": "bach",
+   "piece": "bwv407",
+   "k": 87,
+   "t": 87.0,
+   "rules": [
+    "R03/R04",
+    "R07"
+   ],
+   "msgs": [
+    "R03/R04 t=87.0 交叉或间距过大 [71, 69, 54, 51]",
+    "R07 t=87.0 次中音七音未级进下行解决"
+   ],
+   "stratum": "R03/R04"
+  },
+  {
+   "item": "E069",
+   "source": "fb",
+   "piece": "bwv385",
+   "k": 8,
+   "t": 8.0,
+   "rules": [
+    "R09"
+   ],
+   "msgs": [
+    "R09 t=8.0 导音重复"
+   ],
+   "stratum": "R09"
+  },
+  {
+   "item": "E070",
+   "source": "fb",
+   "piece": "bwv285",
+   "k": 22,
+   "t": 22.0,
+   "rules": [],
+   "msgs": [],
+   "stratum": "clean"
+  },
+  {
+   "item": "E071",
+   "source": "bach",
+   "piece": "bwv285",
+   "k": 29,
+   "t": 29.0,
+   "rules": [
+    "R01"
+   ],
+   "msgs": [
+    "R01 t=29.0 中音与次中音连续纯五度"
+   ],
+   "stratum": "R01"
+  },
+  {
+   "item": "E072",
+   "source": "fb",
+   "piece": "bwv267",
+   "k": 30,
+   "t": 30.0,
+   "rules": [
+    "R08"
+   ],
+   "msgs": [
+    "R08 t=30.0 女高音不良旋律音程 -6"
+   ],
+   "stratum": "R08"
+  },
+  {
+   "item": "E073",
+   "source": "bach",
+   "piece": "bwv81.7",
+   "k": 35,
+   "t": 35.0,
+   "rules": [
+    "R02",
+    "R09"
+   ],
+   "msgs": [
+    "R02 t=35.0 外声部隐伏五/八度",
+    "R09 t=35.0 和弦不完整（缺 ['3']）"
+   ],
+   "stratum": "R02"
+  },
+  {
+   "item": "E074",
+   "source": "bach",
+   "piece": "bwv328",
+   "k": 121,
+   "t": 122.0,
+   "rules": [
+    "R02",
+    "R09"
+   ],
+   "msgs": [
+    "R02 t=122.0 外声部隐伏五/八度",
+    "R09 t=122.0 和弦不完整（缺 ['3']）"
+   ],
+   "stratum": "R02"
+  },
+  {
+   "item": "E075",
+   "source": "bach",
+   "piece": "bwv187.7",
+   "k": 27,
+   "t": 27.0,
+   "rules": [],
+   "msgs": [],
+   "stratum": "clean"
+  },
+  {
+   "item": "E076",
+   "source": "fb",
+   "piece": "bwv304",
+   "k": 65,
+   "t": 65.0,
+   "rules": [
+    "R07"
+   ],
+   "msgs": [
+    "R07 t=65.0 低音七音未级进下行解决"
+   ],
+   "stratum": "R07"
+  },
+  {
+   "item": "E077",
+   "source": "fb",
+   "piece": "bwv104.6",
+   "k": 13,
+   "t": 13.0,
+   "rules": [
+    "R06"
+   ],
+   "msgs": [
+    "R06 t=13.0 低音导音未上行解决"
+   ],
+   "stratum": "R06"
+  },
+  {
+   "item": "E078",
+   "source": "fb",
+   "piece": "bwv268",
+   "k": 7,
+   "t": 7.0,
+   "rules": [
+    "R07"
+   ],
+   "msgs": [
+    "R07 t=7.0 低音七音未级进下行解决"
+   ],
+   "stratum": "R07"
+  },
+  {
+   "item": "E079",
+   "source": "fb",
+   "piece": "bwv259",
+   "k": 4,
+   "t": 4.0,
+   "rules": [
+    "R07"
+   ],
+   "msgs": [
+    "R07 t=4.0 次中音七音未级进下行解决"
+   ],
+   "stratum": "R07"
+  },
+  {
+   "item": "E080",
+   "source": "fb",
+   "piece": "bwv64.2",
+   "k": 29,
+   "t": 29.0,
+   "rules": [],
+   "msgs": [],
+   "stratum": "clean"
+  },
+  {
+   "item": "E081",
+   "source": "fb",
+   "piece": "bwv187.7",
+   "k": 15,
+   "t": 15.0,
+   "rules": [],
+   "msgs": [],
+   "stratum": "clean"
+  },
+  {
+   "item": "E082",
+   "source": "bach",
+   "piece": "bwv322",
+   "k": 64,
+   "t": 64.0,
+   "rules": [
+    "R03"
+   ],
+   "msgs": [
+    "R03 t=64.0 声部超越"
+   ],
+   "stratum": "R03"
+  },
+  {
+   "item": "E083",
+   "source": "bach",
+   "piece": "bwv268",
+   "k": 29,
+   "t": 29.0,
+   "rules": [
+    "R01",
+    "R03"
+   ],
+   "msgs": [
+    "R01 t=29.0 中音与低音连续纯五度",
+    "R03 t=29.0 声部超越"
+   ],
+   "stratum": "R01"
+  },
+  {
+   "item": "E084",
+   "source": "fb",
+   "piece": "bwv328",
+   "k": 161,
+   "t": 162.0,
+   "rules": [
+    "R08"
+   ],
+   "msgs": [
+    "R08 t=162.0 女高音不良旋律音程 -6"
+   ],
+   "stratum": "R08"
+  },
+  {
+   "item": "E085",
+   "source": "bach",
+   "piece": "bwv42.7",
+   "k": 55,
+   "t": 55.0,
+   "rules": [
+    "R01",
+    "R07",
+    "R09"
+   ],
+   "msgs": [
+    "R01 t=55.0 女高音与中音连续纯五度",
+    "R07 t=55.0 次中音七音未级进下行解决",
+    "R09 t=55.0 和弦不完整（缺 ['3']）"
+   ],
+   "stratum": "R01"
+  },
+  {
+   "item": "E086",
+   "source": "fb",
+   "piece": "bwv64.2",
+   "k": 21,
+   "t": 21.0,
+   "rules": [
+    "R03/R04"
+   ],
+   "msgs": [
+    "R03/R04 t=21.0 交叉或间距过大 [79, 76, 71, 43]"
+   ],
+   "stratum": "R03/R04"
+  },
+  {
+   "item": "E087",
+   "source": "bach",
+   "piece": "bwv90.5",
+   "k": 41,
+   "t": 41.0,
+   "rules": [
+    "R07"
+   ],
+   "msgs": [
+    "R07 t=41.0 女高音七音未级进下行解决"
+   ],
+   "stratum": "R07"
+  },
+  {
+   "item": "E088",
+   "source": "bach",
+   "piece": "bwv42.7",
+   "k": 65,
+   "t": 65.0,
+   "rules": [
+    "R03"
+   ],
+   "msgs": [
+    "R03 t=65.0 声部超越"
+   ],
+   "stratum": "R03"
+  },
+  {
+   "item": "E089",
+   "source": "bach",
+   "piece": "bwv187.7",
+   "k": 9,
+   "t": 9.0,
+   "rules": [
+    "R02"
+   ],
+   "msgs": [
+    "R02 t=9.0 外声部隐伏五/八度"
+   ],
+   "stratum": "R02"
+  },
+  {
+   "item": "E090",
+   "source": "fb",
+   "piece": "bwv81.7",
+   "k": 48,
+   "t": 48.0,
+   "rules": [
+    "R03/R04"
+   ],
+   "msgs": [
+    "R03/R04 t=48.0 交叉或间距过大 [76, 71, 68, 40]"
+   ],
+   "stratum": "R03/R04"
+  },
+  {
+   "item": "E091",
+   "source": "fb",
+   "piece": "bwv42.7",
+   "k": 101,
+   "t": 101.0,
+   "rules": [
+    "R08"
+   ],
+   "msgs": [
+    "R08 t=101.0 女高音不良旋律音程 -6"
+   ],
+   "stratum": "R08"
+  },
+  {
+   "item": "E092",
+   "source": "fb",
+   "piece": "bwv358",
+   "k": 6,
+   "t": 6.0,
+   "rules": [
+    "R06"
+   ],
+   "msgs": [
+    "R06 t=6.0 女高音导音未上行解决"
+   ],
+   "stratum": "R06"
+  },
+  {
+   "item": "E093",
+   "source": "fb",
+   "piece": "bwv187.7",
+   "k": 4,
+   "t": 4.0,
+   "rules": [
+    "R09"
+   ],
+   "msgs": [
+    "R09 t=4.0 导音重复"
+   ],
+   "stratum": "R09"
+  },
+  {
+   "item": "E094",
+   "source": "bach",
+   "piece": "bwv304",
+   "k": 13,
+   "t": 13.0,
+   "rules": [
+    "R02"
+   ],
+   "msgs": [
+    "R02 t=13.0 外声部隐伏五/八度"
+   ],
+   "stratum": "R02"
+  },
+  {
+   "item": "E095",
+   "source": "bach",
+   "piece": "bwv328",
+   "k": 95,
+   "t": 96.0,
+   "rules": [
+    "R01",
+    "R03"
+   ],
+   "msgs": [
+    "R01 t=96.0 中音与低音连续纯五度",
+    "R03 t=96.0 声部超越"
+   ],
+   "stratum": "R03"
+  },
+  {
+   "item": "E096",
+   "source": "bach",
+   "piece": "bwv187.7",
+   "k": 68,
+   "t": 68.0,
+   "rules": [
+    "R07",
+    "R09"
+   ],
+   "msgs": [
+    "R07 t=68.0 低音七音未级进下行解决",
+    "R09 t=68.0 和弦不完整（缺 ['3']）"
+   ],
+   "stratum": "R07"
+  },
+  {
+   "item": "E097",
+   "source": "fb",
+   "piece": "bwv127.5",
+   "k": 4,
+   "t": 4.0,
+   "rules": [
+    "R06"
+   ],
+   "msgs": [
+    "R06 t=4.0 女高音导音未上行解决"
+   ],
+   "stratum": "R06"
+  },
+  {
+   "item": "E098",
+   "source": "fb",
+   "piece": "bwv328",
+   "k": 81,
+   "t": 82.0,
+   "rules": [
+    "R09"
+   ],
+   "msgs": [
+    "R09 t=82.0 导音重复"
+   ],
+   "stratum": "R09"
+  },
+  {
+   "item": "E099",
+   "source": "bach",
+   "piece": "bwv285",
+   "k": 31,
+   "t": 31.0,
+   "rules": [
+    "R01",
+    "R03",
+    "R08"
+   ],
+   "msgs": [
+    "R01 t=31.0 次中音与低音连续纯五度",
+    "R03 t=31.0 声部超越",
+    "R08 t=31.0 低音不良旋律音程 -10"
+   ],
+   "stratum": "R01"
+  },
+  {
+   "item": "E100",
+   "source": "bach",
+   "piece": "bwv427",
+   "k": 43,
+   "t": 47.0,
+   "rules": [
+    "R09"
+   ],
+   "msgs": [
+    "R09 t=47.0 和弦不完整（缺 ['3']）"
+   ],
+   "stratum": "R09"
+  },
+  {
+   "item": "E101",
+   "source": "bach",
+   "piece": "bwv90.5",
+   "k": 37,
+   "t": 37.0,
+   "rules": [],
+   "msgs": [],
+   "stratum": "clean"
+  },
+  {
+   "item": "E102",
+   "source": "fb",
+   "piece": "bwv277",
+   "k": 15,
+   "t": 15.0,
+   "rules": [],
+   "msgs": [],
+   "stratum": "clean"
+  },
+  {
+   "item": "E103",
+   "source": "bach",
+   "piece": "bwv304",
+   "k": 43,
+   "t": 43.0,
+   "rules": [
+    "R03",
+    "R03/R04"
+   ],
+   "msgs": [
+    "R03/R04 t=43.0 交叉或间距过大 [66, 62, 66, 47]",
+    "R03 t=43.0 声部超越"
+   ],
+   "stratum": "R03"
+  },
+  {
+   "item": "E104",
+   "source": "bach",
+   "piece": "bwv245.37",
+   "k": 50,
+   "t": 50.0,
+   "rules": [
+    "R03"
+   ],
+   "msgs": [
+    "R03 t=50.0 声部超越"
+   ],
+   "stratum": "R03"
+  },
+  {
+   "item": "E105",
+   "source": "fb",
+   "piece": "bwv227.11",
+   "k": 39,
+   "t": 39.0,
+   "rules": [
+    "R08"
+   ],
+   "msgs": [
+    "R08 t=39.0 中音不良旋律音程 -6"
+   ],
+   "stratum": "R08"
+  },
+  {
+   "item": "E106",
+   "source": "fb",
+   "piece": "bwv267",
+   "k": 59,
+   "t": 59.0,
+   "rules": [
+    "R06"
+   ],
+   "msgs": [
+    "R06 t=59.0 女高音导音未上行解决"
+   ],
+   "stratum": "R06"
+  },
+  {
+   "item": "E107",
+   "source": "fb",
+   "piece": "bwv20.11",
+   "k": 6,
+   "t": 6.0,
+   "rules": [],
+   "msgs": [],
+   "stratum": "clean"
+  },
+  {
+   "item": "E108",
+   "source": "bach",
+   "piece": "bwv77.6",
+   "k": 45,
+   "t": 47.0,
+   "rules": [
+    "R03",
+    "R03/R04"
+   ],
+   "msgs": [
+    "R03/R04 t=47.0 交叉或间距过大 [69, 62, 66, 62]",
+    "R03 t=47.0 声部超越"
+   ],
+   "stratum": "R03"
+  },
+  {
+   "item": "E109",
+   "source": "bach",
+   "piece": "bwv318",
+   "k": 48,
+   "t": 48.0,
+   "rules": [
+    "R03"
+   ],
+   "msgs": [
+    "R03 t=48.0 声部超越"
+   ],
+   "stratum": "R03"
+  },
+  {
+   "item": "E110",
+   "source": "bach",
+   "piece": "bwv267",
+   "k": 13,
+   "t": 13.0,
+   "rules": [
+    "R09"
+   ],
+   "msgs": [
+    "R09 t=13.0 和弦不完整（缺 ['3']）"
+   ],
+   "stratum": "R09"
+  },
+  {
+   "item": "E111",
+   "source": "fb",
+   "piece": "bwv244.46",
+   "k": 23,
+   "t": 23.0,
+   "rules": [],
+   "msgs": [],
+   "stratum": "clean"
+  },
+  {
+   "item": "E112",
+   "source": "fb",
+   "piece": "bwv267",
+   "k": 35,
+   "t": 35.0,
+   "rules": [
+    "R08",
+    "R09"
+   ],
+   "msgs": [
+    "R08 t=35.0 低音不良旋律音程 -6",
+    "R09 t=35.0 导音重复"
+   ],
+   "stratum": "R08"
+  },
+  {
+   "item": "E113",
+   "source": "bach",
+   "piece": "bwv328",
+   "k": 132,
+   "t": 133.0,
+   "rules": [
+    "R03"
+   ],
+   "msgs": [
+    "R03 t=133.0 声部超越"
+   ],
+   "stratum": "R03"
+  },
+  {
+   "item": "E114",
+   "source": "bach",
+   "piece": "bwv90.5",
+   "k": 31,
+   "t": 31.0,
+   "rules": [
+    "R01",
+    "R03",
+    "R07"
+   ],
+   "msgs": [
+    "R01 t=31.0 中音与低音连续纯五度",
+    "R03 t=31.0 声部超越",
+    "R07 t=31.0 中音七音未级进下行解决"
+   ],
+   "stratum": "R07"
+  },
+  {
+   "item": "E115",
+   "source": "fb",
+   "piece": "bwv77.6",
+   "k": 10,
+   "t": 11.0,
+   "rules": [
+    "R07"
+   ],
+   "msgs": [
+    "R07 t=11.0 中音七音未级进下行解决"
+   ],
+   "stratum": "R07"
+  },
+  {
+   "item": "E116",
+   "source": "fb",
+   "piece": "bwv322",
+   "k": 10,
+   "t": 10.0,
+   "rules": [
+    "R03/R04"
+   ],
+   "msgs": [
+    "R03/R04 t=10.0 交叉或间距过大 [79, 74, 71, 43]"
+   ],
+   "stratum": "R03/R04"
+  },
+  {
+   "item": "E117",
+   "source": "bach",
+   "piece": "bwv127.5",
+   "k": 35,
+   "t": 35.0,
+   "rules": [
+    "R01"
+   ],
+   "msgs": [
+    "R01 t=35.0 中音与次中音连续纯五度"
+   ],
+   "stratum": "R01"
+  },
+  {
+   "item": "E118",
+   "source": "bach",
+   "piece": "bwv267",
+   "k": 2,
+   "t": 2.0,
+   "rules": [],
+   "msgs": [],
+   "stratum": "clean"
+  },
+  {
+   "item": "E119",
+   "source": "bach",
+   "piece": "bwv45.7",
+   "k": 17,
+   "t": 18.0,
+   "rules": [
+    "R01",
+    "R03"
+   ],
+   "msgs": [
+    "R01 t=18.0 次中音与低音连续纯八度",
+    "R03 t=18.0 声部超越"
+   ],
+   "stratum": "R01"
+  },
+  {
+   "item": "E120",
+   "source": "fb",
+   "piece": "bwv385",
+   "k": 2,
+   "t": 2.0,
+   "rules": [],
+   "msgs": [],
+   "stratum": "clean"
+  },
+  {
+   "item": "E121",
+   "source": "bach",
+   "piece": "bwv318",
+   "k": 3,
+   "t": 3.0,
+   "rules": [
+    "R08"
+   ],
+   "msgs": [
+    "R08 t=3.0 低音不良旋律音程 +14"
+   ],
+   "stratum": "R08"
+  },
+  {
+   "item": "E122",
+   "source": "bach",
+   "piece": "bwv259",
+   "k": 45,
+   "t": 45.0,
+   "rules": [
+    "R08"
+   ],
+   "msgs": [
+    "R08 t=45.0 次中音不良旋律音程 -6"
+   ],
+   "stratum": "R08"
+  },
+  {
+   "item": "E123",
+   "source": "bach",
+   "piece": "bwv244.46",
+   "k": 5,
+   "t": 5.0,
+   "rules": [
+    "R03",
+    "R03/R04",
+    "R08"
+   ],
+   "msgs": [
+    "R03/R04 t=5.0 交叉或间距过大 [71, 59, 64, 56]",
+    "R03 t=5.0 声部超越",
+    "R08 t=5.0 次中音不良旋律音程 +6"
+   ],
+   "stratum": "R03/R04"
+  },
+  {
+   "item": "E124",
+   "source": "bach",
+   "piece": "bwv226.2",
+   "k": 45,
+   "t": 48.0,
+   "rules": [
+    "R02"
+   ],
+   "msgs": [
+    "R02 t=48.0 外声部隐伏五/八度"
+   ],
+   "stratum": "R02"
+  },
+  {
+   "item": "E125",
+   "source": "bach",
+   "piece": "bwv277",
+   "k": 21,
+   "t": 22.0,
+   "rules": [
+    "R01",
+    "R03",
+    "R03/R04"
+   ],
+   "msgs": [
+    "R01 t=22.0 次中音与低音连续纯五度",
+    "R03/R04 t=22.0 交叉或间距过大 [67, 62, 65, 46]",
+    "R03 t=22.0 声部超越"
+   ],
+   "stratum": "R01"
+  },
+  {
+   "item": "E126",
+   "source": "fb",
+   "piece": "bwv64.2",
+   "k": 22,
+   "t": 22.0,
+   "rules": [
+    "R03/R04"
+   ],
+   "msgs": [
+    "R03/R04 t=22.0 交叉或间距过大 [76, 76, 73, 45]"
+   ],
+   "stratum": "R03/R04"
+  },
+  {
+   "item": "E127",
+   "source": "fb",
+   "piece": "bwv42.7",
+   "k": 52,
+   "t": 52.0,
+   "rules": [
+    "R08"
+   ],
+   "msgs": [
+    "R08 t=52.0 女高音不良旋律音程 +6",
+    "R08 t=52.0 中音不良旋律音程 +6"
+   ],
+   "stratum": "R08"
+  },
+  {
+   "item": "E128",
+   "source": "bach",
+   "piece": "bwv64.2",
+   "k": 32,
+   "t": 32.0,
+   "rules": [],
+   "msgs": [],
+   "stratum": "clean"
+  },
+  {
+   "item": "E129",
+   "source": "bach",
+   "piece": "bwv245.3",
+   "k": 22,
+   "t": 22.0,
+   "rules": [],
+   "msgs": [],
+   "stratum": "clean"
+  },
+  {
+   "item": "E130",
+   "source": "bach",
+   "piece": "bwv77.6",
+   "k": 6,
+   "t": 6.0,
+   "rules": [],
+   "msgs": [],
+   "stratum": "clean"
+  },
+  {
+   "item": "E131",
+   "source": "bach",
+   "piece": "bwv226.2",
+   "k": 64,
+   "t": 67.0,
+   "rules": [
+    "R06"
+   ],
+   "msgs": [
+    "R06 t=67.0 低音导音未上行解决"
+   ],
+   "stratum": "R06"
+  },
+  {
+   "item": "E132",
+   "source": "bach",
+   "piece": "bwv267",
+   "k": 62,
+   "t": 62.0,
+   "rules": [
+    "R09"
+   ],
+   "msgs": [
+    "R09 t=62.0 和弦不完整（缺 ['3']）"
+   ],
+   "stratum": "R09"
+  },
+  {
+   "item": "E133",
+   "source": "bach",
+   "piece": "bwv322",
+   "k": 49,
+   "t": 49.0,
+   "rules": [],
+   "msgs": [],
+   "stratum": "clean"
+  },
+  {
+   "item": "E134",
+   "source": "fb",
+   "piece": "bwv245.3",
+   "k": 14,
+   "t": 14.0,
+   "rules": [],
+   "msgs": [],
+   "stratum": "clean"
+  },
+  {
+   "item": "E135",
+   "source": "fb",
+   "piece": "bwv226.2",
+   "k": 44,
+   "t": 47.0,
+   "rules": [
+    "R09"
+   ],
+   "msgs": [
+    "R09 t=47.0 导音重复"
+   ],
+   "stratum": "R09"
+  },
+  {
+   "item": "E136",
+   "source": "bach",
+   "piece": "bwv90.5",
+   "k": 46,
+   "t": 46.0,
+   "rules": [
+    "R01",
+    "R03"
+   ],
+   "msgs": [
+    "R01 t=46.0 中音与低音连续纯五度",
+    "R03 t=46.0 声部超越"
+   ],
+   "stratum": "R01"
+  },
+  {
+   "item": "E137",
+   "source": "fb",
+   "piece": "bwv385",
+   "k": 15,
+   "t": 15.0,
+   "rules": [
+    "R09"
+   ],
+   "msgs": [
+    "R09 t=15.0 导音重复"
+   ],
+   "stratum": "R09"
+  },
+  {
+   "item": "E138",
+   "source": "bach",
+   "piece": "bwv127.5",
+   "k": 37,
+   "t": 37.0,
+   "rules": [],
+   "msgs": [],
+   "stratum": "clean"
+  },
+  {
+   "item": "E139",
+   "source": "bach",
+   "piece": "bwv427",
+   "k": 31,
+   "t": 34.0,
+   "rules": [
+    "R01"
+   ],
+   "msgs": [
+    "R01 t=34.0 中音与次中音连续纯五度"
+   ],
+   "stratum": "R01"
+  },
+  {
+   "item": "E140",
+   "source": "bach",
+   "piece": "bwv244.25",
+   "k": 1,
+   "t": 1.0,
+   "rules": [
+    "R03"
+   ],
+   "msgs": [
+    "R03 t=1.0 声部超越"
+   ],
+   "stratum": "R03"
+  },
+  {
+   "item": "E141",
+   "source": "bach",
+   "piece": "bwv328",
+   "k": 65,
+   "t": 66.0,
+   "rules": [
+    "R02",
+    "R09"
+   ],
+   "msgs": [
+    "R02 t=66.0 外声部隐伏五/八度",
+    "R09 t=66.0 和弦不完整（缺 ['3']）"
+   ],
+   "stratum": "R02"
+  },
+  {
+   "item": "E142",
+   "source": "bach",
+   "piece": "bwv328",
+   "k": 94,
+   "t": 95.0,
+   "rules": [
+    "R01",
+    "R03"
+   ],
+   "msgs": [
+    "R01 t=95.0 中音与低音连续纯五度",
+    "R03 t=95.0 声部超越"
+   ],
+   "stratum": "R01"
+  },
+  {
+   "item": "E143",
+   "source": "fb",
+   "piece": "bwv187.7",
+   "k": 16,
+   "t": 16.0,
+   "rules": [
+    "R09"
+   ],
+   "msgs": [
+    "R09 t=16.0 导音重复"
+   ],
+   "stratum": "R09"
+  },
+  {
+   "item": "E144",
+   "source": "bach",
+   "piece": "bwv328",
+   "k": 151,
+   "t": 152.0,
+   "rules": [
+    "R03",
+    "R03/R04"
+   ],
+   "msgs": [
+    "R03/R04 t=152.0 交叉或间距过大 [71, 59, 64, 55]",
+    "R03 t=152.0 声部超越"
+   ],
+   "stratum": "R03"
+  },
+  {
+   "item": "E145",
+   "source": "fb",
+   "piece": "bwv385",
+   "k": 26,
+   "t": 26.0,
+   "rules": [],
+   "msgs": [],
+   "stratum": "clean"
+  },
+  {
+   "item": "E146",
+   "source": "fb",
+   "piece": "bwv42.7",
+   "k": 39,
+   "t": 39.0,
+   "rules": [
+    "R06"
+   ],
+   "msgs": [
+    "R06 t=39.0 女高音导音未上行解决"
+   ],
+   "stratum": "R06"
+  },
+  {
+   "item": "E147",
+   "source": "bach",
+   "piece": "bwv285",
+   "k": 35,
+   "t": 35.0,
+   "rules": [
+    "R01"
+   ],
+   "msgs": [
+    "R01 t=35.0 女高音与次中音连续纯八度"
+   ],
+   "stratum": "R01"
+  },
+  {
+   "item": "E148",
+   "source": "fb",
+   "piece": "bwv328",
+   "k": 168,
+   "t": 169.0,
+   "rules": [
+    "R07"
+   ],
+   "msgs": [
+    "R07 t=169.0 中音七音未级进下行解决"
+   ],
+   "stratum": "R07"
+  },
+  {
+   "item": "E149",
+   "source": "fb",
+   "piece": "bwv304",
+   "k": 28,
+   "t": 28.0,
+   "rules": [],
+   "msgs": [],
+   "stratum": "clean"
+  },
+  {
+   "item": "E150",
+   "source": "fb",
+   "piece": "bwv304",
+   "k": 14,
+   "t": 14.0,
+   "rules": [
+    "R06"
+   ],
+   "msgs": [
+    "R06 t=14.0 女高音导音未上行解决"
+   ],
+   "stratum": "R06"
+  },
+  {
+   "item": "E151",
+   "source": "fb",
+   "piece": "bwv245.37",
+   "k": 26,
+   "t": 26.0,
+   "rules": [
+    "R03/R04"
+   ],
+   "msgs": [
+    "R03/R04 t=26.0 交叉或间距过大 [76, 73, 70, 43]"
+   ],
+   "stratum": "R03/R04"
+  },
+  {
+   "item": "E152",
+   "source": "fb",
+   "piece": "bwv328",
+   "k": 61,
+   "t": 62.0,
+   "rules": [],
+   "msgs": [],
+   "stratum": "clean"
+  },
+  {
+   "item": "E153",
+   "source": "fb",
+   "piece": "bwv328",
+   "k": 48,
+   "t": 49.0,
+   "rules": [
+    "R06"
+   ],
+   "msgs": [
+    "R06 t=49.0 女高音导音未上行解决"
+   ],
+   "stratum": "R06"
+  },
+  {
+   "item": "E154",
+   "source": "bach",
+   "piece": "bwv304",
+   "k": 21,
+   "t": 21.0,
+   "rules": [],
+   "msgs": [],
+   "stratum": "clean"
+  },
+  {
+   "item": "E155",
+   "source": "bach",
+   "piece": "bwv244.25",
+   "k": 45,
+   "t": 45.0,
+   "rules": [
+    "R03/R04",
+    "R08"
+   ],
+   "msgs": [
+    "R03/R04 t=45.0 交叉或间距过大 [73, 71, 56, 53]",
+    "R08 t=45.0 次中音不良旋律音程 -6"
+   ],
+   "stratum": "R08"
+  },
+  {
+   "item": "E156",
+   "source": "bach",
+   "piece": "bwv267",
+   "k": 35,
+   "t": 35.0,
+   "rules": [
+    "R03",
+    "R08"
+   ],
+   "msgs": [
+    "R03 t=35.0 声部超越",
+    "R08 t=35.0 低音不良旋律音程 -6"
+   ],
+   "stratum": "R08"
+  },
+  {
+   "item": "E157",
+   "source": "fb",
+   "piece": "bwv62.6",
+   "k": 21,
+   "t": 21.0,
+   "rules": [],
+   "msgs": [],
+   "stratum": "clean"
+  },
+  {
+   "item": "E158",
+   "source": "fb",
+   "piece": "bwv81.7",
+   "k": 14,
+   "t": 14.0,
+   "rules": [],
+   "msgs": [],
+   "stratum": "clean"
+  },
+  {
+   "item": "E159",
+   "source": "bach",
+   "piece": "bwv385",
+   "k": 18,
+   "t": 18.0,
+   "rules": [
+    "R03"
+   ],
+   "msgs": [
+    "R03 t=18.0 声部超越"
+   ],
+   "stratum": "R03"
+  },
+  {
+   "item": "E160",
+   "source": "bach",
+   "piece": "bwv42.7",
+   "k": 85,
+   "t": 85.0,
+   "rules": [],
+   "msgs": [],
+   "stratum": "clean"
+  },
+  {
+   "item": "E161",
+   "source": "bach",
+   "piece": "bwv299",
+   "k": 27,
+   "t": 27.0,
+   "rules": [
+    "R07"
+   ],
+   "msgs": [
+    "R07 t=27.0 低音七音未级进下行解决"
+   ],
+   "stratum": "R07"
+  },
+  {
+   "item": "E162",
+   "source": "fb",
+   "piece": "bwv151.5",
+   "k": 12,
+   "t": 12.0,
+   "rules": [],
+   "msgs": [],
+   "stratum": "clean"
+  },
+  {
+   "item": "E163",
+   "source": "fb",
+   "piece": "bwv299",
+   "k": 28,
+   "t": 28.0,
+   "rules": [
+    "R07"
+   ],
+   "msgs": [
+    "R07 t=28.0 低音七音未级进下行解决"
+   ],
+   "stratum": "R07"
+  },
+  {
+   "item": "E164",
+   "source": "bach",
+   "piece": "bwv309",
+   "k": 9,
+   "t": 9.0,
+   "rules": [
+    "R09"
+   ],
+   "msgs": [
+    "R09 t=9.0 和弦不完整（缺 ['3']）"
+   ],
+   "stratum": "R09"
+  },
+  {
+   "item": "E165",
+   "source": "fb",
+   "piece": "bwv20.11",
+   "k": 27,
+   "t": 27.0,
+   "rules": [
+    "R08"
+   ],
+   "msgs": [
+    "R08 t=27.0 次中音不良旋律音程 +6"
+   ],
+   "stratum": "R08"
+  },
+  {
+   "item": "E166",
+   "source": "fb",
+   "piece": "bwv328",
+   "k": 28,
+   "t": 29.0,
+   "rules": [
+    "R06"
+   ],
+   "msgs": [
+    "R06 t=29.0 女高音导音未上行解决"
+   ],
+   "stratum": "R06"
+  },
+  {
+   "item": "E167",
+   "source": "bach",
+   "piece": "bwv245.3",
+   "k": 40,
+   "t": 40.0,
+   "rules": [],
+   "msgs": [],
+   "stratum": "clean"
+  },
+  {
+   "item": "E168",
+   "source": "bach",
+   "piece": "bwv245.3",
+   "k": 25,
+   "t": 25.0,
+   "rules": [],
+   "msgs": [],
+   "stratum": "clean"
+  },
+  {
+   "item": "E169",
+   "source": "bach",
+   "piece": "bwv277",
+   "k": 13,
+   "t": 13.0,
+   "rules": [
+    "R07"
+   ],
+   "msgs": [
+    "R07 t=13.0 低音七音未级进下行解决"
+   ],
+   "stratum": "R07"
+  },
+  {
+   "item": "E170",
+   "source": "bach",
+   "piece": "bwv90.5",
+   "k": 15,
+   "t": 15.0,
+   "rules": [
+    "R08"
+   ],
+   "msgs": [
+    "R08 t=15.0 次中音不良旋律音程 -6"
+   ],
+   "stratum": "R08"
+  },
+  {
+   "item": "E171",
+   "source": "fb",
+   "piece": "bwv127.5",
+   "k": 17,
+   "t": 17.0,
+   "rules": [],
+   "msgs": [],
+   "stratum": "clean"
+  },
+  {
+   "item": "E172",
+   "source": "bach",
+   "piece": "bwv245.37",
+   "k": 30,
+   "t": 30.0,
+   "rules": [
+    "R03"
+   ],
+   "msgs": [
+    "R03 t=30.0 声部超越"
+   ],
+   "stratum": "R03"
+  },
+  {
+   "item": "E173",
+   "source": "fb",
+   "piece": "bwv285",
+   "k": 3,
+   "t": 3.0,
+   "rules": [],
+   "msgs": [],
+   "stratum": "clean"
+  },
+  {
+   "item": "E174",
+   "source": "fb",
+   "piece": "bwv268",
+   "k": 31,
+   "t": 31.0,
+   "rules": [],
+   "msgs": [],
+   "stratum": "clean"
+  },
+  {
+   "item": "E175",
+   "source": "fb",
+   "piece": "bwv151.5",
+   "k": 3,
+   "t": 3.0,
+   "rules": [
+    "R06"
+   ],
+   "msgs": [
+    "R06 t=3.0 女高音导音未上行解决"
+   ],
+   "stratum": "R06"
+  },
+  {
+   "item": "E176",
+   "source": "bach",
+   "piece": "bwv226.2",
+   "k": 74,
+   "t": 78.0,
+   "rules": [],
+   "msgs": [],
+   "stratum": "clean"
+  },
+  {
+   "item": "E177",
+   "source": "fb",
+   "piece": "bwv407",
+   "k": 72,
+   "t": 72.0,
+   "rules": [
+    "R07",
+    "R08"
+   ],
+   "msgs": [
+    "R08 t=72.0 女高音不良旋律音程 +6",
+    "R07 t=72.0 低音七音未级进下行解决"
+   ],
+   "stratum": "R08"
+  },
+  {
+   "item": "E178",
+   "source": "bach",
+   "piece": "bwv244.46",
+   "k": 23,
+   "t": 23.0,
+   "rules": [],
+   "msgs": [],
+   "stratum": "clean"
+  },
+  {
+   "item": "E179",
+   "source": "bach",
+   "piece": "bwv427",
+   "k": 24,
+   "t": 27.0,
+   "rules": [
+    "R01"
+   ],
+   "msgs": [
+    "R01 t=27.0 中音与次中音连续纯五度"
+   ],
+   "stratum": "R01"
+  },
+  {
+   "item": "E180",
+   "source": "fb",
+   "piece": "bwv227.11",
+   "k": 18,
+   "t": 18.0,
+   "rules": [
+    "R09"
+   ],
+   "msgs": [
+    "R09 t=18.0 导音重复"
+   ],
+   "stratum": "R09"
+  },
+  {
+   "item": "E181",
+   "source": "fb",
+   "piece": "bwv328",
+   "k": 70,
+   "t": 71.0,
+   "rules": [
+    "R07"
+   ],
+   "msgs": [
+    "R07 t=71.0 低音七音未级进下行解决"
+   ],
+   "stratum": "R07"
+  },
+  {
+   "item": "E182",
+   "source": "fb",
+   "piece": "bwv227.11",
+   "k": 9,
+   "t": 9.0,
+   "rules": [
+    "R08"
+   ],
+   "msgs": [
+    "R08 t=9.0 女高音不良旋律音程 +6"
+   ],
+   "stratum": "R08"
+  },
+  {
+   "item": "E183",
+   "source": "bach",
+   "piece": "bwv127.5",
+   "k": 4,
+   "t": 4.0,
+   "rules": [
+    "R06"
+   ],
+   "msgs": [
+    "R06 t=4.0 女高音导音未上行解决"
+   ],
+   "stratum": "R06"
+  },
+  {
+   "item": "E184",
+   "source": "bach",
+   "piece": "bwv226.2",
+   "k": 72,
+   "t": 76.0,
+   "rules": [
+    "R03",
+    "R03/R04"
+   ],
+   "msgs": [
+    "R03/R04 t=76.0 交叉或间距过大 [77, 62, 58, 62]",
+    "R03 t=76.0 声部超越"
+   ],
+   "stratum": "R03/R04"
+  },
+  {
+   "item": "E185",
+   "source": "bach",
+   "piece": "bwv309",
+   "k": 45,
+   "t": 45.0,
+   "rules": [],
+   "msgs": [],
+   "stratum": "clean"
+  },
+  {
+   "item": "E186",
+   "source": "fb",
+   "piece": "bwv328",
+   "k": 166,
+   "t": 167.0,
+   "rules": [],
+   "msgs": [],
+   "stratum": "clean"
+  },
+  {
+   "item": "E187",
+   "source": "bach",
+   "piece": "bwv244.25",
+   "k": 23,
+   "t": 23.0,
+   "rules": [],
+   "msgs": [],
+   "stratum": "clean"
+  },
+  {
+   "item": "E188",
+   "source": "fb",
+   "piece": "bwv227.11",
+   "k": 40,
+   "t": 40.0,
+   "rules": [],
+   "msgs": [],
+   "stratum": "clean"
+  },
+  {
+   "item": "E189",
+   "source": "bach",
+   "piece": "bwv42.7",
+   "k": 11,
+   "t": 11.0,
+   "rules": [
+    "R07"
+   ],
+   "msgs": [
+    "R07 t=11.0 低音七音未级进下行解决"
+   ],
+   "stratum": "R07"
+  },
+  {
+   "item": "E190",
+   "source": "bach",
+   "piece": "bwv42.7",
+   "k": 54,
+   "t": 54.0,
+   "rules": [],
+   "msgs": [],
+   "stratum": "clean"
+  },
+  {
+   "item": "E191",
+   "source": "bach",
+   "piece": "bwv407",
+   "k": 9,
+   "t": 9.0,
+   "rules": [
+    "R07"
+   ],
+   "msgs": [
+    "R07 t=9.0 次中音七音未级进下行解决"
+   ],
+   "stratum": "R07"
+  },
+  {
+   "item": "E192",
+   "source": "fb",
+   "piece": "bwv244.25",
+   "k": 27,
+   "t": 27.0,
+   "rules": [
+    "R06"
+   ],
+   "msgs": [
+    "R06 t=27.0 女高音导音未上行解决"
+   ],
+   "stratum": "R06"
+  },
+  {
+   "item": "E193",
+   "source": "bach",
+   "piece": "bwv151.5",
+   "k": 19,
+   "t": 20.0,
+   "rules": [
+    "R02"
+   ],
+   "msgs": [
+    "R02 t=20.0 外声部隐伏五/八度"
+   ],
+   "stratum": "R02"
+  },
+  {
+   "item": "E194",
+   "source": "bach",
+   "piece": "bwv268",
+   "k": 14,
+   "t": 14.0,
+   "rules": [
+    "R01",
+    "R07",
+    "R09"
+   ],
+   "msgs": [
+    "R01 t=14.0 次中音与低音连续纯五度",
+    "R07 t=14.0 中音七音未级进下行解决",
+    "R09 t=14.0 和弦不完整（缺 ['3']）"
+   ],
+   "stratum": "R01"
+  },
+  {
+   "item": "E195",
+   "source": "bach",
+   "piece": "bwv268",
+   "k": 13,
+   "t": 13.0,
+   "rules": [
+    "R01",
+    "R09"
+   ],
+   "msgs": [
+    "R01 t=13.0 女高音与低音连续纯五度",
+    "R01 t=13.5 次中音与低音连续纯五度",
+    "R09 t=13.0 和弦不完整（缺 ['3']）"
+   ],
+   "stratum": "R01"
+  }
+ ]
+}

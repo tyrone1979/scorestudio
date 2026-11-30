@@ -1,0 +1,11 @@
+{
+  "command": "/tempo 72 /compose-grammar 四重奏 downbeat seed=composer-llm-v7 composer=on",
+  "wav": "runs/composer_llm_v7/llm_composer.wav",
+  "tempo": 72,
+  "bars": 32,
+  "seconds": 107.667,
+  "ok": null,
+  "rounds": [],
+  "phrase_degree": null,
+  "phrase_notes": 0
+}

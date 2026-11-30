@@ -1,0 +1,447 @@
+{
+  "nonce": "layers-1",
+  "digest": "3777f0e0709b6beb8af7e3ee45300c699be9cd5079021cfd2b67b0248e349551",
+  "source_tension": [
+    0.0,
+    0.1,
+    0.1,
+    0.0,
+    0.0,
+    0.44999999999999996,
+    0.0,
+    0.1,
+    0.1,
+    0.44999999999999996,
+    0.0,
+    0.7999999999999999,
+    0.0,
+    0.44999999999999996,
+    0.0,
+    0.1,
+    0.1,
+    0.1,
+    0.0,
+    0.44999999999999996,
+    0.1,
+    0.7999999999999999,
+    0.55,
+    0.1,
+    0.0,
+    0.1,
+    0.8999999999999999,
+    0.0,
+    0.1,
+    0.1,
+    0.44999999999999996,
+    0.1,
+    0.30000000000000004,
+    0.0
+  ],
+  "transformed_tension": [
+    0.0,
+    0.10069171802704269,
+    0.18687086866292643,
+    0.2464278376487492,
+    0.2716610422653969,
+    0.2814217045702616,
+    0.29014369557781844,
+    0.2758770287849799,
+    0.251782467633608,
+    0.23264805273133457,
+    0.1472231452768327,
+    0.07025367462293183,
+    0.028949326796844838,
+    0.023310101798571653,
+    0.07177848751394285,
+    0.23656507632925933,
+    0.4063118113936745,
+    0.5662306520995563,
+    0.7031608350050427,
+    0.6890523466132218,
+    0.5594713159096181,
+    0.3955665208368392,
+    0.20503954411399883,
+    8.08266887437253e-17
+  ],
+  "harmony": [
+    0,
+    2,
+    5,
+    3,
+    0,
+    2,
+    5,
+    3,
+    0,
+    3,
+    0,
+    3,
+    0,
+    2,
+    5,
+    3,
+    1,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    0
+  ],
+  "voicings": [
+    [
+      64,
+      67,
+      72,
+      76
+    ],
+    [
+      64,
+      67,
+      71,
+      76
+    ],
+    [
+      64,
+      69,
+      72,
+      76
+    ],
+    [
+      65,
+      69,
+      72,
+      77
+    ],
+    [
+      64,
+      67,
+      72,
+      76
+    ],
+    [
+      64,
+      67,
+      71,
+      76
+    ],
+    [
+      64,
+      69,
+      72,
+      76
+    ],
+    [
+      65,
+      69,
+      72,
+      77
+    ],
+    [
+      64,
+      67,
+      72,
+      76
+    ],
+    [
+      65,
+      69,
+      72,
+      77
+    ],
+    [
+      64,
+      67,
+      72,
+      76
+    ],
+    [
+      65,
+      69,
+      72,
+      77
+    ],
+    [
+      64,
+      67,
+      72,
+      76
+    ],
+    [
+      64,
+      67,
+      71,
+      76
+    ],
+    [
+      64,
+      69,
+      72,
+      76
+    ],
+    [
+      65,
+      69,
+      72,
+      77
+    ],
+    [
+      65,
+      69,
+      74,
+      77
+    ],
+    [
+      67,
+      71,
+      74,
+      79
+    ],
+    [
+      64,
+      69,
+      72,
+      76
+    ],
+    [
+      62,
+      67,
+      71,
+      74
+    ],
+    [
+      64,
+      69,
+      72,
+      76
+    ],
+    [
+      65,
+      69,
+      72,
+      77
+    ],
+    [
+      67,
+      71,
+      74,
+      79
+    ],
+    [
+      67,
+      72,
+      76,
+      79
+    ]
+  ],
+  "phrase_figure_ids": [
+    2,
+    0,
+    0,
+    0,
+    2,
+    2
+  ],
+  "phrase_rhythm_ids": [
+    0,
+    0,
+    1,
+    1,
+    0,
+    0
+  ],
+  "checks": [
+    {
+      "bar": 1,
+      "duration_ok": true,
+      "hands_separated": true,
+      "right_hand_chord_tones": true
+    },
+    {
+      "bar": 2,
+      "duration_ok": true,
+      "hands_separated": true,
+      "right_hand_chord_tones": true
+    },
+    {
+      "bar": 3,
+      "duration_ok": true,
+      "hands_separated": true,
+      "right_hand_chord_tones": true
+    },
+    {
+      "bar": 4,
+      "duration_ok": true,
+      "hands_separated": true,
+      "right_hand_chord_tones": true
+    },
+    {
+      "bar": 5,
+      "duration_ok": true,
+      "hands_separated": true,
+      "right_hand_chord_tones": true
+    },
+    {
+      "bar": 6,
+      "duration_ok": true,
+      "hands_separated": true,
+      "right_hand_chord_tones": true
+    },
+    {
+      "bar": 7,
+      "duration_ok": true,
+      "hands_separated": true,
+      "right_hand_chord_tones": true
+    },
+    {
+      "bar": 8,
+      "duration_ok": true,
+      "hands_separated": true,
+      "right_hand_chord_tones": true
+    },
+    {
+      "bar": 9,
+      "duration_ok": true,
+      "hands_separated": true,
+      "right_hand_chord_tones": true
+    },
+    {
+      "bar": 10,
+      "duration_ok": true,
+      "hands_separated": true,
+      "right_hand_chord_tones": true
+    },
+    {
+      "bar": 11,
+      "duration_ok": true,
+      "hands_separated": true,
+      "right_hand_chord_tones": true
+    },
+    {
+      "bar": 12,
+      "duration_ok": true,
+      "hands_separated": true,
+      "right_hand_chord_tones": true
+    },
+    {
+      "bar": 13,
+      "duration_ok": true,
+      "hands_separated": true,
+      "right_hand_chord_tones": true
+    },
+    {
+      "bar": 14,
+      "duration_ok": true,
+      "hands_separated": true,
+      "right_hand_chord_tones": true
+    },
+    {
+      "bar": 15,
+      "duration_ok": true,
+      "hands_separated": true,
+      "right_hand_chord_tones": true
+    },
+    {
+      "bar": 16,
+      "duration_ok": true,
+      "hands_separated": true,
+      "right_hand_chord_tones": true
+    },
+    {
+      "bar": 17,
+      "duration_ok": true,
+      "hands_separated": true,
+      "right_hand_chord_tones": true
+    },
+    {
+      "bar": 18,
+      "duration_ok": true,
+      "hands_separated": true,
+      "right_hand_chord_tones": true
+    },
+    {
+      "bar": 19,
+      "duration_ok": true,
+      "hands_separated": true,
+      "right_hand_chord_tones": true
+    },
+    {
+      "bar": 20,
+      "duration_ok": true,
+      "hands_separated": true,
+      "right_hand_chord_tones": true
+    },
+    {
+      "bar": 21,
+      "duration_ok": true,
+      "hands_separated": true,
+      "right_hand_chord_tones": true
+    },
+    {
+      "bar": 22,
+      "duration_ok": true,
+      "hands_separated": true,
+      "right_hand_chord_tones": true
+    },
+    {
+      "bar": 23,
+      "duration_ok": true,
+      "hands_separated": true,
+      "right_hand_chord_tones": true
+    },
+    {
+      "bar": 24,
+      "duration_ok": true,
+      "hands_separated": true,
+      "right_hand_chord_tones": true
+    }
+  ],
+  "scope": "Handwritten four-layer resynthesis prototype, not learned; not an originality proof. Counterpoint and perceptual quality not guaranteed.",
+  "overlap": {
+    "longest_transposed": {
+      "longest_notes": 0,
+      "matches": []
+    },
+    "windows": [
+      {
+        "n": 4,
+        "eligible_generated_windows": 136,
+        "exact": 0,
+        "transposed": 0
+      },
+      {
+        "n": 6,
+        "eligible_generated_windows": 134,
+        "exact": 0,
+        "transposed": 0
+      },
+      {
+        "n": 8,
+        "eligible_generated_windows": 132,
+        "exact": 0,
+        "transposed": 0
+      },
+      {
+        "n": 12,
+        "eligible_generated_windows": 128,
+        "exact": 0,
+        "transposed": 0
+      }
+    ]
+  },
+  "audio": {
+    "bach_bwv846": {
+      "seconds": 108.368,
+      "sample_rate": 44100,
+      "peak": 0.89996,
+      "rms": 0.1434
+    },
+    "layered_transformed": {
+      "seconds": 57.842,
+      "sample_rate": 44100,
+      "peak": 0.88248,
+      "rms": 0.10847
+    }
+  }
+}

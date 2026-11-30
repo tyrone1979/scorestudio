@@ -1,0 +1,21 @@
+{
+  "command": "/key G /tempo 96 /compose-grammar strings allegro 32 downbeat seed=composer-quartet-v1 composer=on",
+  "sketch_source": "deterministic",
+  "fallback": null,
+  "enabled": true,
+  "ok": true,
+  "rounds": 1,
+  "return_similarity": 1.0,
+  "onset_jaccard": 0.0059,
+  "vn2_repeat": 0.7742,
+  "cello_repeat": 0.0,
+  "grammar_violations": [],
+  "score_spec_notes": [
+    {
+      "level": "CRITICAL",
+      "message": "所有声部均缺少 dynamics 力度记号——必须为每个声部按段落写出 [[小节, 力度]] 阶梯（如 [[1,\"pp\"],[5,\"mf\"],[13,\"ff\"],[19,\"p\"]]），与段落情绪对应，否则播放没有强弱变化"
+    }
+  ],
+  "form": "AA2ArCoda",
+  "form_rule": "作曲草图（A(引入/original) → A2(递进变体/sequence←A) → Ar(引用/original←A) → Coda(尾声/original)）"
+}

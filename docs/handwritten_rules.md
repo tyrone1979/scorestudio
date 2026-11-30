@@ -43,6 +43,8 @@ same chord, voices exchange
 bass moves by an octave
 ```
 
+The exchange licence applies only when the soprano and the bass swap pitch classes inside one chord (same root and quality). Staying in that chord, without the swap, is still a hidden fifth or octave. A bass move of an octave is the other licence: the bass pitch class stays the same and the bass pitch itself moves.
+
 R03, under `all:`
 
 ```

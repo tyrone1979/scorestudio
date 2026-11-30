@@ -1,0 +1,6 @@
+/key G /tempo 96 /compose-grammar strings allegro 32 downbeat seed=composer-llm-v1 composer=on
+按学到的古典弦乐四重奏语法作曲（快板乐章（4/4），作曲草图 + 语法实现，1 轮）· 快板乐章（4/4）（古典弦乐四重奏语法） · 强拍起 · 32 小节 · 曲式 ABCD（作曲草图（A(引入/original) → B(递进变体/transpose←A) → C(引用/original←A) → D(尾声/diminish←A)））· seed=composer-llm-v1 · 硬规则违例 0
+第1段 A 第1–8小节 [C005 I → V]：Bm Am | G D7 | G | G | G | G | Am G | D
+第2段 B（变形 transpose 自 A（已实现）） 第9–16小节 [C007 I → iii]：G D | G | D D7 | C F#dim | C Bm | D | G | G Bm
+第3段 C（引用第 1 段（A）） 第17–24小节 [C005 I → V]：Bm Am | G D7 | G | G | G | G | Am G | D
+第4段 D（变形 diminish 自 A（已放宽）） 第25–32小节 [C001 V7 → I]：G D7 | G D7 | G Am | Em D7 | G D7 | D7 G | D D7 | G

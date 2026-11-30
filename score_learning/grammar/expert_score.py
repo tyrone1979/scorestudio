@@ -91,7 +91,8 @@ def read_checker_sheets(paths: Optional[List[str]] = None) -> Dict[str, Dict[str
     out = {}
     for p in paths:
         rater = os.path.splitext(os.path.basename(p))[0].split('标注人')[-1]
-        ws = load_workbook(p, data_only=True)['标注表']
+        wb = load_workbook(p, data_only=True)
+        ws = wb['标注表'] if '标注表' in wb.sheetnames else wb['评审表']
         rows = {}
         for r in ws.iter_rows(min_row=2, values_only=True):
             if not r or not r[0]:
@@ -144,11 +145,34 @@ def score_checker(key: Dict[str, Any], sheets: Dict[str, Dict[str, Dict[str, str
         fn_hat = (miss or 0.0) * clean_pop
         label_j = sum(c['label_judged'] for c in strata.values())
         label_ok = sum(c['label_ok'] for c in strata.values())
+        flagged = [per[s] for s in per if s != 'clean']
+        tp = sum(c['judged_violation'] for c in flagged)
+        flagged_n = sum(c['n'] for c in flagged)
+        type_hit = sum(c['type_match'] for c in flagged)
+        clean = per.get('clean', {})
+        fn = clean.get('judged_violation', 0)
+        tn = clean.get('n', 0) - fn
+        fp = flagged_n - tp
+        blo, bhi = wilson(tp, flagged_n)
+        rlo, rhi = wilson(type_hit, flagged_n)
         res['per_rater'][rater] = {
             'per_stratum': per,
             'precision_weighted': round(tp_hat / flagged_pop, 4) if flagged_pop else None,
+            'precision_weighted_note': 'overlaps rule membership; not the reported figure',
             'miss_rate_unflagged': miss,
             'recall_estimated': round(tp_hat / (tp_hat + fn_hat), 4) if tp_hat + fn_hat else None,
+            'beat_level': {
+                'flagged_agreed_error': tp, 'flagged_judged_clean': fp,
+                'unflagged_judged_error': fn, 'unflagged_judged_clean': tn,
+                'precision': round(tp / flagged_n, 4) if flagged_n else None,
+                'precision_ci95': [blo, bhi],
+                'sample_recall': round(tp / (tp + fn), 4) if tp + fn else None,
+            },
+            'rule_level': {
+                'type_agrees_with_stratum': type_hit, 'flagged': flagged_n,
+                'agreement': round(type_hit / flagged_n, 4) if flagged_n else None,
+                'agreement_ci95': [rlo, rhi],
+            },
             'chord_label_correct': round(label_ok / label_j, 4) if label_j else None,
             'chord_label_judged': label_j,
         }
@@ -159,9 +183,11 @@ def score_checker(key: Dict[str, Any], sheets: Dict[str, Dict[str, Dict[str, str
         vb = [sheets[rb].get(i, {}).get('verdict', '') for i in ids]
         bin_a = [x if x in ('有错', '无错') else '' for x in va]
         bin_b = [x if x in ('有错', '无错') else '' for x in vb]
+        both = [(x, y) for x, y in zip(va, vb) if x and y]
         res['kappa'] = {'raters': [ra, rb], 'three_way': cohen_kappa(va, vb),
                         'binary': cohen_kappa(bin_a, bin_b),
-                        'n_both_binary': sum(1 for x, y in zip(bin_a, bin_b) if x and y)}
+                        'n_both_binary': sum(1 for x, y in zip(bin_a, bin_b) if x and y),
+                        'contingency': dict(Counter(f'{x}|{y}' for x, y in both))}
     return res
 
 

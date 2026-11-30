@@ -1,0 +1,302 @@
+{
+  "digest": "d319ef765425308a82d97b4a528b13efde0efd5f9fd8090df0d6ba75e7b49b12",
+  "source_tension": [
+    0.2,
+    0.85,
+    1.0,
+    0.4,
+    0.75,
+    0.85,
+    0.2,
+    0.85,
+    1.0,
+    0.4,
+    0.75,
+    0.75,
+    1.0,
+    0.85,
+    0.75,
+    0.85,
+    0.65,
+    0.85,
+    1.0,
+    1.0,
+    0.75,
+    0.75,
+    0.4,
+    0.4,
+    1.0,
+    0.85,
+    0.75,
+    0.85,
+    0.65,
+    0.85,
+    1.0,
+    1.0,
+    0.75,
+    0.75,
+    0.4,
+    0.4
+  ],
+  "target_tension": [
+    0.13,
+    0.30949606585312966,
+    0.4744795643151004,
+    0.6128408811270101,
+    0.7168784335697448,
+    0.7421825741354792,
+    0.6715567390560796,
+    0.5779422461762846,
+    0.4744998589379564,
+    0.37601761794872657,
+    0.3077666235377028,
+    0.2721015007098888,
+    0.2721015007098884,
+    0.307766623537702,
+    0.3703654440356821,
+    0.44058681545969475,
+    0.515768333132806,
+    0.5811219564473838,
+    0.6234869219615664,
+    0.6207914770480061,
+    0.5732756637357062,
+    0.49143608605423117,
+    0.38297432672269494,
+    0.26000000000000006
+  ],
+  "harmony": [
+    0,
+    2,
+    3,
+    1,
+    6,
+    5,
+    1,
+    4,
+    5,
+    3,
+    0,
+    2,
+    3,
+    0,
+    2,
+    5,
+    4,
+    5,
+    1,
+    4,
+    5,
+    3,
+    4,
+    0
+  ],
+  "gesture": [
+    0,
+    2,
+    1,
+    0,
+    -1,
+    0,
+    1,
+    0
+  ],
+  "rhythm": [
+    1.0,
+    1.0,
+    1.5,
+    0.5
+  ],
+  "checks": [
+    {
+      "bar": 1,
+      "complete": true,
+      "ordered": true,
+      "chord_tones": true
+    },
+    {
+      "bar": 2,
+      "complete": true,
+      "ordered": true,
+      "chord_tones": true
+    },
+    {
+      "bar": 3,
+      "complete": true,
+      "ordered": true,
+      "chord_tones": true
+    },
+    {
+      "bar": 4,
+      "complete": true,
+      "ordered": true,
+      "chord_tones": true
+    },
+    {
+      "bar": 5,
+      "complete": true,
+      "ordered": true,
+      "chord_tones": true
+    },
+    {
+      "bar": 6,
+      "complete": true,
+      "ordered": true,
+      "chord_tones": true
+    },
+    {
+      "bar": 7,
+      "complete": true,
+      "ordered": true,
+      "chord_tones": true
+    },
+    {
+      "bar": 8,
+      "complete": true,
+      "ordered": true,
+      "chord_tones": true
+    },
+    {
+      "bar": 9,
+      "complete": true,
+      "ordered": true,
+      "chord_tones": true
+    },
+    {
+      "bar": 10,
+      "complete": true,
+      "ordered": true,
+      "chord_tones": true
+    },
+    {
+      "bar": 11,
+      "complete": true,
+      "ordered": true,
+      "chord_tones": true
+    },
+    {
+      "bar": 12,
+      "complete": true,
+      "ordered": true,
+      "chord_tones": true
+    },
+    {
+      "bar": 13,
+      "complete": true,
+      "ordered": true,
+      "chord_tones": true
+    },
+    {
+      "bar": 14,
+      "complete": true,
+      "ordered": true,
+      "chord_tones": true
+    },
+    {
+      "bar": 15,
+      "complete": true,
+      "ordered": true,
+      "chord_tones": true
+    },
+    {
+      "bar": 16,
+      "complete": true,
+      "ordered": true,
+      "chord_tones": true
+    },
+    {
+      "bar": 17,
+      "complete": true,
+      "ordered": true,
+      "chord_tones": true
+    },
+    {
+      "bar": 18,
+      "complete": true,
+      "ordered": true,
+      "chord_tones": true
+    },
+    {
+      "bar": 19,
+      "complete": true,
+      "ordered": true,
+      "chord_tones": true
+    },
+    {
+      "bar": 20,
+      "complete": true,
+      "ordered": true,
+      "chord_tones": true
+    },
+    {
+      "bar": 21,
+      "complete": true,
+      "ordered": true,
+      "chord_tones": true
+    },
+    {
+      "bar": 22,
+      "complete": true,
+      "ordered": true,
+      "chord_tones": true
+    },
+    {
+      "bar": 23,
+      "complete": true,
+      "ordered": true,
+      "chord_tones": true
+    },
+    {
+      "bar": 24,
+      "complete": true,
+      "ordered": true,
+      "chord_tones": true
+    }
+  ],
+  "scope": "Rule-based four-layer study after BWV 1068; not a learned model or originality proof; counterpoint not fully checked.",
+  "overlap": {
+    "longest": {
+      "longest_notes": 0,
+      "matches": []
+    },
+    "windows": [
+      {
+        "n": 4,
+        "eligible_generated_windows": 19,
+        "exact": 0,
+        "transposed": 0
+      },
+      {
+        "n": 6,
+        "eligible_generated_windows": 45,
+        "exact": 0,
+        "transposed": 0
+      },
+      {
+        "n": 8,
+        "eligible_generated_windows": 59,
+        "exact": 0,
+        "transposed": 0
+      },
+      {
+        "n": 12,
+        "eligible_generated_windows": 73,
+        "exact": 0,
+        "transposed": 0
+      }
+    ]
+  },
+  "audio": {
+    "bach_bwv1068_air": {
+      "seconds": 145.0,
+      "sample_rate": 44100,
+      "peak": 0.89996,
+      "rms": 0.16306
+    },
+    "layered_air": {
+      "seconds": 97.0,
+      "sample_rate": 44100,
+      "peak": 0.85458,
+      "rms": 0.17715
+    }
+  }
+}

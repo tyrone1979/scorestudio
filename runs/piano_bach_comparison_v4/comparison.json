@@ -1,0 +1,247 @@
+{
+  "generated_by_command": "/key C /tempo 84 /compose-grammar sonata allegro 32 downbeat seed=piano-core-v4 memory=on",
+  "reference": "J. S. Bach, BWV 846 Prelude in C major",
+  "comparison_scope": "right-hand/top-line symbolic attacks; same piano, BPM and gain rule",
+  "generated": {
+    "attacks": 212,
+    "duration_quarter_notes": 128.0,
+    "attacks_per_quarter": 1.656,
+    "interval_entropy_bits": 3.7004,
+    "rhythm_entropy_bits": 1.6428,
+    "motif_repetition": {
+      "4": {
+        "windows": 209,
+        "repeated_windows": 25,
+        "coverage": 0.1196,
+        "most_frequent": 3
+      },
+      "6": {
+        "windows": 207,
+        "repeated_windows": 11,
+        "coverage": 0.0531,
+        "most_frequent": 3
+      },
+      "8": {
+        "windows": 205,
+        "repeated_windows": 4,
+        "coverage": 0.0195,
+        "most_frequent": 2
+      }
+    }
+  },
+  "bach": {
+    "attacks": 401,
+    "duration_quarter_notes": 136.0,
+    "attacks_per_quarter": 2.949,
+    "interval_entropy_bits": 3.6226,
+    "rhythm_entropy_bits": 0.6283,
+    "motif_repetition": {
+      "4": {
+        "windows": 398,
+        "repeated_windows": 333,
+        "coverage": 0.8367,
+        "most_frequent": 10
+      },
+      "6": {
+        "windows": 396,
+        "repeated_windows": 270,
+        "coverage": 0.6818,
+        "most_frequent": 10
+      },
+      "8": {
+        "windows": 394,
+        "repeated_windows": 214,
+        "coverage": 0.5431,
+        "most_frequent": 7
+      }
+    }
+  },
+  "generated_learned_theme": {
+    "version": 4,
+    "enabled": true,
+    "relations": [
+      {
+        "section": 1,
+        "source_section": null,
+        "inherited_source_label": null,
+        "status": "new",
+        "bars": 0,
+        "transpose": null,
+        "reason": null
+      },
+      {
+        "section": 2,
+        "source_section": 1,
+        "inherited_source_label": null,
+        "status": "relaxed",
+        "bars": 0,
+        "transpose": null,
+        "reason": "bounded theme/harmony/melody search exhausted"
+      },
+      {
+        "section": 3,
+        "source_section": 1,
+        "inherited_source_label": null,
+        "status": "realized",
+        "bars": 1,
+        "transpose": 0,
+        "reason": null
+      },
+      {
+        "section": 4,
+        "source_section": 3,
+        "inherited_source_label": null,
+        "status": "realized",
+        "bars": 1,
+        "transpose": 0,
+        "reason": null
+      }
+    ],
+    "intra_phrase": {
+      "span_bars": 1,
+      "source_bar": 2,
+      "target_bar": 4,
+      "target_bars": [
+        4
+      ],
+      "source_note_counts": [
+        9
+      ],
+      "harmony_shift": 0,
+      "harmony_shifts": [
+        0
+      ],
+      "learned_occurrences": 2,
+      "core_shape": [
+        2,
+        2,
+        2,
+        -2
+      ],
+      "core_rhythm": [
+        5,
+        1,
+        1,
+        1,
+        1
+      ],
+      "realized_similarity": 1.0,
+      "realized_similarities": [
+        1.0
+      ],
+      "pitch_relations": {
+        "4": [
+          2,
+          0
+        ]
+      }
+    },
+    "evaluation": {
+      "motif_length": 4,
+      "threshold": 0.82,
+      "relations": [
+        {
+          "phrase": 2,
+          "similarity": 0.889839,
+          "source_phrase": 1,
+          "source_offset": 18,
+          "target_offset": 22,
+          "exact_opening_recall": false,
+          "recognized": true
+        },
+        {
+          "phrase": 3,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        },
+        {
+          "phrase": 4,
+          "similarity": 1.0,
+          "source_phrase": 1,
+          "source_offset": 0,
+          "target_offset": 0,
+          "exact_opening_recall": true,
+          "recognized": true
+        }
+      ],
+      "recall_rate": 1.0,
+      "exact_opening_recall_rate": 0.6666666666666666,
+      "whole_phrase_duplicate_rate": 0.0
+    }
+  },
+  "cross_piece_overlap": {
+    "longest_exact_pitch_and_rhythm": {
+      "longest_notes": 0,
+      "matches": []
+    },
+    "longest_transposed_pitch_and_rhythm": {
+      "longest_notes": 3,
+      "matches": [
+        {
+          "notes": 3,
+          "generated_index": 136,
+          "bach_index": 397,
+          "transpose_semitones": 12,
+          "generated_measure": 19,
+          "bach_measure": 33,
+          "generated_on": 73.25,
+          "bach_on": 131.25,
+          "duration_ql": 0.75
+        }
+      ]
+    },
+    "matching_windows": [
+      {
+        "n": 4,
+        "eligible_generated_windows": 197,
+        "exact": 0,
+        "transposed": 0
+      },
+      {
+        "n": 6,
+        "eligible_generated_windows": 207,
+        "exact": 0,
+        "transposed": 0
+      },
+      {
+        "n": 8,
+        "eligible_generated_windows": 205,
+        "exact": 0,
+        "transposed": 0
+      },
+      {
+        "n": 12,
+        "eligible_generated_windows": 201,
+        "exact": 0,
+        "transposed": 0
+      }
+    ]
+  },
+  "hard_rule_violations": [],
+  "audio": {
+    "generated": {
+      "seconds": 92.429,
+      "sample_rate": 44100,
+      "peak": 0.89996,
+      "rms": 0.18286
+    },
+    "bach": {
+      "seconds": 98.143,
+      "sample_rate": 44100,
+      "peak": 0.89636,
+      "rms": 0.15964
+    }
+  },
+  "sha256": {
+    "generated_piano.wav": "5c0ba86770bbb07d8fc2a66e476edfb8c6a76843a5d003cc12945bde042cea14",
+    "bach_bwv846.wav": "306da1722afd1ad7dc8fdf8f90df7f270286302fb73c8c60e6bd343619fc4c44",
+    "generated_piano.mid": "50d64d89899a275d43f9deeea9eb63ae3ea877443718ce0a00ac57ca5d44db04",
+    "bach_bwv846.mid": "f5ae0a5a3dda09e60ed60c8c7b786d7f1a678680a8825848ca3a33d03b3d224b",
+    "generated_piano.musicxml": "10fc1886f5ce31e7be75052c9c89541d2060dea17fd54c792f052d70415f473c",
+    "bach_bwv846.musicxml": "d5b8df8f283613818e4482b43c12d6c8b3cba16efe667ac4d7377df880d67504"
+  }
+}

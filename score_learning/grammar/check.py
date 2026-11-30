@@ -101,11 +101,8 @@ def check_satb(grid: List[Tuple[float, List[int]]], beats: List[Dict],
                                        f'move in parallel perfect {kind}'})
             if hidden_perfect_outer(v1[0], v1[3], v2[0], v2[3]):
                 same_chord = chord_of(t1) is not None and chord_of(t1) == chord_of(t2)
-                skip_same = (refined and rule_dsl.has_exception('R02', 'same chord, voices exchange')
-                             and same_chord)
-                skip_oct = (refined and rule_dsl.has_exception('R02', 'bass moves by an octave')
-                            and (v1[3] - v2[3]) % 12 == 0)
-                if skip_same or skip_oct:
+                if refined and rule_dsl.r02_exception_applies(
+                        v1[0], v1[3], v2[0], v2[3], bool(same_chord)):
                     continue
                 out.append({'rule': 'R02', 't': t2,
                             'msg': rule_dsl.get('R02').get(
@@ -186,7 +183,7 @@ def check_satb(grid: List[Tuple[float, List[int]]], beats: List[Dict],
 #: refined=True 时启用的修订；每条对应教材允许的写法或一类漏报。
 REFINEMENTS = {
     'structural': '拍点上的挂留/倚音若在本拍内级进解决到和弦音，R01/R02/R09 按解决音判断',
-    'R02_same_chord': '同一和弦内换位、或低音八度移位，不计隐伏五/八度',
+    'R02_same_chord': '同一和弦内两外声部对调音级，或低音作八度移位，不计隐伏五/八度',
     'R03_unison': '两声部从同音分开不计超越；只越过前一拍拍点、未越过紧邻前一音的不计',
     'R07_licences': '七音在本拍或下一拍的后半拍级进下行解决；V43→I6 式七音随低音上行；'
                     '级进经过的七音',

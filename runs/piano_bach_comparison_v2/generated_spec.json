@@ -1,0 +1,2890 @@
+{
+  "title": "快板乐章（4/4）（古典钢琴奏鸣曲语法）",
+  "key_sharps": 0,
+  "mode": "major",
+  "time_signature": "4/4",
+  "tempo": 84,
+  "bars": 32,
+  "seed": "piano-development-v2",
+  "voices": 2,
+  "fugue": false,
+  "tempo_marks": [
+    [
+      1,
+      "♩=84",
+      84
+    ]
+  ],
+  "meter_changes": [],
+  "key_changes": [],
+  "parts": [
+    {
+      "name": "Piano RH",
+      "program": null,
+      "clef": "treble",
+      "events": [
+        [
+          "G4",
+          "eighth",
+          null
+        ],
+        [
+          "B4",
+          "eighth",
+          null
+        ],
+        [
+          "C5",
+          "eighth",
+          null
+        ],
+        [
+          "C5",
+          "eighth",
+          null
+        ],
+        [
+          "B4",
+          "eighth",
+          null
+        ],
+        [
+          "A4",
+          "eighth",
+          null
+        ],
+        [
+          "G4",
+          "eighth",
+          null
+        ],
+        [
+          "A4",
+          "eighth",
+          null
+        ],
+        [
+          "E5",
+          "half",
+          null
+        ],
+        [
+          null,
+          "eighth",
+          null
+        ],
+        [
+          "E5",
+          "eighth",
+          null
+        ],
+        [
+          "G5",
+          "eighth",
+          null
+        ],
+        [
+          "A5",
+          "eighth",
+          null
+        ],
+        [
+          "G5",
+          "quarter",
+          null
+        ],
+        [
+          null,
+          "quarter",
+          null
+        ],
+        [
+          "E5",
+          "quarter",
+          null
+        ],
+        [
+          null,
+          "quarter",
+          null
+        ],
+        [
+          "G5",
+          "16th",
+          null
+        ],
+        [
+          "G5",
+          "eighth",
+          null
+        ],
+        [
+          "A5",
+          "16th",
+          null
+        ],
+        [
+          "B5",
+          "16th",
+          null
+        ],
+        [
+          "A5",
+          "eighth",
+          null
+        ],
+        [
+          "B5",
+          "16th",
+          null
+        ],
+        [
+          "A5",
+          "16th",
+          null
+        ],
+        [
+          "G#5",
+          "eighth",
+          null
+        ],
+        [
+          "G5",
+          "16th",
+          null
+        ],
+        [
+          "A5",
+          "16th",
+          null
+        ],
+        [
+          "G5",
+          "eighth",
+          null
+        ],
+        [
+          "G#5",
+          "16th",
+          null
+        ],
+        [
+          "E5",
+          "quarter",
+          null
+        ],
+        [
+          null,
+          "quarter",
+          null
+        ],
+        [
+          "E4",
+          "quarter",
+          null
+        ],
+        [
+          null,
+          "quarter",
+          null
+        ],
+        [
+          "C5",
+          "quarter",
+          null
+        ],
+        [
+          null,
+          "quarter",
+          null
+        ],
+        [
+          "D5",
+          "quarter",
+          null
+        ],
+        [
+          null,
+          "quarter",
+          null
+        ],
+        [
+          "B5",
+          "quarter",
+          null
+        ],
+        [
+          null,
+          "quarter",
+          null
+        ],
+        [
+          "A5",
+          "quarter",
+          null
+        ],
+        [
+          null,
+          "quarter",
+          null
+        ],
+        [
+          "G5",
+          "16th",
+          null
+        ],
+        [
+          "G5",
+          "eighth",
+          null
+        ],
+        [
+          "A5",
+          "16th",
+          null
+        ],
+        [
+          "B5",
+          "16th",
+          null
+        ],
+        [
+          "A5",
+          "eighth",
+          null
+        ],
+        [
+          "B5",
+          "16th",
+          null
+        ],
+        [
+          "A5",
+          "16th",
+          null
+        ],
+        [
+          "G#5",
+          "eighth",
+          null
+        ],
+        [
+          "G5",
+          "16th",
+          null
+        ],
+        [
+          "A5",
+          "16th",
+          null
+        ],
+        [
+          "G5",
+          "eighth",
+          null
+        ],
+        [
+          "G#5",
+          "16th",
+          null
+        ],
+        [
+          "G5",
+          "quarter",
+          null
+        ],
+        [
+          null,
+          "quarter",
+          null
+        ],
+        [
+          "G4",
+          "quarter",
+          null
+        ],
+        [
+          null,
+          "quarter",
+          null
+        ],
+        [
+          "C5",
+          "quarter",
+          null
+        ],
+        [
+          null,
+          "quarter",
+          null
+        ],
+        [
+          "C4",
+          "quarter",
+          null
+        ],
+        [
+          null,
+          "quarter",
+          null
+        ],
+        [
+          "C5",
+          "quarter",
+          null
+        ],
+        [
+          null,
+          "quarter",
+          null
+        ],
+        [
+          "B-4",
+          "quarter",
+          null
+        ],
+        [
+          null,
+          "quarter",
+          null
+        ],
+        [
+          "B4",
+          "quarter",
+          null
+        ],
+        [
+          null,
+          "quarter",
+          null
+        ],
+        [
+          "A4",
+          "quarter",
+          null
+        ],
+        [
+          null,
+          "quarter",
+          null
+        ],
+        [
+          "C5",
+          "quarter",
+          null
+        ],
+        [
+          null,
+          "quarter",
+          null
+        ],
+        [
+          "F5",
+          "quarter",
+          null
+        ],
+        [
+          null,
+          "quarter",
+          null
+        ],
+        [
+          "D5",
+          "quarter",
+          null
+        ],
+        [
+          "C5",
+          "quarter",
+          null
+        ],
+        [
+          "C5",
+          "quarter",
+          null
+        ],
+        [
+          "B4",
+          "quarter",
+          null
+        ],
+        [
+          "C5",
+          "quarter",
+          null
+        ],
+        [
+          null,
+          "quarter",
+          null
+        ],
+        [
+          "E5",
+          "quarter",
+          null
+        ],
+        [
+          null,
+          "quarter",
+          null
+        ],
+        [
+          "D5",
+          "dotted_half",
+          null
+        ],
+        [
+          "F5",
+          "16th",
+          null
+        ],
+        [
+          "D5",
+          "16th",
+          null
+        ],
+        [
+          "C5",
+          "16th",
+          null
+        ],
+        [
+          "G4",
+          "16th",
+          null
+        ],
+        [
+          "G5",
+          "quarter",
+          null
+        ],
+        [
+          null,
+          "quarter",
+          null
+        ],
+        [
+          "G4",
+          "quarter",
+          null
+        ],
+        [
+          null,
+          "quarter",
+          null
+        ],
+        [
+          "C5",
+          "quarter",
+          null
+        ],
+        [
+          null,
+          "quarter",
+          null
+        ],
+        [
+          "C5",
+          "quarter",
+          null
+        ],
+        [
+          null,
+          "quarter",
+          null
+        ],
+        [
+          "E5",
+          "quarter",
+          null
+        ],
+        [
+          null,
+          "quarter",
+          null
+        ],
+        [
+          "D5",
+          "quarter",
+          null
+        ],
+        [
+          null,
+          "quarter",
+          null
+        ],
+        [
+          "B4",
+          "eighth",
+          null
+        ],
+        [
+          "G4",
+          "eighth",
+          null
+        ],
+        [
+          "B4",
+          "eighth",
+          null
+        ],
+        [
+          "D5",
+          "eighth",
+          null
+        ],
+        [
+          "C5",
+          "quarter",
+          null
+        ],
+        [
+          "B4",
+          "quarter",
+          null
+        ],
+        [
+          "G4",
+          "eighth",
+          null
+        ],
+        [
+          "G4",
+          "eighth",
+          null
+        ],
+        [
+          null,
+          "eighth",
+          null
+        ],
+        [
+          "F4",
+          "eighth",
+          null
+        ],
+        [
+          "B4",
+          "eighth",
+          null
+        ],
+        [
+          "B4",
+          "eighth",
+          null
+        ],
+        [
+          null,
+          "eighth",
+          null
+        ],
+        [
+          "C5",
+          "eighth",
+          null
+        ],
+        [
+          "A5",
+          "eighth",
+          null
+        ],
+        [
+          "B5",
+          "eighth",
+          null
+        ],
+        [
+          "B5",
+          "eighth",
+          null
+        ],
+        [
+          "A5",
+          "eighth",
+          null
+        ],
+        [
+          "G5",
+          "eighth",
+          null
+        ],
+        [
+          "G5",
+          "eighth",
+          null
+        ],
+        [
+          "F5",
+          "eighth",
+          null
+        ],
+        [
+          "E-5",
+          "eighth",
+          null
+        ],
+        [
+          "F5",
+          "eighth",
+          null
+        ],
+        [
+          "F5",
+          "eighth",
+          null
+        ],
+        [
+          "D5",
+          "eighth",
+          null
+        ],
+        [
+          "G5",
+          "eighth",
+          null
+        ],
+        [
+          "E5",
+          "eighth",
+          null
+        ],
+        [
+          "D5",
+          "eighth",
+          null
+        ],
+        [
+          "D5",
+          "eighth",
+          null
+        ],
+        [
+          "E5",
+          "eighth",
+          null
+        ],
+        [
+          "E-5",
+          "eighth",
+          null
+        ],
+        [
+          "D5",
+          "eighth",
+          null
+        ],
+        [
+          "E5",
+          "eighth",
+          null
+        ],
+        [
+          "E5",
+          "eighth",
+          null
+        ],
+        [
+          "D5",
+          "eighth",
+          null
+        ],
+        [
+          "D4",
+          "eighth",
+          null
+        ],
+        [
+          "G4",
+          "eighth",
+          null
+        ],
+        [
+          "A4",
+          "eighth",
+          null
+        ],
+        [
+          "G4",
+          "quarter",
+          null
+        ],
+        [
+          "G4",
+          "quarter",
+          null
+        ],
+        [
+          "G5",
+          "quarter",
+          null
+        ],
+        [
+          "B4",
+          "quarter",
+          null
+        ],
+        [
+          "A4",
+          "quarter",
+          null
+        ],
+        [
+          "C5",
+          "quarter",
+          null
+        ],
+        [
+          "A4",
+          "quarter",
+          null
+        ],
+        [
+          "G4",
+          "quarter",
+          null
+        ],
+        [
+          "E5",
+          "quarter",
+          null
+        ],
+        [
+          "F5",
+          "quarter",
+          null
+        ],
+        [
+          "D5",
+          "quarter",
+          null
+        ],
+        [
+          "A5",
+          "quarter",
+          null
+        ],
+        [
+          "B5",
+          "quarter",
+          null
+        ],
+        [
+          "A5",
+          "half",
+          null
+        ],
+        [
+          "G5",
+          "quarter",
+          null
+        ],
+        [
+          "F#5",
+          "quarter",
+          null
+        ],
+        [
+          "E5",
+          "quarter",
+          null
+        ],
+        [
+          "D5",
+          "quarter",
+          null
+        ],
+        [
+          "D5",
+          "quarter",
+          null
+        ],
+        [
+          "B4",
+          "quarter",
+          null
+        ],
+        [
+          "D5",
+          "quarter",
+          null
+        ],
+        [
+          "C5",
+          "quarter",
+          null
+        ],
+        [
+          "D5",
+          "quarter",
+          null
+        ],
+        [
+          "C5",
+          "quarter",
+          null
+        ],
+        [
+          "D5",
+          "quarter",
+          null
+        ],
+        [
+          "E5",
+          "quarter",
+          null
+        ],
+        [
+          "C5",
+          "quarter",
+          null
+        ],
+        [
+          "C5",
+          "whole",
+          null
+        ]
+      ],
+      "dynamics": [
+        [
+          1,
+          "mp"
+        ]
+      ],
+      "staff": 1
+    },
+    {
+      "name": "Piano LH",
+      "program": null,
+      "clef": "bass",
+      "events": [
+        [
+          "G2",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "B2",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "G2",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "B2",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "G2",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "E3",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "G2",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "B2",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "C3",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "E3",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "C3",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "E3",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "C3",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "E3",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "C3",
+          "eighth",
+          null
+        ],
+        [
+          "A3",
+          "eighth",
+          null
+        ],
+        [
+          "F3",
+          "eighth",
+          null
+        ],
+        [
+          "A3",
+          "eighth",
+          null
+        ],
+        [
+          "C3",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "E3",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "C3",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "E3",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "C3",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "E3",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "B2",
+          "eighth",
+          null
+        ],
+        [
+          "F3",
+          "eighth",
+          null
+        ],
+        [
+          "D3",
+          "eighth",
+          null
+        ],
+        [
+          "F3",
+          "eighth",
+          null
+        ],
+        [
+          "B2",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "E3",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "B2",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "E3",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "C3",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "E3",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "C3",
+          "eighth",
+          null
+        ],
+        [
+          "A3",
+          "eighth",
+          null
+        ],
+        [
+          "F3",
+          "eighth",
+          null
+        ],
+        [
+          "A3",
+          "eighth",
+          null
+        ],
+        [
+          "C3",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "E3",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "C3",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "E3",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "C3",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "E3",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "A2",
+          "eighth",
+          null
+        ],
+        [
+          "A3",
+          "eighth",
+          null
+        ],
+        [
+          "C3",
+          "eighth",
+          null
+        ],
+        [
+          "A3",
+          "eighth",
+          null
+        ],
+        [
+          "G2",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "B2",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "A2",
+          "eighth",
+          null
+        ],
+        [
+          "A3",
+          "eighth",
+          null
+        ],
+        [
+          "C3",
+          "eighth",
+          null
+        ],
+        [
+          "A3",
+          "eighth",
+          null
+        ],
+        [
+          "G2",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "B2",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "A2",
+          "eighth",
+          null
+        ],
+        [
+          "F3",
+          "eighth",
+          null
+        ],
+        [
+          "D3",
+          "eighth",
+          null
+        ],
+        [
+          "F3",
+          "eighth",
+          null
+        ],
+        [
+          "A2",
+          "eighth",
+          null
+        ],
+        [
+          "E3",
+          "eighth",
+          null
+        ],
+        [
+          "C3",
+          "eighth",
+          null
+        ],
+        [
+          "E3",
+          "eighth",
+          null
+        ],
+        [
+          "A2",
+          "eighth",
+          null
+        ],
+        [
+          "A3",
+          "eighth",
+          null
+        ],
+        [
+          "C3",
+          "eighth",
+          null
+        ],
+        [
+          "A3",
+          "eighth",
+          null
+        ],
+        [
+          "B2",
+          "eighth",
+          null
+        ],
+        [
+          "B3",
+          "eighth",
+          null
+        ],
+        [
+          "D3",
+          "eighth",
+          null
+        ],
+        [
+          "B3",
+          "eighth",
+          null
+        ],
+        [
+          "C3",
+          "eighth",
+          null
+        ],
+        [
+          "C4",
+          "eighth",
+          null
+        ],
+        [
+          "E3",
+          "eighth",
+          null
+        ],
+        [
+          "C4",
+          "eighth",
+          null
+        ],
+        [
+          "C3",
+          "eighth",
+          null
+        ],
+        [
+          "C4",
+          "eighth",
+          null
+        ],
+        [
+          "E3",
+          "eighth",
+          null
+        ],
+        [
+          "C4",
+          "eighth",
+          null
+        ],
+        [
+          "C3",
+          "eighth",
+          null
+        ],
+        [
+          "C4",
+          "eighth",
+          null
+        ],
+        [
+          "E3",
+          "eighth",
+          null
+        ],
+        [
+          "C4",
+          "eighth",
+          null
+        ],
+        [
+          "B2",
+          "eighth",
+          null
+        ],
+        [
+          "B3",
+          "eighth",
+          null
+        ],
+        [
+          "D3",
+          "eighth",
+          null
+        ],
+        [
+          "B3",
+          "eighth",
+          null
+        ],
+        [
+          "C3",
+          "eighth",
+          null
+        ],
+        [
+          "C4",
+          "eighth",
+          null
+        ],
+        [
+          "E3",
+          "eighth",
+          null
+        ],
+        [
+          "C4",
+          "eighth",
+          null
+        ],
+        [
+          "C3",
+          "eighth",
+          null
+        ],
+        [
+          "C4",
+          "eighth",
+          null
+        ],
+        [
+          "E3",
+          "eighth",
+          null
+        ],
+        [
+          "C4",
+          "eighth",
+          null
+        ],
+        [
+          "C3",
+          "eighth",
+          null
+        ],
+        [
+          "C4",
+          "eighth",
+          null
+        ],
+        [
+          "E3",
+          "eighth",
+          null
+        ],
+        [
+          "C4",
+          "eighth",
+          null
+        ],
+        [
+          "C3",
+          "eighth",
+          null
+        ],
+        [
+          "C4",
+          "eighth",
+          null
+        ],
+        [
+          "E3",
+          "eighth",
+          null
+        ],
+        [
+          "C4",
+          "eighth",
+          null
+        ],
+        [
+          "C3",
+          "eighth",
+          null
+        ],
+        [
+          "A3",
+          "eighth",
+          null
+        ],
+        [
+          "F3",
+          "eighth",
+          null
+        ],
+        [
+          "A3",
+          "eighth",
+          null
+        ],
+        [
+          "C3",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "E3",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "G2",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "B2",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "G2",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "B2",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "G2",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "B2",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "G2",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "E3",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "G2",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "B2",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "D2",
+          "eighth",
+          null
+        ],
+        [
+          "D3",
+          "eighth",
+          null
+        ],
+        [
+          "F2",
+          "eighth",
+          null
+        ],
+        [
+          "D3",
+          "eighth",
+          null
+        ],
+        [
+          "G2",
+          "eighth",
+          null
+        ],
+        [
+          "F3",
+          "eighth",
+          null
+        ],
+        [
+          "B2",
+          "eighth",
+          null
+        ],
+        [
+          "F3",
+          "eighth",
+          null
+        ],
+        [
+          "G2",
+          "eighth",
+          null
+        ],
+        [
+          "F3",
+          "eighth",
+          null
+        ],
+        [
+          "B2",
+          "eighth",
+          null
+        ],
+        [
+          "F3",
+          "eighth",
+          null
+        ],
+        [
+          "G2",
+          "eighth",
+          null
+        ],
+        [
+          "E3",
+          "eighth",
+          null
+        ],
+        [
+          "C3",
+          "eighth",
+          null
+        ],
+        [
+          "E3",
+          "eighth",
+          null
+        ],
+        [
+          "G2",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "B2",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "G2",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "B2",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "C2",
+          "eighth",
+          null
+        ],
+        [
+          "C3",
+          "eighth",
+          null
+        ],
+        [
+          "G2",
+          "eighth",
+          null
+        ],
+        [
+          "C3",
+          "eighth",
+          null
+        ],
+        [
+          "C2",
+          "eighth",
+          null
+        ],
+        [
+          "C3",
+          "eighth",
+          null
+        ],
+        [
+          "G2",
+          "eighth",
+          null
+        ],
+        [
+          "C3",
+          "eighth",
+          null
+        ],
+        [
+          "D2",
+          "eighth",
+          null
+        ],
+        [
+          "D3",
+          "eighth",
+          null
+        ],
+        [
+          "F2",
+          "eighth",
+          null
+        ],
+        [
+          "D3",
+          "eighth",
+          null
+        ],
+        [
+          "D2",
+          "eighth",
+          null
+        ],
+        [
+          "D3",
+          "eighth",
+          null
+        ],
+        [
+          "F2",
+          "eighth",
+          null
+        ],
+        [
+          "D3",
+          "eighth",
+          null
+        ],
+        [
+          "D2",
+          "eighth",
+          null
+        ],
+        [
+          "D3",
+          "eighth",
+          null
+        ],
+        [
+          "F2",
+          "eighth",
+          null
+        ],
+        [
+          "D3",
+          "eighth",
+          null
+        ],
+        [
+          "D2",
+          "eighth",
+          null
+        ],
+        [
+          "D3",
+          "eighth",
+          null
+        ],
+        [
+          "F2",
+          "eighth",
+          null
+        ],
+        [
+          "D3",
+          "eighth",
+          null
+        ],
+        [
+          "G2",
+          "eighth",
+          null
+        ],
+        [
+          "D3",
+          "eighth",
+          null
+        ],
+        [
+          "B2",
+          "eighth",
+          null
+        ],
+        [
+          "D3",
+          "eighth",
+          null
+        ],
+        [
+          "G2",
+          "eighth",
+          null
+        ],
+        [
+          "D3",
+          "eighth",
+          null
+        ],
+        [
+          "B2",
+          "eighth",
+          null
+        ],
+        [
+          "D3",
+          "eighth",
+          null
+        ],
+        [
+          "G2",
+          "eighth",
+          null
+        ],
+        [
+          "D3",
+          "eighth",
+          null
+        ],
+        [
+          "B2",
+          "eighth",
+          null
+        ],
+        [
+          "D3",
+          "eighth",
+          null
+        ],
+        [
+          "G2",
+          "eighth",
+          null
+        ],
+        [
+          "D3",
+          "eighth",
+          null
+        ],
+        [
+          "B2",
+          "eighth",
+          null
+        ],
+        [
+          "D3",
+          "eighth",
+          null
+        ],
+        [
+          "G2",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "B2",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "C3",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "E3",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "C3",
+          "eighth",
+          null
+        ],
+        [
+          "A-3",
+          "eighth",
+          null
+        ],
+        [
+          "F3",
+          "eighth",
+          null
+        ],
+        [
+          "A-3",
+          "eighth",
+          null
+        ],
+        [
+          "C3",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "E3",
+          "eighth",
+          null
+        ],
+        [
+          "G3",
+          "eighth",
+          null
+        ],
+        [
+          "C3",
+          "whole",
+          null
+        ]
+      ],
+      "dynamics": [
+        [
+          1,
+          "mp"
+        ]
+      ],
+      "staff": 2
+    }
+  ],
+  "harmony": {
+    "1": [
+      "G",
+      "B",
+      "D"
+    ],
+    "2": [
+      "C",
+      "E",
+      "G"
+    ],
+    "3": [
+      "C",
+      "E",
+      "G"
+    ],
+    "4": [
+      "C",
+      "E",
+      "G"
+    ],
+    "5": [
+      "C",
+      "E",
+      "G"
+    ],
+    "6": [
+      "C",
+      "E",
+      "G"
+    ],
+    "7": [
+      "E",
+      "G",
+      "B"
+    ],
+    "8": [
+      "C",
+      "E",
+      "G"
+    ],
+    "9": [
+      "C",
+      "E",
+      "G"
+    ],
+    "10": [
+      "C",
+      "E",
+      "G"
+    ],
+    "11": [
+      "G",
+      "B",
+      "D"
+    ],
+    "12": [
+      "G",
+      "B",
+      "D"
+    ],
+    "13": [
+      "A",
+      "C",
+      "E"
+    ],
+    "14": [
+      "B",
+      "D",
+      "F"
+    ],
+    "15": [
+      "C",
+      "E",
+      "G"
+    ],
+    "16": [
+      "G",
+      "B",
+      "D"
+    ],
+    "17": [
+      "C",
+      "E",
+      "G"
+    ],
+    "18": [
+      "C",
+      "E",
+      "G"
+    ],
+    "19": [
+      "C",
+      "E",
+      "G"
+    ],
+    "20": [
+      "G",
+      "B",
+      "D"
+    ],
+    "21": [
+      "C",
+      "E",
+      "G"
+    ],
+    "22": [
+      "D",
+      "F",
+      "A"
+    ],
+    "23": [
+      "G",
+      "B",
+      "D",
+      "F"
+    ],
+    "24": [
+      "G",
+      "B",
+      "D"
+    ],
+    "25": [
+      "C",
+      "E",
+      "G"
+    ],
+    "26": [
+      "D",
+      "F",
+      "A"
+    ],
+    "27": [
+      "D",
+      "F",
+      "A"
+    ],
+    "28": [
+      "G",
+      "B",
+      "D"
+    ],
+    "29": [
+      "G",
+      "B",
+      "D"
+    ],
+    "30": [
+      "G",
+      "B",
+      "D"
+    ],
+    "31": [
+      "F",
+      "A-",
+      "C"
+    ],
+    "32": [
+      "C",
+      "E",
+      "G"
+    ]
+  },
+  "narrative": null,
+  "subseeds": {
+    "melody": "9a6fe8015099",
+    "harmony": "d5d7f9418df2",
+    "texture": "9e859f7752b2",
+    "narrative": "3733d7042c4f",
+    "decor": "edff4a820eaa",
+    "rhythm": "e640757e2e95",
+    "fugue": "f6388cad3f10"
+  },
+  "soft_weights": {},
+  "fugue_roles": [],
+  "style_notes": [
+    "grammar:sonata/allegro 曲式 ABCD，强拍起，4 段，硬规则违例 0"
+  ],
+  "grammar": {
+    "grammar": "sonata/allegro",
+    "seed": "0.3966081441376561",
+    "layout": "downbeat",
+    "form": "ABCD",
+    "form_rule": "学到的长曲前 4 段曲式 ABCD",
+    "units": [
+      {
+        "unit": 1,
+        "letter": "A",
+        "label": "A",
+        "role": "introduce",
+        "copy_of": null,
+        "variant_of": null,
+        "head_bars": 0,
+        "memory": "新材料",
+        "bars": [
+          1,
+          8
+        ],
+        "cadence": "C016",
+        "cadence_say": "vi → V",
+        "contours": [
+          "M004",
+          "M004"
+        ],
+        "rhythm": [
+          "R001",
+          "R072",
+          "R018",
+          "R004",
+          "R018←3（模进-3）",
+          "R018←5",
+          "R018←6",
+          "R004←4（音高照抄）"
+        ],
+        "chords": "G | C G | C | C F | C | C Bdim | Em | C F",
+        "roman": "V I V I I IV I I vii° iii I IV"
+      },
+      {
+        "unit": 2,
+        "letter": "B",
+        "label": "B",
+        "role": "introduce",
+        "copy_of": null,
+        "variant_of": null,
+        "head_bars": 0,
+        "memory": "新材料",
+        "bars": [
+          9,
+          16
+        ],
+        "cadence": "C009",
+        "cadence_say": "V → I",
+        "contours": [
+          "M004",
+          "M004"
+        ],
+        "rhythm": [
+          "R018（回忆第 5 小节，模进+3）",
+          "R018（回忆第 5 小节，模进-4）",
+          "R018←9",
+          "R018←10",
+          "R018←11",
+          "R003",
+          "R018←11",
+          "R157"
+        ],
+        "chords": "C | C Am | G Am | G Dm | Am F | Bdim C | C | G C",
+        "roman": "I I vi V vi V ii vi IV vii° I I V I"
+      },
+      {
+        "unit": 3,
+        "letter": "C",
+        "label": "C",
+        "role": "introduce",
+        "copy_of": null,
+        "variant_of": null,
+        "head_bars": 0,
+        "memory": "新材料",
+        "bars": [
+          17,
+          24
+        ],
+        "cadence": "C010",
+        "cadence_say": "I → V",
+        "contours": [
+          "M005",
+          "M002"
+        ],
+        "rhythm": [
+          "R018（回忆第 5 小节，模进+3）",
+          "R018←17",
+          "R018←18",
+          "R102",
+          "R013",
+          "R001",
+          "R001",
+          "R001←22"
+        ],
+        "chords": "C | C F | C G | G | C G | Dm G7 | G7 C | G",
+        "roman": "I I IV I V V I V ii V7 V7 I V"
+      },
+      {
+        "unit": 4,
+        "letter": "D",
+        "label": "D",
+        "role": "introduce",
+        "copy_of": null,
+        "variant_of": null,
+        "head_bars": 0,
+        "memory": "新材料",
+        "bars": [
+          25,
+          32
+        ],
+        "cadence": "C006",
+        "cadence_say": "I → I",
+        "contours": [
+          "M006",
+          "M001"
+        ],
+        "rhythm": [
+          "R003",
+          "R003←25",
+          "R003←26",
+          "R093",
+          "R003",
+          "R003←29",
+          "R003←30",
+          "R166"
+        ],
+        "chords": "C | Dm | Dm | G | G | G C | Fm C | C",
+        "roman": "I ii ii V V V I iv I I"
+      }
+    ],
+    "theme_memory": {
+      "version": 2,
+      "enabled": true,
+      "relations": [
+        {
+          "section": 1,
+          "source_section": null,
+          "inherited_source_label": null,
+          "status": "new",
+          "bars": 0,
+          "transpose": null,
+          "reason": null
+        },
+        {
+          "section": 2,
+          "source_section": null,
+          "inherited_source_label": null,
+          "status": "new",
+          "bars": 0,
+          "transpose": null,
+          "reason": null
+        },
+        {
+          "section": 3,
+          "source_section": 2,
+          "inherited_source_label": null,
+          "status": "realized",
+          "bars": 1,
+          "transpose": 0,
+          "reason": null
+        },
+        {
+          "section": 4,
+          "source_section": null,
+          "inherited_source_label": null,
+          "status": "new",
+          "bars": 0,
+          "transpose": null,
+          "reason": null
+        }
+      ],
+      "intra_phrase": {
+        "span_bars": 1,
+        "source_bar": 3,
+        "target_bar": 7,
+        "target_bars": [
+          7
+        ],
+        "source_note_counts": [
+          12
+        ],
+        "harmony_shift": 0,
+        "harmony_shifts": [
+          0
+        ],
+        "learned_occurrences": 2,
+        "realized_similarity": 1.0,
+        "realized_similarities": [
+          1.0
+        ],
+        "pitch_relations": {
+          "7": [
+            3,
+            0
+          ]
+        }
+      },
+      "evaluation": {
+        "motif_length": 4,
+        "threshold": 0.82,
+        "relations": [
+          {
+            "phrase": 2,
+            "similarity": 0.827339,
+            "source_phrase": 1,
+            "source_offset": 19,
+            "target_offset": 10,
+            "exact_opening_recall": false,
+            "recognized": true
+          },
+          {
+            "phrase": 3,
+            "similarity": 1.0,
+            "source_phrase": 1,
+            "source_offset": 4,
+            "target_offset": 23,
+            "exact_opening_recall": false,
+            "recognized": true
+          },
+          {
+            "phrase": 4,
+            "similarity": 1.0,
+            "source_phrase": 1,
+            "source_offset": 3,
+            "target_offset": 14,
+            "exact_opening_recall": false,
+            "recognized": true
+          }
+        ],
+        "recall_rate": 1.0,
+        "exact_opening_recall_rate": 0.0,
+        "whole_phrase_duplicate_rate": 0.0
+      }
+    },
+    "beats": [
+      {
+        "bar": 1,
+        "beat": 1,
+        "chord": "V",
+        "symbol": "G",
+        "rule": "H116"
+      },
+      {
+        "bar": 2,
+        "beat": 1,
+        "chord": "I",
+        "symbol": "C",
+        "rule": "H129"
+      },
+      {
+        "bar": 2,
+        "beat": 3,
+        "chord": "V",
+        "symbol": "G",
+        "rule": "H121"
+      },
+      {
+        "bar": 3,
+        "beat": 1,
+        "chord": "I",
+        "symbol": "C",
+        "rule": "H118"
+      },
+      {
+        "bar": 4,
+        "beat": 1,
+        "chord": "I",
+        "symbol": "C",
+        "rule": "H178"
+      },
+      {
+        "bar": 4,
+        "beat": 3,
+        "chord": "IV",
+        "symbol": "F",
+        "rule": "H155"
+      },
+      {
+        "bar": 5,
+        "beat": 1,
+        "chord": "I",
+        "symbol": "C",
+        "rule": "H124"
+      },
+      {
+        "bar": 6,
+        "beat": 1,
+        "chord": "I",
+        "symbol": "C",
+        "rule": "H126"
+      },
+      {
+        "bar": 6,
+        "beat": 3,
+        "chord": "vii°",
+        "symbol": "Bdim",
+        "rule": "H120"
+      },
+      {
+        "bar": 7,
+        "beat": 1,
+        "chord": "iii",
+        "symbol": "Em",
+        "rule": "H410"
+      },
+      {
+        "bar": 8,
+        "beat": 1,
+        "chord": "I",
+        "symbol": "C",
+        "rule": "H178"
+      },
+      {
+        "bar": 8,
+        "beat": 3,
+        "chord": "IV",
+        "symbol": "F",
+        "rule": "H155"
+      },
+      {
+        "bar": 9,
+        "beat": 1,
+        "chord": "I",
+        "symbol": "C",
+        "rule": "H188"
+      },
+      {
+        "bar": 10,
+        "beat": 1,
+        "chord": "I",
+        "symbol": "C",
+        "rule": "H126"
+      },
+      {
+        "bar": 10,
+        "beat": 3,
+        "chord": "vi",
+        "symbol": "Am",
+        "rule": "H120"
+      },
+      {
+        "bar": 11,
+        "beat": 1,
+        "chord": "V",
+        "symbol": "G",
+        "rule": "H134"
+      },
+      {
+        "bar": 11,
+        "beat": 3,
+        "chord": "vi",
+        "symbol": "Am",
+        "rule": "H200"
+      },
+      {
+        "bar": 12,
+        "beat": 1,
+        "chord": "V",
+        "symbol": "G",
+        "rule": "H421"
+      },
+      {
+        "bar": 12,
+        "beat": 3,
+        "chord": "ii",
+        "symbol": "Dm",
+        "rule": "H355"
+      },
+      {
+        "bar": 13,
+        "beat": 1,
+        "chord": "vi",
+        "symbol": "Am",
+        "rule": "H138"
+      },
+      {
+        "bar": 13,
+        "beat": 3,
+        "chord": "IV",
+        "symbol": "F",
+        "rule": "H349"
+      },
+      {
+        "bar": 14,
+        "beat": 1,
+        "chord": "vii°",
+        "symbol": "Bdim",
+        "rule": "H225"
+      },
+      {
+        "bar": 14,
+        "beat": 3,
+        "chord": "I",
+        "symbol": "C",
+        "rule": "H091"
+      },
+      {
+        "bar": 15,
+        "beat": 1,
+        "chord": "I",
+        "symbol": "C",
+        "rule": "H277"
+      },
+      {
+        "bar": 16,
+        "beat": 1,
+        "chord": "V",
+        "symbol": "G",
+        "rule": "C009"
+      },
+      {
+        "bar": 16,
+        "beat": 3,
+        "chord": "I",
+        "symbol": "C",
+        "rule": "C009"
+      },
+      {
+        "bar": 17,
+        "beat": 1,
+        "chord": "I",
+        "symbol": "C",
+        "rule": "H177"
+      },
+      {
+        "bar": 18,
+        "beat": 1,
+        "chord": "I",
+        "symbol": "C",
+        "rule": "H114"
+      },
+      {
+        "bar": 18,
+        "beat": 3,
+        "chord": "IV",
+        "symbol": "F",
+        "rule": "H120"
+      },
+      {
+        "bar": 19,
+        "beat": 1,
+        "chord": "I",
+        "symbol": "C",
+        "rule": "H124"
+      },
+      {
+        "bar": 19,
+        "beat": 3,
+        "chord": "V",
+        "symbol": "G",
+        "rule": "H146"
+      },
+      {
+        "bar": 20,
+        "beat": 1,
+        "chord": "V",
+        "symbol": "G",
+        "rule": "H148"
+      },
+      {
+        "bar": 21,
+        "beat": 1,
+        "chord": "I",
+        "symbol": "C",
+        "rule": "H117"
+      },
+      {
+        "bar": 21,
+        "beat": 3,
+        "chord": "V",
+        "symbol": "G",
+        "rule": "H121"
+      },
+      {
+        "bar": 22,
+        "beat": 1,
+        "chord": "ii",
+        "symbol": "Dm",
+        "rule": "H118"
+      },
+      {
+        "bar": 22,
+        "beat": 3,
+        "chord": "V7",
+        "symbol": "G7",
+        "rule": "H252"
+      },
+      {
+        "bar": 23,
+        "beat": 1,
+        "chord": "V7",
+        "symbol": "G7",
+        "rule": "H255"
+      },
+      {
+        "bar": 23,
+        "beat": 3,
+        "chord": "I",
+        "symbol": "C",
+        "rule": "C010"
+      },
+      {
+        "bar": 24,
+        "beat": 1,
+        "chord": "V",
+        "symbol": "G",
+        "rule": "C010"
+      },
+      {
+        "bar": 25,
+        "beat": 1,
+        "chord": "I",
+        "symbol": "C",
+        "rule": "H183"
+      },
+      {
+        "bar": 26,
+        "beat": 1,
+        "chord": "ii",
+        "symbol": "Dm",
+        "rule": "H119"
+      },
+      {
+        "bar": 27,
+        "beat": 1,
+        "chord": "ii",
+        "symbol": "Dm",
+        "rule": "H123"
+      },
+      {
+        "bar": 28,
+        "beat": 1,
+        "chord": "V",
+        "symbol": "G",
+        "rule": "H372"
+      },
+      {
+        "bar": 29,
+        "beat": 1,
+        "chord": "V",
+        "symbol": "G",
+        "rule": "H131"
+      },
+      {
+        "bar": 30,
+        "beat": 1,
+        "chord": "V",
+        "symbol": "G",
+        "rule": "H117"
+      },
+      {
+        "bar": 30,
+        "beat": 3,
+        "chord": "I",
+        "symbol": "C",
+        "rule": "H132"
+      },
+      {
+        "bar": 31,
+        "beat": 1,
+        "chord": "iv",
+        "symbol": "Fm",
+        "rule": "H119"
+      },
+      {
+        "bar": 31,
+        "beat": 3,
+        "chord": "I",
+        "symbol": "C",
+        "rule": "C006"
+      },
+      {
+        "bar": 32,
+        "beat": 1,
+        "chord": "I",
+        "symbol": "C",
+        "rule": "C006"
+      }
+    ]
+  },
+  "spelling_locked": true,
+  "staff_groups": [
+    {
+      "parts": [
+        0,
+        1
+      ],
+      "symbol": "brace",
+      "name": "Piano"
+    }
+  ]
+}
